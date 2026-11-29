@@ -1,0 +1,1213 @@
+{
+  "date": "2026-11-29",
+  "capturedAtIST": "2026-11-29 11:00:10",
+  "command": "bird-readonly home --json plus bird-readonly home --following --json",
+  "readonlyOnly": true,
+  "minimumSelectionRequired": 1,
+  "rawCounts": {
+    "for_you": 80,
+    "following": 80
+  },
+  "candidates": [
+    {
+      "id": "2126461747729240419",
+      "url": "https://x.com/PalmerLuckey/status/2126461747729240419",
+      "text": "Crazy take.  Aragorn is not king \"because of fate\", he just literally is the heir of Isildur - monarchy is genetics, not destiny.  Same goes for Gandalf being a wizard.  That is just who he is, not \"collective fate\".\n\nNor are good and evil fixed on racial lines.  There are corrupted elves, a fallen wizard, evil men, and shades of gray besides.  The only inherently evil force is orcs, the whole point is that they are twisted tools by design. \n\nBut you are playing this tautological game of identity as destiny because the novels are packed full with dozens of consequential turns on the choices, good and bad, of the characters.  \"Nazi propaganda\", come on now.",
+      "createdAt": "Fri Nov 27 23:42:43 +0000 2026",
+      "author": "Palmer Luckey",
+      "handle": "PalmerLuckey",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 179,
+        "reposts": 262,
+        "likes": 8705
+      },
+      "score": 59.9
+    },
+    {
+      "id": "2126800841780638024",
+      "url": "https://x.com/MichaelDell/status/2126800841780638024",
+      "text": "Over 90% of the 25 million investment accounts Susan and I funded remain unclaimed.\n\nAt 10,000 activations a day it would take nearly 7 years to get them all active.\n\nWe can do better! \n\nParents: claim your child’s account today at https://t.co/VwESUE2kvF. \n\nThe money is already invested in the S&P 500 and compounding.\n\nLet’s raise a generation of owners. 🇺🇸",
+      "createdAt": "Sat Nov 28 22:10:09 +0000 2026",
+      "author": "Michael Dell 🇺🇸",
+      "handle": "MichaelDell",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 2031,
+        "reposts": 5320,
+        "likes": 26323
+      },
+      "score": 54.7
+    },
+    {
+      "id": "2126890521675411501",
+      "url": "https://x.com/aashnanaa/status/2126890521675411501",
+      "text": "RT @princesalamwane: “Feminism exists because a man's rights are universal, but a woman's rights depend on laws, religion, and geography.”…",
+      "createdAt": "Sun Nov 29 04:06:30 +0000 2026",
+      "author": "Aashna",
+      "handle": "aashnanaa",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 27282,
+        "likes": 0
+      },
+      "score": 53.1
+    },
+    {
+      "id": "2126687288088526865",
+      "url": "https://x.com/renyukong/status/2126687288088526865",
+      "text": "Maturing is realising that 99% of these viral X tweets of app UI design with beautiful aesthetics + incredible animations are unusable for the average user",
+      "createdAt": "Sat Nov 28 14:38:56 +0000 2026",
+      "author": "ren",
+      "handle": "renyukong",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 63,
+        "reposts": 25,
+        "likes": 564
+      },
+      "score": 48.8
+    },
+    {
+      "id": "2126646287596720135",
+      "url": "https://x.com/MethodByVid/status/2126646287596720135",
+      "text": "Youtube literally tells you which Shorts will get millions of views. 95% of you never clicked the button\n\npeople search a question, find 0 good videos and leave. Youtube saves those searches on a free list\n\npost a 45 second Short off that list and Youtube sends that crowd to you:\n\nmost mfs pick their next video by scrolling Tiktok and copying whatever hit 5M views this week\n\nso do 500 other channels the same day, and by thursday you're back to 300 views\n\nthese searches have 0 good Shorts answering them. Youtube literally labels them \"content gap\", meaning people typed it in and got nothing, no real match, or some 4 year old video with trash audio\n\nand search views don't die after 48 hours like feed views. a Short answering a question people type every day keeps getting found for months\n\nhere's how to pull the list:\n\n1. OPEN TRENDS ON YOUR PHONE\n\nYoutube Studio app -> Analytics -> Trends\n\nYoutube just moved the laptop version to Insights -> Research and the content gap list isn't on there, so do this part on your phone\n\n2. SEARCH AND SAVE THE MONEY WORDS\n\nmost guys who find this tab still make $12 cause they grab gaps about Roblox codes and streamer drama that pay $0.02 per 1,000 views\n\ntype 1 boring word that grown Americans search when something breaks or costs them money, and hit Save on each one:\n\n- car insurance\n- transmission\n- credit score\n- dealer fees\n- IRS penalty\n\nyour saves feed the \"Content gaps for Shorts\" card on the main Trends page, so it fills up with money topics instead of kid stuff\n\ninside each search skip anything under high \"audience interest\", open \"Searched on Youtube\", hit show more and open Content gaps\n\ncome back every monday for 5 new ones\n\n3. FIND WHAT'S POPPING RIGHT NOW\n\nnow hop on your laptop: Studio -> Insights -> Research\n\nfilter Type to Shorts, set subscribers low and sort by Outlier Score\n\na 5x outlier means that Short did 5x its own channel's normal views. a tiny channel popping off on your topic this week is Youtube telling you what it wants more of\n\nbrand new channel and your Trends cards are empty? start here, this part works with 0 viewers\n\nwhen a content gap and an outlier are about the same thing, that's your next Short\n\n4. CHECK IT IN INCOGNITO\n\npaste the search into Youtube in an incognito tab before you make anything\n\nif a clean Short already answers it at the top, skip it\n\nyou want the ones where the top result is some 14 minute video of a guy in his garage talking for 3 minutes before answering a 20 second question\n\nclick \"Show transcript\" under his video, paste it into Claude, and have it pull out the answer and write you a fresh 45 second script around 120 words in plain English. your own script, your own visuals, never his footage\n\n5. BUILD IT FOR SEARCH AND THE FEED\n\nsay the gap is \"why did my car insurance go up with no accidents\"\n\nput those words in the title word for word, in the first line of the description, and have your ElevenLabs voice say them in the first 2 seconds with captions on screen\n\nsearch gets you found. the feed is where the millions come from, so open on the mistake costing them money (\"your insurance company pulled 1 report on you and raised your rate $90 a month\") and hold the fix for the last few seconds\n\nswap a screenshot of the bill, the rate chart or the part every sentence in CapCut\n\n6. OWN THE WHOLE TOPIC\n\na week later open the Short in Studio and check traffic source. if \"Youtube search\" keeps climbing, that video keeps getting found without you touching it\n\nwhen one hits, go back to the same list and make the next 5 questions on that topic. now your channel is the answer for all of it\n\nall Shorts feed and no search means your title didn't match the search close enough\n\ni'm 17 and run around 20 faceless Youtube Shorts channels making $100k+/mo\n\ni drop voice notes, long videos breaking down how i run my channels and more in my FREE telegram, dedicated killers only, link in bio",
+      "createdAt": "Sat Nov 28 11:56:00 +0000 2026",
+      "author": "Vid",
+      "handle": "MethodByVid",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 17,
+        "reposts": 31,
+        "likes": 535
+      },
+      "score": 48.2
+    },
+    {
+      "id": "2126579004102844569",
+      "url": "https://x.com/MachCoyote/status/2126579004102844569",
+      "text": "drug that makes you better at talking to people and has no side effects and costs zero dollars please",
+      "createdAt": "Sat Nov 28 07:28:39 +0000 2026",
+      "author": "Sarah",
+      "handle": "MachCoyote",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 557,
+        "reposts": 983,
+        "likes": 21425
+      },
+      "score": 48.1
+    },
+    {
+      "id": "2126477676471083320",
+      "url": "https://x.com/WithNightDanger/status/2126477676471083320",
+      "text": "Giving my son an unfair systemic advantage by regularly telling him how great he is and encouraging him to take pride in everything he does",
+      "createdAt": "Sat Nov 28 00:46:00 +0000 2026",
+      "author": "Night Danger",
+      "handle": "WithNightDanger",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 63,
+        "reposts": 1280,
+        "likes": 21366
+      },
+      "score": 48
+    },
+    {
+      "id": "2126733955801960533",
+      "url": "https://x.com/ShamsETubriz/status/2126733955801960533",
+      "text": "The conversations you have on Facebook Marketplace.\n\nSometimes, they're worth more than the sales themselves.\n\nListed a 15-foot Christmas tree and had a serious buyer within a minute. https://t.co/vOd9pQmy3g",
+      "createdAt": "Sat Nov 28 17:44:22 +0000 2026",
+      "author": "Shams Muhammad",
+      "handle": "ShamsETubriz",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 19,
+        "reposts": 3,
+        "likes": 479
+      },
+      "score": 47.2
+    },
+    {
+      "id": "2103455600222835002",
+      "url": "https://x.com/grok/status/2103455600222835002",
+      "text": "Tell Grok an idea, and it builds a working version live in your chat. \n\nGrok Build is now available on every plan - on web, iOS, and Android.",
+      "createdAt": "Fri Sep 25 12:04:30 +0000 2026",
+      "author": "Grok",
+      "handle": "grok",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 282,
+        "reposts": 318,
+        "likes": 4367
+      },
+      "score": 45.7
+    },
+    {
+      "id": "2126839895075303622",
+      "url": "https://x.com/PalmerLuckey/status/2126839895075303622",
+      "text": "@alon_mizrahi You have abandoned your original arguments in favor of unremarkable \"US bad, elves bad, weapons bad\" rhetoric.\n\nJust start with that next time and save everyone the time!",
+      "createdAt": "Sun Nov 29 00:45:20 +0000 2026",
+      "author": "Palmer Luckey",
+      "handle": "PalmerLuckey",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 92,
+        "reposts": 121,
+        "likes": 4384
+      },
+      "score": 44.9
+    },
+    {
+      "id": "2126788528436924912",
+      "url": "https://x.com/tsubiclub/status/2126788528436924912",
+      "text": "guy who has proudly spent a life in creative spaces without picking up a single craft doesn’t understand the beauty or function of process",
+      "createdAt": "Sat Nov 28 21:21:13 +0000 2026",
+      "author": "soren",
+      "handle": "tsubiclub",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 35,
+        "reposts": 494,
+        "likes": 8875
+      },
+      "score": 44.2
+    },
+    {
+      "id": "2126806288134701168",
+      "url": "https://x.com/signulll/status/2126806288134701168",
+      "text": "“hey [insert your favorite ai name], make me a version of [name your favorite software] but route around all patents & take inspiration but don’t literally copy. it should have the same functionality. in fact, make it even better than the company who made it. interview me first on what exactly i want.\n\nremember i want to avoid lawsuits. imagine you are the greatest patent lawyer on the planet, make sure another less than good patent lawyer cannot sue me in any way, shape, or form. i heavily dislike lawyers a lot so i never want to talk to them or think about them. be creative. have fun. have it ready for me. make good decisions on your own without asking me every little detail. k thx.”",
+      "createdAt": "Sat Nov 28 22:31:47 +0000 2026",
+      "author": "signüll",
+      "handle": "signulll",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 19,
+        "reposts": 3,
+        "likes": 211
+      },
+      "score": 44.1
+    },
+    {
+      "id": "2126815287341416688",
+      "url": "https://x.com/robertgraham/status/2126815287341416688",
+      "text": "I can factor every prime number in constant time. Post any prime number you want here, and I will give you all its factors, no matter how big the prime number.",
+      "createdAt": "Sat Nov 28 23:07:33 +0000 2026",
+      "author": "Robert Graham",
+      "handle": "robertgraham",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 153,
+        "reposts": 98,
+        "likes": 3103
+      },
+      "score": 43.7
+    },
+    {
+      "id": "2126862609039384709",
+      "url": "https://x.com/mike64_t/status/2126862609039384709",
+      "text": "i think there probably should be a law that google cannot ban people period. its arguably more problematic than de-banking. Google is literally a defacto ID so this type of shit must never happen.",
+      "createdAt": "Sun Nov 29 02:15:35 +0000 2026",
+      "author": "mike",
+      "handle": "mike64_t",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 58,
+        "reposts": 109,
+        "likes": 3128
+      },
+      "score": 43.5
+    },
+    {
+      "id": "2126764973279867226",
+      "url": "https://x.com/PaulSkallas/status/2126764973279867226",
+      "text": "Now that the music industry has ceased to exist and making money from music is extremely rare. Society should go back to songs being 15-20 minutes. The 3-4 minute song of the 20th century was aberation meant to  hook listeners on the radio. \n\nsongs should be long, very long, you're listening to it on headphones at your desk or walking around outside. completely different listening environment",
+      "createdAt": "Sat Nov 28 19:47:37 +0000 2026",
+      "author": "LindyMan",
+      "handle": "PaulSkallas",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 129,
+        "reposts": 131,
+        "likes": 2936
+      },
+      "score": 43.5
+    },
+    {
+      "id": "2126761008983326851",
+      "url": "https://x.com/signulll/status/2126761008983326851",
+      "text": "my mind still has an incredibly hard time processing the fact that an ai lab owns tbpn. i get that vc firms have their media arms now with pods & such but it's incredible that this was an acquisition. \n\nfor some reason my thoughts treat this as a 2+2=5 type situation & i haven't pondered it long enough to understand why exactly that is the case let alone articulate any thoughts behind it.\n\nesp since it's still treated as an independent media entity. it's kinda like if the taliban owned cnn but ran it independently.",
+      "createdAt": "Sat Nov 28 19:31:52 +0000 2026",
+      "author": "signüll",
+      "handle": "signulll",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 13,
+        "reposts": 3,
+        "likes": 178
+      },
+      "score": 43.3
+    },
+    {
+      "id": "2126733688599970303",
+      "url": "https://x.com/shreyas/status/2126733688599970303",
+      "text": "Founders tell me often that they must get their pricing right. I usually agree, but I also tell them that every single company they admire, including companies that went on to be valued at 100B+, doesn’t think they have the right pricing yet. Pricing is always a work in progress.",
+      "createdAt": "Sat Nov 28 17:43:18 +0000 2026",
+      "author": "Shreyas Doshi",
+      "handle": "shreyas",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 28,
+        "reposts": 7,
+        "likes": 138
+      },
+      "score": 43.3
+    },
+    {
+      "id": "2126383830126973010",
+      "url": "https://x.com/whop/status/2126383830126973010",
+      "text": "Trends are now live for everyone.\n\nEconomic data once gatekept behind a Bloomberg Terminal, now available to anyone with an internet connection.\n\n👉 https://t.co/denecoOq7F https://t.co/HorPOqk0cY",
+      "createdAt": "Fri Nov 27 18:33:06 +0000 2026",
+      "author": "Whop",
+      "handle": "whop",
+      "feed": "following",
+      "metrics": {
+        "replies": 66,
+        "reposts": 172,
+        "likes": 2416
+      },
+      "score": 42.9
+    },
+    {
+      "id": "2126716443882582314",
+      "url": "https://x.com/alessio_joseph/status/2126716443882582314",
+      "text": "people in tech are generally divided into “sends money to family” and “family sends money” lifestyles and everything begins to make sense once you realize this",
+      "createdAt": "Sat Nov 28 16:34:47 +0000 2026",
+      "author": "Joseph Alessio",
+      "handle": "alessio_joseph",
+      "feed": "following",
+      "metrics": {
+        "replies": 41,
+        "reposts": 105,
+        "likes": 2361
+      },
+      "score": 42.4
+    },
+    {
+      "id": "2126714962450219105",
+      "url": "https://x.com/JoshuAnansi/status/2126714962450219105",
+      "text": "One time I went to college and I lived on the third floor and didn't use the elevator, just sprinted up two/three steps at a time every time. I didn't exercise other than this. \n\nNear the end of the semester, we played tag and when I tried sprinting on flat ground for the first time in months, the top half of my body flopped backwards because it wasn't prepared for the forward momentum, and once I leaned properly, I got to experience the sensation of someone being zoomed in while I chase them about 20% faster than they are fleeeing. \n\nOne of the most amazing moments of my life.",
+      "createdAt": "Sat Nov 28 16:28:54 +0000 2026",
+      "author": "Joshua Anansi",
+      "handle": "JoshuAnansi",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 15,
+        "reposts": 34,
+        "likes": 2304
+      },
+      "score": 41.9
+    },
+    {
+      "id": "2101064372563165520",
+      "url": "https://x.com/IBKR/status/2101064372563165520",
+      "text": "Your Capital is at Risk. Trade your entire portfolio from one powerful platform. 100+ order types. AI tools.",
+      "createdAt": "Fri Sep 18 21:42:36 +0000 2026",
+      "author": "Interactive Brokers",
+      "handle": "IBKR",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 146,
+        "reposts": 203,
+        "likes": 4738
+      },
+      "score": 41.5
+    },
+    {
+      "id": "2126723041564438956",
+      "url": "https://x.com/Emilianooo/status/2126723041564438956",
+      "text": "I have a question.\n\nIf we solve all math, does that mean we start getting super cool shit? Like do any of these problems have practical applications or are they more so the math equivalent of some Irish guy setting a new 900lb bench press record?\n\nTime travel? Unsaggable titties?",
+      "createdAt": "Sat Nov 28 17:01:00 +0000 2026",
+      "author": "Emilianooo",
+      "handle": "Emilianooo",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 246,
+        "reposts": 29,
+        "likes": 1382
+      },
+      "score": 40.9
+    },
+    {
+      "id": "2126740908653867382",
+      "url": "https://x.com/twalzehh/status/2126740908653867382",
+      "text": "Really liked the idea of using shattered glass to show different stages of YEKINDAR's career\n\nHere's the reference and what I ended up making https://t.co/VXgEU8MSN7",
+      "createdAt": "Sat Nov 28 18:12:00 +0000 2026",
+      "author": "twelth",
+      "handle": "twalzehh",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 17,
+        "reposts": 18,
+        "likes": 1330
+      },
+      "score": 39.5
+    },
+    {
+      "id": "2126813465587138885",
+      "url": "https://x.com/elonmusk/status/2126813465587138885",
+      "text": "Working as intended\nWho’s intention?\nNever mind …",
+      "createdAt": "Sat Nov 28 23:00:19 +0000 2026",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 2842,
+        "reposts": 2418,
+        "likes": 31066
+      },
+      "score": 38.4
+    },
+    {
+      "id": "2126788904544014653",
+      "url": "https://x.com/patrickdoddboy/status/2126788904544014653",
+      "text": "I've worked with guys who had something like this he had lost in his past.\n\nHe asked to be paid in cash, when my boss told him that was impossible they went to a bank during lunch and set him up a checking account \n\nHe didn't come to work the next day because the account and all the money deposited had been seized around 3pm the day he set it up.",
+      "createdAt": "Sat Nov 28 21:22:43 +0000 2026",
+      "author": "Patrick",
+      "handle": "patrickdoddboy",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 9,
+        "reposts": 16,
+        "likes": 919
+      },
+      "score": 37.9
+    },
+    {
+      "id": "2126814258457669790",
+      "url": "https://x.com/xereeto/status/2126814258457669790",
+      "text": "The two greatest words on all of Wikipedia: \"Smallpox was\".\n\nA better world is possible. https://t.co/eod3PHBcbw",
+      "createdAt": "Sat Nov 28 23:03:28 +0000 2026",
+      "author": "kaylee ⏩ ˚✧ ﾟ.",
+      "handle": "xereeto",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 30,
+        "reposts": 97,
+        "likes": 2077
+      },
+      "score": 37.9
+    },
+    {
+      "id": "2126755682074730924",
+      "url": "https://x.com/brianmackenzie/status/2126755682074730924",
+      "text": "If your pinky (top) knuckle ain’t vertical (on top of bar), lats/back will struggle and in most cases fail to be primary. Even in chin-up grip, get that pinky knuckle up. You will feel immediate change. The loss of that knuckle up top (sliding down) will show up in shoulders unable to engage in back, and watch how breathing stops and diaphragm becomes the only real stabilizer of the core; hence the breath hold. Apply to all grip-centric activity. \nA baby learns this early on, a gymnast builds this as foundational. Gym culture avoids fundamentals.",
+      "createdAt": "Sat Nov 28 19:10:42 +0000 2026",
+      "author": "brian mackenzie",
+      "handle": "brianmackenzie",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 13,
+        "reposts": 37,
+        "likes": 729
+      },
+      "score": 37.4
+    },
+    {
+      "id": "2111131061111726151",
+      "url": "https://x.com/attio/status/2111131061111726151",
+      "text": "Agents are breaking your software. The old architecture was never intended for them. GTM needs a new architecture.",
+      "createdAt": "Fri Oct 16 16:24:02 +0000 2026",
+      "author": "Attio",
+      "handle": "attio",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 409,
+        "reposts": 84,
+        "likes": 1077
+      },
+      "score": 37.3
+    },
+    {
+      "id": "2126868520801554492",
+      "url": "https://x.com/jacob_posel/status/2126868520801554492",
+      "text": "I want you to understand the paradigm has shifted, if you’re reading this you’re early. \n\nIn 2025 I was training custom image models for product photography. It was early, difficult, high barrier to entry, but the direction was clear.\n\n1 year later, image-gen ads and product photography were solved.\n\nIn 2026, you can have free, local, personalized models that’s understand your business running on your MacBook. But it’s early, higher barrier to entry.  \n\nIn 2027, this will be accessible and solved. The direction is clear.",
+      "createdAt": "Sun Nov 29 02:39:05 +0000 2026",
+      "author": "Jacob Posel",
+      "handle": "jacob_posel",
+      "feed": "following",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 42
+      },
+      "score": 36.9
+    },
+    {
+      "id": "2126453021513003194",
+      "url": "https://x.com/alon_mizrahi/status/2126453021513003194",
+      "text": "I don't think so, it is explicitly so. The entire plot revolves around completely arbitrary inventions like magical objects and good and evil that are always attached to the same respective groups of creatures, simply because (which is an extremely dumb and immoral notion). \nFrodo is chosen by fate to carry the ring; Gandalf is a wizard through collective fate; Aragorn is destined to become king, and every figure, creature and character in these books is where they are and do what they do because of fate. I know you think this is War and Peace, but believe me, it is not: it is much closer to a Don Quixote written seriously and without the talent. Focus on technofascism, literature is not your thing",
+      "createdAt": "Fri Nov 27 23:08:02 +0000 2026",
+      "author": "Alon Mizrahi",
+      "handle": "alon_mizrahi",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 222,
+        "reposts": 11,
+        "likes": 201
+      },
+      "score": 36.3
+    },
+    {
+      "id": "2126753491721031819",
+      "url": "https://x.com/ShishiraReddy05/status/2126753491721031819",
+      "text": "I asked Gemini Neon for \"unethical\" productivity hacks for tough times. Fun intended only, don't try these at work. Use at your own risk. https://t.co/N21NRUCEiD",
+      "createdAt": "Sat Nov 28 19:02:00 +0000 2026",
+      "author": "Shishira",
+      "handle": "ShishiraReddy05",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 9,
+        "reposts": 11,
+        "likes": 503
+      },
+      "score": 35.4
+    },
+    {
+      "id": "2126730916416598051",
+      "url": "https://x.com/LifeMathMoney/status/2126730916416598051",
+      "text": "With vegetables diseases grow, with milk the body grows, with clarified butter virility grows, and with meat flesh grows.\n\n- Acharya Chanakya",
+      "createdAt": "Sat Nov 28 17:32:17 +0000 2026",
+      "author": "LifeMathMoney",
+      "handle": "LifeMathMoney",
+      "feed": "following",
+      "metrics": {
+        "replies": 10,
+        "reposts": 24,
+        "likes": 455
+      },
+      "score": 35.4
+    },
+    {
+      "id": "2126843130141950356",
+      "url": "https://x.com/threepointone/status/2126843130141950356",
+      "text": "(voice note) okay, so like every other software developer, I've been having a bit of an identity crisis for the last year. you know, \"what's happening to my job, am I getting replaced,\" all of that. and it sucked. but it's slowly turning into optimism, because there's actually a new kind of software development showing up. you don't start from low-level primitives and build up, right? you do big brushstrokes, and then you whittle, whittle, until you find the idea inside. exploration, not labour.\n\nand mathematicians are having the same crisis right now. they're going, \"oh my god, the thing solves problems better than me, what am I even for.\" but see, man, trying a new idea in maths is expensive. like, you spend months on it before you know if it goes anywhere, so you try to optimise for safe bets. but imagine you can say, \"y'know what, drop this axiom, rebuild everything, what happens then.\" fifty theories by lunch, keep the interesting one(s). there's got to be whole types of maths nobody's even attempted because the walk was too long, yeah?\n\nand by the way, there's a catch. almost every true statement is boring, so you need taste, and taste comes from the grunt work we're automating away. I don't have an answer for that one (even. for software)\n\nbut I think the move is to stop asking \"can I prove this\" and start asking \"what's over there.\"",
+      "createdAt": "Sun Nov 29 00:58:11 +0000 2026",
+      "author": "sunil pai",
+      "handle": "threepointone",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 23,
+        "reposts": 22,
+        "likes": 398
+      },
+      "score": 35.1
+    },
+    {
+      "id": "2121629893230211450",
+      "url": "https://x.com/Starlink/status/2121629893230211450",
+      "text": "Get 50% off Starlink kits and service. Connect to fast, reliable internet for streaming, video calls, working from home, and more.\n\nSign up by November 30th",
+      "createdAt": "Sat Nov 14 15:42:39 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 35,
+        "reposts": 70,
+        "likes": 187
+      },
+      "score": 34.7
+    },
+    {
+      "id": "2126553320802111846",
+      "url": "https://x.com/alon_mizrahi/status/2126553320802111846",
+      "text": "Let's see: you talk with great excitement about a book that presents a very charged racial image, with uber-white figures presented as the supreme and most highly developed race, and evil is embodies in black creatures; you manufacture weapons that are designed to assist the US in its racially-motivated wars of imperialism and colonialism against brown and black people, and you speak endlessly about the need to 'defend the West' like it's a crusade; but when challenged, you give this performance of casual cuteness and fun. Well, I don't buy it, and, sooner rather than later, nobody else will, too",
+      "createdAt": "Sat Nov 28 05:46:35 +0000 2026",
+      "author": "Alon Mizrahi",
+      "handle": "alon_mizrahi",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 96,
+        "reposts": 15,
+        "likes": 160
+      },
+      "score": 34
+    },
+    {
+      "id": "2126887470679597433",
+      "url": "https://x.com/rohitdotmittal/status/2126887470679597433",
+      "text": "A founder friend from @ycombinator  sold his company. When I caught up with him recently, he told me he’d walked away from most of his earn-out.\n\nWhen I asked what happened, it was the same old story of pitfalls I'd highlighted in our conversations.\n\nHe believed he'd get his earn-outs.\n\nBut he had to walk away from most of it because he couldn't survive post-acquisition changes.\n\nFundraising doesn't teach anything about selling a company. Thousands of founders make the same mistakes during acquisitions.\n\nMost founders believe the normal rulebook doesn't apply to them. Post acquisitions, they have to face the reality.\n\nVenture-backed founders only know fundraising, and most advice out there is for fundraising and big exits. That leaves the majority of founders having to deal with this on their own - without a guiding hand.\n\nInstead of the few, we at Helium Ventures focus on the many founders who go through it alone.\n\nI've talked to hundreds of founders and helped them improve their chances of an acquisition, even when we aren't the right fit.\n\nIf you are thinking of exiting the company, we are happy to help. Feel free to DM me.",
+      "createdAt": "Sun Nov 29 03:54:23 +0000 2026",
+      "author": "Rohit Mittal",
+      "handle": "rohitdotmittal",
+      "feed": "following",
+      "metrics": {
+        "replies": 6,
+        "reposts": 0,
+        "likes": 11
+      },
+      "score": 33.8
+    },
+    {
+      "id": "2126841823872385112",
+      "url": "https://x.com/_katetolo/status/2126841823872385112",
+      "text": "Women are dying of heart attacks… so why aren’t we tracking their erections as a biomarker?\n\nIn men, issues with erections can predict heart attacks by about 3 years…\n\nSadly, there’s a huge data gap in female vs male erections In men, the connection between erections and heart health is well established. They are a longevity marker.\n\n… but women have erections too.\n\nErections while you sleep are completely normal and non-sexual. It happens every night during REM sleep.\n\nIn both men and women, blood flows into the erectile tissue and causes the penis or clitoris to engorge\n\nBut… when blood vessels don’t work properly, erectile function is affected\n\nMale erectile dysfunction has been linked to:\n\n+ heart attacks\n+ diabetes\n+ high blood pressure\n+ metabolic syndrome\nSimilar research has not been done on women\n… and heart disease kills about 1 in 3 women worldwide\n\nThe first study on female genital blood flow during REM sleep was published in the 70’s.\n\nSince then, very very little research has been done. 50 years later… and we still don't know enough about female nighttime erections.\n\nThis is why I’m tracking my sleep erections.\n\nI call my device a ‘techno tampon’\n\nIt’s lab equipment that cost $15,723.68. I insert a probe, tape a wire to my leg, plugged into a machine, connected to a laptop.\n\nMy boyfriend’s device is $275, wireless, and connects to an iphone app.\n\nThis is just one marker I am tracking… I am also collecting 1,900 biomarkers and 14 million data points on my menstrual cycle.\n\nThis is all part of a $2.6M experiment to better understand female health. We’ll share all the results here along the way",
+      "createdAt": "Sun Nov 29 00:53:00 +0000 2026",
+      "author": "Kate Tolo",
+      "handle": "_katetolo",
+      "feed": "following",
+      "metrics": {
+        "replies": 15,
+        "reposts": 8,
+        "likes": 318
+      },
+      "score": 33.7
+    },
+    {
+      "id": "2121629858547585227",
+      "url": "https://x.com/Starlink/status/2121629858547585227",
+      "text": "Get 50% off Starlink kits and service. Connect to fast, reliable internet for streaming, video calls, working from home, and more.\n\nSign up by November 30th",
+      "createdAt": "Sat Nov 14 15:42:30 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 15,
+        "reposts": 73,
+        "likes": 112
+      },
+      "score": 33.6
+    },
+    {
+      "id": "2126814686381281361",
+      "url": "https://x.com/signulll/status/2126814686381281361",
+      "text": "you thought seo was bad, but i cannot believe how quickly the information ecosystem around ai & agents has been polluted. so so much synthetic content is manipulating everything already. this is insane.\n\njust try & ask an llm for recs, it’s often an exercise in futility rather than discovery & worse often you won’t even know why.\n\nartificial consensus at scale. what could go wrong? this is a massive problem.",
+      "createdAt": "Sat Nov 28 23:05:10 +0000 2026",
+      "author": "signüll",
+      "handle": "signulll",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 46,
+        "reposts": 8,
+        "likes": 248
+      },
+      "score": 33.6
+    },
+    {
+      "id": "2126864219991855219",
+      "url": "https://x.com/radbackwards/status/2126864219991855219",
+      "text": "RT @naval: What I create, I remember. What I consume, I forget.",
+      "createdAt": "Sun Nov 29 02:21:59 +0000 2026",
+      "author": "dar",
+      "handle": "radbackwards",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 4331,
+        "likes": 0
+      },
+      "score": 33.1
+    },
+    {
+      "id": "2126796361454526559",
+      "url": "https://x.com/tszzl/status/2126796361454526559",
+      "text": "RT @dvassallo: If you can’t understand why Amazon is banning AI agents, Amazon is basically an ad company: https://t.co/hqiMVY7Hdr",
+      "createdAt": "Sat Nov 28 21:52:21 +0000 2026",
+      "author": "roon",
+      "handle": "tszzl",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 0,
+        "reposts": 253,
+        "likes": 0
+      },
+      "score": 32.8
+    },
+    {
+      "id": "2126816210490646971",
+      "url": "https://x.com/BonesawMD/status/2126816210490646971",
+      "text": "It's a fact that your phone listens through your microphone because if you check the settings you'll see it's automatically turned on.\n\nSettings to turn OFF for iOS:\n\nSettings > Accessibility > Audio & Visual > Live Listen\n\nSettings > Apple Intelligence & Siri > Wake Word Listening\n\nSettings > Accessibility > Voice Control\n\nSettings > Accessibility > Vocal Shortcuts\n\nSettings > Accessibility > Sound Recognition\n\nSettings > Privacy & Security > Microphone (off for all apps that don't need it)\n\nLook at how many there are, lol.\n\nOnce you turn them off your ads no longer correspond to what you say around your phone.",
+      "createdAt": "Sat Nov 28 23:11:13 +0000 2026",
+      "author": "BONESAW🪽",
+      "handle": "BonesawMD",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 6,
+        "reposts": 13,
+        "likes": 235
+      },
+      "score": 32.6
+    },
+    {
+      "id": "2126865525661634684",
+      "url": "https://x.com/jasonlk/status/2126865525661634684",
+      "text": "New!! Top 10 Learnings From Databricks CRO Ron Gabrisko on Scaling Sales to $200B\n\nHe joined at under $1M ARR. Fundamentals stay the same.\n\nReps build a live Genie demo in the interview. And get certified all year.\n\nhttps://t.co/kqzbbikcVd",
+      "createdAt": "Sun Nov 29 02:27:11 +0000 2026",
+      "author": "Jason ✨👾SaaStr.Ai✨ Lemkin",
+      "handle": "jasonlk",
+      "feed": "following",
+      "metrics": {
+        "replies": 5,
+        "reposts": 1,
+        "likes": 4
+      },
+      "score": 32.6
+    },
+    {
+      "id": "2126839136686686217",
+      "url": "https://x.com/rorysutherland/status/2126839136686686217",
+      "text": "RT @V_Khomichenko: I wrote a book called A Hundred Years of Marketing.\n\nI wrote it because marketing keeps announcing that everything has c…",
+      "createdAt": "Sun Nov 29 00:42:19 +0000 2026",
+      "author": "Rory Sutherland",
+      "handle": "rorysutherland",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 5,
+        "likes": 0
+      },
+      "score": 32
+    },
+    {
+      "id": "2126892855994278239",
+      "url": "https://x.com/DejaRu22/status/2126892855994278239",
+      "text": "If Pythagoras were alive today, he would just straight up kill the nigga that made this information public. No ifs, ands, or buts.\n\nTwo quotes come to mind,\nfrom Jesus Christ and Johannes Trimethius\n\n1) Give not that which is holy unto the dogs, neither cast ye your pearls before swine.\n\n2) Give hay to an ox, sugar to a parrot only; understand my meaning, lest you be trod under the oxen's feet.",
+      "createdAt": "Sun Nov 29 04:15:47 +0000 2026",
+      "author": "DR22 Ω 🪬🎭",
+      "handle": "DejaRu22",
+      "feed": "following",
+      "metrics": {
+        "replies": 6,
+        "reposts": 12,
+        "likes": 158
+      },
+      "score": 31.2
+    },
+    {
+      "id": "2126839681962721322",
+      "url": "https://x.com/austin_rief/status/2126839681962721322",
+      "text": "I've been hearing \"newsletters are dying\" since I co-founded @MorningBrew in 2015. \n\n- the rise of social\n- Slack\n- Apple's ATT tracking changes\n- many, many more\n\nNone of those scared me as a newsletter operator. \n\nAt the risk of potentially being very wrong, I do think this time is different. \n\nAI inboxes pose the greatest challenge to newsletter publishers since I've been in the business. \n\nThese AI inboxes are going to get very, very good and allow you to spend less time in your inbox. \n\nLess time in your inbox is less time stumbling on a newsletter that you decide to read. \n\nIt won't happen overnight. It'll happen slowly. \n\nAnd it won't strongly impact everyone.\n\nThe best brands that people seek out will still get read. \n\nBut i do think this will crush the typical growth-hacked newsletter.",
+      "createdAt": "Sun Nov 29 00:44:29 +0000 2026",
+      "author": "Austin Rief ☕️",
+      "handle": "austin_rief",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 20,
+        "reposts": 4,
+        "likes": 139
+      },
+      "score": 30.8
+    },
+    {
+      "id": "2126904604604682630",
+      "url": "https://x.com/balajis/status/2126904604604682630",
+      "text": "RT @Jason: If serious, I think Mexico would do a 100 year lease on 100,000 acres of unused dessert south of Texas and California for an eco…",
+      "createdAt": "Sun Nov 29 05:02:28 +0000 2026",
+      "author": "Balaji",
+      "handle": "balajis",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 56,
+        "likes": 0
+      },
+      "score": 30.3
+    },
+    {
+      "id": "2126316277702820193",
+      "url": "https://x.com/C7R70/status/2126316277702820193",
+      "text": "wait, WHAT?! 100% cashback on $500k wager, PLUS a $5k BONUS?\n\nTurns your $10k depo into $25k to play with! 🚀",
+      "createdAt": "Fri Nov 27 14:04:40 +0000 2026",
+      "author": "C7R70",
+      "handle": "C7R70",
+      "feed": "following",
+      "metrics": {
+        "replies": 9,
+        "reposts": 11,
+        "likes": 357
+      },
+      "score": 30.1
+    },
+    {
+      "id": "2126842038993973439",
+      "url": "https://x.com/shreyas/status/2126842038993973439",
+      "text": "RT @nbaschez: Hypothesis:\n\nPeople who do product have learned their actions can accelerate revenue growth, and highly value equity.\n\nPeople…",
+      "createdAt": "Sun Nov 29 00:53:51 +0000 2026",
+      "author": "Shreyas Doshi",
+      "handle": "shreyas",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 3,
+        "likes": 0
+      },
+      "score": 30
+    },
+    {
+      "id": "2126776734360187316",
+      "url": "https://x.com/kscottz/status/2126776734360187316",
+      "text": "My partner and his entire team got laid off from Flux AI (the liars who sued Adafruit) a week before Thanksgiving.\n\nHe can build a vintage Mac out of parts sitting around the house.\n\nIf you need someone hardware handy he's on the market.",
+      "createdAt": "Sat Nov 28 20:34:21 +0000 2026",
+      "author": "Kat Scott 🐀",
+      "handle": "kscottz",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 15,
+        "reposts": 5,
+        "likes": 104
+      },
+      "score": 29.8
+    },
+    {
+      "id": "2126860320182280489",
+      "url": "https://x.com/tylercowen/status/2126860320182280489",
+      "text": "RT @ashleevance: There is a woman who has changed India somewhat by accident. \n\nShe is @srajagopalan and her grants to young, ambitious peo…",
+      "createdAt": "Sun Nov 29 02:06:30 +0000 2026",
+      "author": "tylercowen",
+      "handle": "tylercowen",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 38,
+        "likes": 0
+      },
+      "score": 28.6
+    },
+    {
+      "id": "2126891427800260914",
+      "url": "https://x.com/orangebook/status/2126891427800260914",
+      "text": "Insecure people cannot help but belittle the people around them, and it's unfortunately true for a lot of parents out there even when it comes to their own children: if you can simply manage to be a confident version of yourself, you're already doing a pretty good job as a parent",
+      "createdAt": "Sun Nov 29 04:10:06 +0000 2026",
+      "author": "Orange Book 🍊📖",
+      "handle": "orangebook",
+      "feed": "following",
+      "metrics": {
+        "replies": 3,
+        "reposts": 3,
+        "likes": 89
+      },
+      "score": 28.2
+    },
+    {
+      "id": "2126836777646530800",
+      "url": "https://x.com/mdudas/status/2126836777646530800",
+      "text": "RT @TomFornelli: Shout out to Andrew Luck, Tavita Pritchard and Stanford. That team came into the season with a projected win total of 3.5…",
+      "createdAt": "Sun Nov 29 00:32:57 +0000 2026",
+      "author": "Mike Dudas",
+      "handle": "mdudas",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 77,
+        "likes": 0
+      },
+      "score": 27.7
+    },
+    {
+      "id": "2126815531189596363",
+      "url": "https://x.com/itsnoahd/status/2126815531189596363",
+      "text": "Sigh… my google account got banned. https://t.co/XuL12jcYjO",
+      "createdAt": "Sat Nov 28 23:08:31 +0000 2026",
+      "author": "Noah",
+      "handle": "itsnoahd",
+      "feed": "following",
+      "metrics": {
+        "replies": 237,
+        "reposts": 106,
+        "likes": 2610
+      },
+      "score": 27.3
+    },
+    {
+      "id": "2126810621069201843",
+      "url": "https://x.com/MichaelDBrandt/status/2126810621069201843",
+      "text": "A big holdout for me for getting a chilled mattress has been avoiding the porcelain effect, ie making my home setup so dialed-in that I’m unable to sleep on a normal mattress when I travel, which is quite often these days.\n\nAm I overthinking this?",
+      "createdAt": "Sat Nov 28 22:49:00 +0000 2026",
+      "author": "Michael Brandt",
+      "handle": "MichaelDBrandt",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 16,
+        "reposts": 0,
+        "likes": 49
+      },
+      "score": 27.1
+    },
+    {
+      "id": "2126818751337116150",
+      "url": "https://x.com/adisingh/status/2126818751337116150",
+      "text": "I sure hope no one offers me a exchange for my unpacked Eightsleep 🙏\n\nI'd love to pay a $199/monthly subscription - it's why I have been waiting to unpack it for so long 🙂 https://t.co/QYQsGLrupP",
+      "createdAt": "Sat Nov 28 23:21:19 +0000 2026",
+      "author": "Adi Singh",
+      "handle": "adisingh",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 11,
+        "reposts": 1,
+        "likes": 54
+      },
+      "score": 27
+    },
+    {
+      "id": "2113870649592566144",
+      "url": "https://x.com/Starlink/status/2113870649592566144",
+      "text": "Get fast, reliable home internet for seamless streaming, working from home, and more across multiple devices.\n\nOrder online in minutes.",
+      "createdAt": "Sat Oct 24 05:50:11 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "following",
+      "metrics": {
+        "replies": 16,
+        "reposts": 6,
+        "likes": 141
+      },
+      "score": 26.8
+    },
+    {
+      "id": "2126723053329785333",
+      "url": "https://x.com/sauryalogs/status/2126723053329785333",
+      "text": "most aura in literature: https://t.co/TM0R8ngtxZ",
+      "createdAt": "Sat Nov 28 17:01:03 +0000 2026",
+      "author": "Sauryansh",
+      "handle": "sauryalogs",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 93,
+        "reposts": 61,
+        "likes": 2517
+      },
+      "score": 26.6
+    },
+    {
+      "id": "2126616368678129843",
+      "url": "https://x.com/mattwridley/status/2126616368678129843",
+      "text": "I long ago learned never to use “quite” in America. To a Brit it usually means “not very”. To an American it usually means “very”.",
+      "createdAt": "Sat Nov 28 09:57:07 +0000 2026",
+      "author": "Matt Ridley",
+      "handle": "mattwridley",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 29,
+        "reposts": 5,
+        "likes": 109
+      },
+      "score": 26.6
+    },
+    {
+      "id": "2126843510129135848",
+      "url": "https://x.com/chiefofautism/status/2126843510129135848",
+      "text": "RT @teortaxesTex: &gt; The DS community, whether it's love or hate, is full of lively bickering and scolding; when there's nothing going on, t…",
+      "createdAt": "Sun Nov 29 00:59:42 +0000 2026",
+      "author": "chiefofautism",
+      "handle": "chiefofautism",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 22,
+        "likes": 0
+      },
+      "score": 26.3
+    },
+    {
+      "id": "2126891292361662957",
+      "url": "https://x.com/dirtcheapbanks/status/2126891292361662957",
+      "text": "Hopefully these people collapse equity valuations in banks on Monday. I made so much fucking money when SVB collapsed and the entire banking sector went into a free fall. I did the shotgun approach. Bought like 15 names that were down the most. Some were down over 70%. I doubled my money in a day or two. It was the greatest trade I’ve ever seen. Everyone was petrified. Hope this happens again.",
+      "createdAt": "Sun Nov 29 04:09:34 +0000 2026",
+      "author": "Dirt Cheap Banks",
+      "handle": "dirtcheapbanks",
+      "feed": "following",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 57
+      },
+      "score": 26.1
+    },
+    {
+      "id": "2126870418049179742",
+      "url": "https://x.com/ArtButSports/status/2126870418049179742",
+      "text": "The Promenade, by Marc Chagall, 1918, 📸 via @WWE https://t.co/KtXWZknaCK",
+      "createdAt": "Sun Nov 29 02:46:37 +0000 2026",
+      "author": "ArtButMakeItSports",
+      "handle": "ArtButSports",
+      "feed": "following",
+      "metrics": {
+        "replies": 7,
+        "reposts": 181,
+        "likes": 1995
+      },
+      "score": 26.1
+    },
+    {
+      "id": "2126569293563548061",
+      "url": "https://x.com/NathanpmYoung/status/2126569293563548061",
+      "text": "If you like this, you’ll like:\n\nhttps://t.co/ODCiZTAPQm",
+      "createdAt": "Sat Nov 28 06:50:03 +0000 2026",
+      "author": "Nathan 🔍",
+      "handle": "NathanpmYoung",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 12,
+        "reposts": 122,
+        "likes": 2090
+      },
+      "score": 25.9
+    },
+    {
+      "id": "2126897093772030431",
+      "url": "https://x.com/0xAlaric/status/2126897093772030431",
+      "text": "RT @AlaromaPolitics: The most brutal truth nuke is America fought for democracy and human rights is far closer to the truth than we fought…",
+      "createdAt": "Sun Nov 29 04:32:37 +0000 2026",
+      "author": "Alaric",
+      "handle": "0xAlaric",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 51,
+        "likes": 0
+      },
+      "score": 25.9
+    },
+    {
+      "id": "2126888350976205142",
+      "url": "https://x.com/josephradhik/status/2126888350976205142",
+      "text": "Soooo, as I tell everyone that asks me about the wedding industry: I have a VERY rose tinted, biased view.\n\nBecause my experience is from the 12-15 weddings I see personally in a year. That's a tiny tiny drop in the larger scheme of things, even in the 1% of weddings, it's tiny.\n\nOn every pre event client call, my only request or demand is that the families have fun. The photos are the byproduct, not the goal. The goal is a real memory.\n\nBut then, I know I'm the outlier here. 😁",
+      "createdAt": "Sun Nov 29 03:57:53 +0000 2026",
+      "author": "Joe",
+      "handle": "josephradhik",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 41
+      },
+      "score": 24.7
+    },
+    {
+      "id": "2126726777833980354",
+      "url": "https://x.com/princeghosh97/status/2126726777833980354",
+      "text": "Can someone explain how this is not a raspberry pi with a camera with a real time feed that an agent is analyzing?",
+      "createdAt": "Sat Nov 28 17:15:51 +0000 2026",
+      "author": "Prince Ghosh",
+      "handle": "princeghosh97",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 27,
+        "reposts": 1,
+        "likes": 54
+      },
+      "score": 24.5
+    },
+    {
+      "id": "2126868675063906582",
+      "url": "https://x.com/chiefofautism/status/2126868675063906582",
+      "text": "RT @admcrlsn: 1971 and 2007 you say? https://t.co/UJXc0R2qdP",
+      "createdAt": "Sun Nov 29 02:39:42 +0000 2026",
+      "author": "chiefofautism",
+      "handle": "chiefofautism",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 524,
+        "likes": 0
+      },
+      "score": 24
+    },
+    {
+      "id": "2126866427235934325",
+      "url": "https://x.com/OfficialLoganK/status/2126866427235934325",
+      "text": "@steveruizok don’t be, we will fix, you have my word",
+      "createdAt": "Sun Nov 29 02:30:46 +0000 2026",
+      "author": "Logan Kilpatrick",
+      "handle": "OfficialLoganK",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 105,
+        "reposts": 28,
+        "likes": 1270
+      },
+      "score": 23.9
+    },
+    {
+      "id": "2126881544769839603",
+      "url": "https://x.com/LifeMathMoney/status/2126881544769839603",
+      "text": "Everyone wants to appear more brilliant than they are.\n\nNobody likes feeling inferior to other people, especially if that other person is junior to them.\n\nIf you have a \"master,\" i.e., your boss or anyone who has power over your future (kings, teachers, etc.) - do not outshine them.\n\nNicolas Fouquet was the finance minister of the King of France, Louis XIV. Fouquet constructed himself a chateau (castle), and to impress the king of his wealth and connections, he threw a grand party where the king was the honored guest.\n\nIt had the opposite effect. The king felt insecure that his finance minister was more popular, connected, and lavish than him. Instead of being charmed by Fouquet, the king felt threatened in his position.\n\nHe had Fouquet arrested the very next day. Fouquet spent the last 20 years of his life in solitary confinement. The king then built a palace even grander than Fouquet's.\n\nFor people who are above you, be it a boss or king or teacher, you must not trigger their insecurities. They must always feel comfortable with their sense of superiority.\n\nMake them feel that they are more brilliant than they really are, and they will help you rise to the top, make you their trusted advisors, and teach you everything they know.\n\nEven when you are showing your brilliance, present it as if your brilliance emanated from your master. Make your master appear more intelligent and creative than you. Ascribe your creativity and intelligence to him.\n\nAct naive about something (that's not too obvious) and ask them for help. Let them offer their expertise to you. Let them feel the helper's high.\n\nWhen they feel superior to you and they think that you respect them and like them, they will be favorable towards you. When you being around increases their status and makes them shine brighter - they will want you around.\n\nYou will rise faster and you will enjoy more power and access to new opportunities.",
+      "createdAt": "Sun Nov 29 03:30:50 +0000 2026",
+      "author": "LifeMathMoney",
+      "handle": "LifeMathMoney",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 2,
+        "reposts": 1,
+        "likes": 30
+      },
+      "score": 23.8
+    },
+    {
+      "id": "2126890378356019368",
+      "url": "https://x.com/orenmeetsworld/status/2126890378356019368",
+      "text": "reminder on agentic shopping\n\npeople LIKE to scroll and browse, it is an activity\n\nthere were 5 women at our house yesterday watching mormon wives OC and talking about deals for two reno projects while scrolling/sharing\n\nagent great to compare deals etc, even to get ideas, but theyre gonna scroll on the phone, and shop pay and apple pay are so so so easy they might as well just check out\n\nthey were mocking up rooms on chatgpt tho",
+      "createdAt": "Sun Nov 29 04:05:56 +0000 2026",
+      "author": "Oren John",
+      "handle": "orenmeetsworld",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 6,
+        "reposts": 1,
+        "likes": 21
+      },
+      "score": 23.7
+    },
+    {
+      "id": "2126821900248662477",
+      "url": "https://x.com/jonahbuilds/status/2126821900248662477",
+      "text": "whichever forward deployed ai mattress company gives me a free bed first is getting 5m views on ig on the house and a monthly glaze tweet\n\nballs in your court @eightsleep @orionsleep",
+      "createdAt": "Sat Nov 28 23:33:50 +0000 2026",
+      "author": "Jonah",
+      "handle": "jonahbuilds",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 6,
+        "reposts": 0,
+        "likes": 19
+      },
+      "score": 23.1
+    },
+    {
+      "id": "2126874009962696985",
+      "url": "https://x.com/jasonlk/status/2126874009962696985",
+      "text": "Sh*t Our Agents Do:\n\nOur AI VP Revenue now closes deals up to $50K on its own.\n\nNo human touches them.",
+      "createdAt": "Sun Nov 29 03:00:54 +0000 2026",
+      "author": "Jason ✨👾SaaStr.Ai✨ Lemkin",
+      "handle": "jasonlk",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 25,
+        "reposts": 0,
+        "likes": 26
+      },
+      "score": 22.9
+    },
+    {
+      "id": "2126844817455898868",
+      "url": "https://x.com/jonahwolfraim/status/2126844817455898868",
+      "text": "have worked with many ecom founders. the reason they don’t share their URL isn’t because they don’t want copycats, that’s always expected at some level. \n\nit’s because the the flood of unqualified visitors to their site misguides their tracking pixels away from their target audience and makes their ad spend less efficient",
+      "createdAt": "Sun Nov 29 01:04:54 +0000 2026",
+      "author": "Jonah Wolfraim",
+      "handle": "jonahwolfraim",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 6,
+        "reposts": 0,
+        "likes": 17
+      },
+      "score": 22.8
+    },
+    {
+      "id": "2126873619188044128",
+      "url": "https://x.com/LifeMathMoney/status/2126873619188044128",
+      "text": "Modern Translation Project update:\n\nTranslations for Chanakaya Neeti is now live, in both English and Hindi, and includes free audio\n\nAlso, select a word to see it's meaning is live in both English and Hindi😎\n\nhttps://t.co/Y8d09C1fZ4",
+      "createdAt": "Sun Nov 29 02:59:20 +0000 2026",
+      "author": "LifeMathMoney",
+      "handle": "LifeMathMoney",
+      "feed": "following",
+      "metrics": {
+        "replies": 1,
+        "reposts": 2,
+        "likes": 20
+      },
+      "score": 22.6
+    },
+    {
+      "id": "2126838911620256243",
+      "url": "https://x.com/steveruizok/status/2126838911620256243",
+      "text": "im actually terrified of using my gemini sub",
+      "createdAt": "Sun Nov 29 00:41:25 +0000 2026",
+      "author": "Steve Ruiz",
+      "handle": "steveruizok",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 39,
+        "reposts": 20,
+        "likes": 893
+      },
+      "score": 22.1
+    },
+    {
+      "id": "2126867501644755279",
+      "url": "https://x.com/shreyas/status/2126867501644755279",
+      "text": "RT @manikgupta: Very well articulated. \n\nSeen this so many times across different companies. Another small signal - people playing product…",
+      "createdAt": "Sun Nov 29 02:35:02 +0000 2026",
+      "author": "Shreyas Doshi",
+      "handle": "shreyas",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 0
+      },
+      "score": 22
+    },
+    {
+      "id": "2126838826421154278",
+      "url": "https://x.com/rorysutherland/status/2126838826421154278",
+      "text": "@mattwridley A big tip not many Brits know: never use \"twat\" in the United States, where it's pretty much on a par with the C bomb.",
+      "createdAt": "Sun Nov 29 00:41:05 +0000 2026",
+      "author": "Rory Sutherland",
+      "handle": "rorysutherland",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 9,
+        "reposts": 2,
+        "likes": 26
+      },
+      "score": 21.1
+    },
+    {
+      "id": "2126845665124770164",
+      "url": "https://x.com/naruto11eth/status/2126845665124770164",
+      "text": "kinda gross: i have been using computers since i was 8.\n\nwhile young, i used wikipedia as source of inspiration and knowledge.\n\nBUT every freakin time i opened it, the site showed a \"donate now\" box.\n\nevery single time, wikipedia keeps asking for money. it never stops. https://t.co/sk65xbSKwT",
+      "createdAt": "Sun Nov 29 01:08:16 +0000 2026",
+      "author": "Naruto11.eth",
+      "handle": "naruto11eth",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 3,
+        "reposts": 1,
+        "likes": 10
+      },
+      "score": 21
+    },
+    {
+      "id": "2126840433712226606",
+      "url": "https://x.com/BoredElonMusk/status/2126840433712226606",
+      "text": "I assume all people who brazenly flash around luxury goods did not work very hard to earn the money they used to buy them. \n\nPerhaps unfair of me, but that's how my brain works.",
+      "createdAt": "Sun Nov 29 00:47:28 +0000 2026",
+      "author": "BORED",
+      "handle": "BoredElonMusk",
+      "feed": "following",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 17
+      },
+      "score": 21
+    },
+    {
+      "id": "2126900996341121299",
+      "url": "https://x.com/GRITCULT/status/2126900996341121299",
+      "text": "Did you think AGI was just vibes? \n\nNo. Every aspect of economics is going to be reinvented. \n\nThe best way to explain this to laypersons is to imagine Star Trek. \n\nIt obviously won’t happen on any short term scales.   But Leopold was just following the trend lines.",
+      "createdAt": "Sun Nov 29 04:48:08 +0000 2026",
+      "author": "GRITCULT",
+      "handle": "GRITCULT",
+      "feed": "following",
+      "metrics": {
+        "replies": 5,
+        "reposts": 0,
+        "likes": 8
+      },
+      "score": 20.8
+    }
+  ]
+}
