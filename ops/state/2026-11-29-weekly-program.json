@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-29",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "status": "planned",
+  "theme": "Make human meaning travel: turn identity into persuasion, pressure into story, memory into position, irrationality into insight, ideas into strategy, availability into growth, and clarity into writing.",
+  "days": [
+    {
+      "date": "2026-11-30",
+      "master": "Robert B. Cialdini",
+      "work": "Influence: The Psychology of Persuasion",
+      "chapter_or_section": "Chapter 8, \"Unity: The 'Us' of Influence\"",
+      "fundamental": "Persuasion: make a request feel native to the audience's identity by showing shared membership, not merely shared interest.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Influence - Robert Cialdini.pdf",
+      "drive_link": "https://drive.google.com/file/d/1sTpikK8Y7ebUBiSRRkiZoBcbNSh4Dk_Y/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history does not record Unity; canon prep must verify the Chapter 8 heading and assign a bounded reading under 60 pages."
+    },
+    {
+      "date": "2026-12-01",
+      "master": "Robert McKee",
+      "work": "Story: Substance, Structure, Style, and the Principles of Screenwriting",
+      "chapter_or_section": "Chapter 11, \"Analysis of Scene\"",
+      "fundamental": "Storytelling: find the value shift inside a scene so action, choice, and consequence carry the narrative rather than exposition.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Robert McKee - Story .pdf",
+      "drive_link": "https://drive.google.com/file/d/1B1FBVTR0Z2YvQYJ7zoEOgmEI-q8GHetu/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history does not record Analysis of Scene; canon prep must verify the scanned PDF heading and stop before the next chapter, keeping the reading under 60 pages."
+    },
+    {
+      "date": "2026-12-02",
+      "master": "Byron Sharp",
+      "work": "How Brands Grow",
+      "chapter_or_section": "Chapter 10, \"How advertising works\"",
+      "fundamental": "Positioning/brand: build memory structures and availability broadly enough that the brand is easy to notice, recognize, and choose.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/How Brands Grow - Byron Sharp.pdf",
+      "drive_link": "https://drive.google.com/file/d/1v-1gh4_y8s4yauwnVTEpphSBhpEBbBJE/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history records through Chapter 9; canon prep must verify the local PDF's Chapter 10 heading and assign a bounded section under 60 pages."
+    },
+    {
+      "date": "2026-12-03",
+      "master": "Rory Sutherland",
+      "work": "Alchemy",
+      "chapter_or_section": "Chapter 8, \"The Mind Is Not a Computer\"",
+      "fundamental": "Human desire/psychology: treat apparently irrational preference as evidence of context, status, emotion, or meaning missing from the model.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Alchemy - Rory Sutherland.pdf",
+      "drive_link": "https://drive.google.com/file/d/1N3T4Qh1LHH6_Fibe-8WlW6COvwEiJyN4/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history records through Chapter 7; canon prep must verify the scanned contents for the exact Chapter 8 title and assign a bounded section under 60 pages."
+    },
+    {
+      "date": "2026-12-04",
+      "master": "Eugene Schwartz",
+      "work": "Breakthrough Advertising",
+      "chapter_or_section": "Part II, next unstudied technique after \"The Third Technique of Breakthrough Copy: Gradualization\"",
+      "fundamental": "Tech/strategy: match the form of the message to the prospect's level of awareness so the promise can move without forcing a premature sale.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Breakthrough Advertising Eugene Schwartz.pdf",
+      "drive_link": "https://drive.google.com/file/d/1HMVnMMmOMxmqrZz0Zcb6-dmbTdMZ0ezI/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history records the Second, Third, Fifth, and Sixth techniques but not the intervening technique; canon prep must inspect the PDF contents, confirm the exact heading, and assign only that bounded section under 60 pages."
+    },
+    {
+      "date": "2026-12-05",
+      "master": "Donald Miller",
+      "work": "Building a StoryBrand",
+      "chapter_or_section": "\"The StoryBrand Marketing Roadmap\"",
+      "fundamental": "Distribution/growth: turn a clear promise into a repeatable path from attention to relationship, action, and referral.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Building a Stroybrand.epub",
+      "drive_link": "https://drive.google.com/file/d/1aaOJXEmL4E47Xz5mkpLl--M1KuJ5wnl5/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. The EPUB contents list The StoryBrand Marketing Roadmap after Chapter 13 and canon history does not record it; canon prep should assign the complete bounded section and verify its EPUB split boundary."
+    },
+    {
+      "date": "2026-12-06",
+      "master": "John Caples",
+      "work": "Tested Advertising Methods",
+      "chapter_or_section": "Chapter 8, next unstudied chapter after \"The Use of Pictures\"",
+      "fundamental": "Writing/taste: use every element of commercial copy to clarify, dramatize, or intensify the selling idea instead of decorating it.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Tested Advertising Methods.pdf",
+      "drive_link": "https://drive.google.com/file/d/16fm09bdOkdiH8MZwoTKFnOXV16fJcZOZ/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history records through Chapter 7; canon prep must verify the scanned edition's exact Chapter 8 heading and bound the reading under 60 pages."
+    }
+  ],
+  "created_at_ist": "2026-11-29T18:00:00+05:30",
+  "created_by": "weekly-program-agent"
+}
