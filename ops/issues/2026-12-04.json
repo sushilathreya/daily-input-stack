@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-04",
+  "displayDate": "Friday, 4 December 2026",
+  "issueNumber": 125,
+  "title": "Turn a clear story into a repeatable growth path.",
+  "eyebrow": "The Apprentice's Desk",
+  "dek": "In \"The StoryBrand Marketing Roadmap,\" Donald Miller turns a clear BrandScript into five practical systems for making a business easier to understand, enter, and recommend.",
+  "meta": {
+    "canon": "Donald Miller, <em>Building a StoryBrand</em>",
+    "study": "30-40 min",
+    "practice": "one roadmap implementation audit"
+  },
+  "marginNote": {
+    "label": "Apprenticeship Note",
+    "body": "Clarity compounds when it is turned into a system. A strong message should show up in the one-liner, the lead generator, the follow-up sequence, and the referral path."
+  },
+  "canon": {
+    "author": "Donald Miller",
+    "work": "Building a StoryBrand",
+    "chapter": "The StoryBrand Marketing Roadmap",
+    "chapterLabel": "The StoryBrand Marketing Roadmap (five almost-free implementation steps)",
+    "field": "storytelling / marketing systems / growth",
+    "pageRange": "Complete EPUB section \"The StoryBrand Marketing Roadmap\" from index_split_035.html through the end of the roadmap section in index_split_045.html; stop before any material outside the roadmap.",
+    "pageCount": 11,
+    "stopPoint": "Stop at the end of the StoryBrand Marketing Roadmap section in index_split_045.html. Do not continue into the closing material outside the named roadmap section.",
+    "allowRepeat": false,
+    "source": {
+      "kind": "local_epub",
+      "localPath": "/Users/sushil/Documents/Operation Alpine Thunder/Books/Building a Stroybrand.epub",
+      "driveUrl": "https://drive.google.com/file/d/1aaOJXEmL4E47Xz5mkpLl--M1KuJ5wnl5/view?usp=drivesdk",
+      "booksFolderUrl": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "parserPreflight": {
+        "status": "manual_verified",
+        "classification": "epub_toc_and_split_file_boundary_verification",
+        "tool": "local EPUB archive and HTML inspection",
+        "nativeTextPages": "The local EPUB TOC identifies The StoryBrand Marketing Roadmap at index_split_035.html. The named roadmap continues through index_split_045.html, whose closing text ends the roadmap before the book's outside closing material.",
+        "tableOfContentsVerified": true,
+        "notes": "The VPS copy at /home/sushil/studying-the-masters/Books/Building a Stroybrand.epub was inspected directly. Canon history records StoryBrand through Chapter 13, but not The StoryBrand Marketing Roadmap; this is the next distinct source-available weekly-program reading after the invalid/repeated Schwartz assignment."
+      }
+    },
+    "sourceLinks": {
+      "readOnPhone": "https://drive.google.com/file/d/1aaOJXEmL4E47Xz5mkpLl--M1KuJ5wnl5/view?usp=drivesdk",
+      "booksFolder": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "copyOpenCommand": "open \"/Users/sushil/Documents/Operation Alpine Thunder/Books/Building a Stroybrand.epub\""
+    },
+    "heading": "Make the message do useful work after the reading ends.",
+    "standfirst": "Read \"The StoryBrand Marketing Roadmap\" from Donald Miller's <em>Building a StoryBrand</em>. Study how a clear BrandScript becomes a one-liner, a lead generator, an automated follow-up path, and a referral system, then stop at the end of the roadmap.",
+    "readerIntro": "Read this as a study of implementation. Mark each place where Miller turns clarity into a repeatable customer path: a sentence that earns attention, an asset that captures interest, a sequence that builds trust, or a mechanism that invites referral. Then audit one business and identify the missing step between being understood and being chosen. Stop at the end of the StoryBrand Marketing Roadmap.",
+    "blocks": [
+      {
+        "label": "01 / Compress the promise",
+        "paragraphs": [
+          "Miller begins with the one-liner: a compact way to explain the value a business provides.",
+          "Notice what the sentence must make clear before a prospect has any reason to keep listening."
+        ]
+      },
+      {
+        "label": "02 / Give attention somewhere to go",
+        "paragraphs": [
+          "A lead generator turns a clear message into a useful next step that can begin a relationship.",
+          "Mark how the offer solves a real problem before asking for a larger commitment."
+        ]
+      },
+      {
+        "label": "03 / Build the follow-up path",
+        "paragraphs": [
+          "The roadmap treats follow-up as a system for continuing to clarify value, not as a sequence of disconnected pitches.",
+          "Identify the order in which trust, usefulness, and the call to action are allowed to develop."
+        ]
+      },
+      {
+        "label": "04 / Audit one growth path",
+        "paragraphs": [
+          "Choose one business and map its path from first explanation to lead capture, follow-up, purchase, and referral.",
+          "Name the single missing or confusing step that most limits the promise's ability to produce action."
+        ]
+      }
+    ],
+    "passageAnchors": [
+      "The StoryBrand Marketing Roadmap",
+      "Create a One-liner",
+      "Create a Lead Generator and Collect E-mail Addresses",
+      "Create an Automated E-Mail Drip Campaign",
+      "referral system"
+    ],
+    "closeReading": [
+      "What makes Miller's one-liner more useful than a generic description of the company?",
+      "How does the lead generator give a prospect a meaningful next step instead of merely collecting contact information?",
+      "What sequence does the roadmap use to move from clarity to trust and then to action?",
+      "Where does the roadmap turn existing customers into a source of referrals without making the relationship feel extractive?",
+      "Audit one business: which step from explanation to referral is missing, and what would make it easier to complete?"
+    ]
+  },
+  "principle": {
+    "heading": "Turn clarity into a path people can follow.",
+    "body": "A clear message becomes a growth system when it gives attention a useful next step, continues the conversation, and makes recommendation natural.",
+    "exampleLabel": "One example",
+    "example": "A consultancy can replace a vague request to \"book a call\" with a clear one-liner, a short diagnostic guide, a helpful follow-up sequence, and a referral asset that lets a satisfied client introduce the service without becoming its salesperson.",
+    "practiceLabel": "Deliberate practice - 15 minutes",
+    "practice": "Choose one business. Write its one-liner, name the lead generator, sketch three useful follow-up messages, and describe the referral asset. Circle the first missing step."
+  },
+  "output": {
+    "heading": "Make the next helpful action obvious.",
+    "body": "The roadmap is a reminder that persuasion is not finished when the audience understands the promise. Understanding must lead somewhere useful, repeatable, and easy to share."
+  },
+  "signals": {
+    "status": "morning_signals_added",
+    "fieldNotesHeading": "Signals to carry into the work",
+    "fieldNotes": [
+      {
+        "title": "Reese's turns a seasonal product into a repeatable story world",
+        "source": "Marketing Dive",
+        "sourceDate": "2026-12-03",
+        "url": "https://www.marketingdive.com/news/reeses-reimagines-christmas-traditions-with-peanut-butter-tree-farm/876208/",
+        "whatHappened": "Reese's launched a holiday campaign around its Peanut Butter Trees with two spots, an episodic social series, creator partnerships, earned media, and an experiential activation.",
+        "whyItMatters": "The campaign makes a product feature legible as a larger ritual, then gives the idea multiple places to travel. The message is not repeated mechanically; it is re-expressed across formats and contexts.",
+        "watch": "Watch whether the episodic and experiential extensions create memory and participation beyond the initial ads, or simply multiply impressions.",
+        "collectedAt": "2026-12-04"
+      },
+      {
+        "title": "OpenAI and Salesforce put the next action inside the workflow",
+        "source": "OpenAI",
+        "sourceDate": "2026-12-02",
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+        "whatHappened": "OpenAI and Salesforce announced new sales, marketing, and revenue-operations workflows in ChatGPT, including campaign preparation, performance assessment, follow-ups, and quote routing using existing Salesforce data and controls.",
+        "whyItMatters": "The product story is strongest where it connects capability to a familiar job and a concrete next step. Integrating with the system of record reduces the gap between understanding what to do and doing it.",
+        "watch": "Watch which workflows earn repeated use after the novelty fades, especially where approvals and permissions remain part of the path.",
+        "collectedAt": "2026-12-04"
+      },
+      {
+        "title": "Holiday demand is stronger, more physical, and more AI-assisted than the mood suggests",
+        "source": "Retail Dive",
+        "sourceDate": "2026-12-02",
+        "url": "https://www.retaildive.com/news/nrf-holiday-retail-sales-forecast-record-black-friday-shopping/876006/",
+        "whatHappened": "Retail Dive reported that nearly 220 million people shopped from Thanksgiving through Cyber Monday, with stores outpacing e-commerce on Sunday and more than half of weekend shoppers using AI for lists, recommendations, or image searches.",
+        "whyItMatters": "The discovery path is becoming hybrid: shoppers can use AI to narrow the choice, then still want physical confidence and immediacy. A clear promise must survive the handoff between recommendation, research, and purchase.",
+        "watch": "Watch whether retailers design the AI-to-store transition deliberately, rather than treating AI discovery and physical conversion as separate channels.",
+        "collectedAt": "2026-12-04"
+      }
+    ],
+    "tweets": [
+      {
+        "collectedAt": "2026-12-04",
+        "sourceDate": "2026-12-03",
+        "feed": "for_you",
+        "author": "Harsha from Slashy",
+        "handle": "GaddipatiHarsha",
+        "title": "A product fragment on turning capability into behavior",
+        "summary": "This fragment is useful because it names the behavioral question behind a new capability. The important test is not whether the feature is impressive, but whether it changes a repeated workflow enough for the user to adopt it.",
+        "text": "Introducing Prose, a writing model from @slashylabs that pushes the quality frontier.\n\nProse is already used in production to personalize outbound for AI SDRs, write engaging blog posts for SEO agencies, humanize conversational agents, and write viral social media posts, among other tasks.\n\nProse reads as human to detectors like @pangram and @GPTZeroAI 92% of the time, compared to 3% for frontier models.\n\nIts purpose is not to beat AI detectors. Its purpose is to let LLMs write at the same standard they code at.\n\nIn a blind preference test, readers ranked Prose over frontier models 94% of the time.\n\nAll content in this post is generated by Prose.\n\n(1/12)",
+        "url": "https://x.com/GaddipatiHarsha/status/2128546643347988749"
+      }
+    ],
+    "tweetHeading": "One fragment from the timeline worth carrying into the work."
+  }
+}
