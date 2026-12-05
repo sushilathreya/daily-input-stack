@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-05",
+  "status": "published_and_emailed",
+  "delivery_status": "on_time",
+  "target_inbox_time_ist": "2026-12-05 10:00:00 IST",
+  "local_verified": true,
+  "git_commit": "ba3f68173ec61310836e5acc2fad9b90c6a3701c",
+  "github_pages_run_id": "",
+  "live_verified": true,
+  "live_url": "https://sushilathreya.github.io/daily-input-stack/",
+  "live_checks": [
+    "Saturday, 5 December 2026",
+    "Issue 126",
+    "Make conviction visible in the copy."
+  ],
+  "email_recipient": "stickmansubscriptions@gmail.com",
+  "email_sent": true,
+  "email_subject": "Studying the Masters - 5 December 2026",
+  "gmail_message_id": "01a24472-cb91-7165-9b2a-8fa68f79735c",
+  "completed_at_ist": "2026-12-05 09:55:03 IST"
+}
