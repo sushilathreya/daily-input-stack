@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-06",
+  "displayDate": "Sunday, 6 December 2026",
+  "issueNumber": 127,
+  "title": "Make the first paragraph earn the next one.",
+  "eyebrow": "The Apprentice's Desk",
+  "dek": "In Chapter 9 of <em>Tested Advertising Methods</em>, John Caples shows how an advertisement's opening paragraph can turn immediate reader interest into a reason to keep reading.",
+  "meta": {
+    "canon": "John Caples, <em>Tested Advertising Methods</em>",
+    "study": "25-35 min",
+    "practice": "one opening-paragraph audit"
+  },
+  "marginNote": {
+    "label": "Apprenticeship Note",
+    "body": "The first paragraph has one job before all others: make the reader feel that continuing is in their interest."
+  },
+  "canon": {
+    "author": "John Caples",
+    "work": "Tested Advertising Methods",
+    "chapter": "How to Write the First Paragraph",
+    "chapterLabel": "Chapter 9, \"How to Write the First Paragraph\" (bounded opening section)",
+    "field": "advertising / copywriting / persuasion",
+    "pageRange": "Printed pages 91-100 in the local scanned edition; begin at Chapter 9, \"How to Write the First Paragraph,\" and read the bounded opening section through printed page 100.",
+    "pageCount": 10,
+    "stopPoint": "Stop at the end of printed page 100, before Chapter 10, \"Right and Wrong Methods of Writing Copy,\" begins.",
+    "allowRepeat": false,
+    "source": {
+      "kind": "local_scanned_pdf",
+      "localPath": "/Users/sushil/Documents/Operation Alpine Thunder/Books/Tested Advertising Methods.pdf",
+      "driveUrl": "https://drive.google.com/file/d/16fm09bdOkdiH8MZwoTKFnOXV16fJcZOZ/view?usp=drivesdk",
+      "booksFolderUrl": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "parserPreflight": {
+        "status": "manual_verified",
+        "classification": "scanned_pdf_contents_and_rendered_page_boundary_verification",
+        "tool": "local scanned PDF contents and page-sequence inspection",
+        "nativeTextPages": "The VPS source sequence places Chapter 8, Putting Enthusiasm Into Advertising Copy, on printed pages 81-90; Chapter 9 opens on printed page 91. The assigned opening section runs through printed page 100 and stops before Chapter 10.",
+        "tableOfContentsVerified": true,
+        "notes": "Canon history records Caples through Chapter 8 on 2026-12-05. The scheduled Chapter 8 assignment for 2026-12-06 was rejected as a repeat; Chapter 9 is the next distinct reading in the same local source."
+      }
+    },
+    "sourceLinks": {
+      "readOnPhone": "https://drive.google.com/file/d/16fm09bdOkdiH8MZwoTKFnOXV16fJcZOZ/view?usp=drivesdk",
+      "booksFolder": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "copyOpenCommand": "open \"/Users/sushil/Documents/Operation Alpine Thunder/Books/Tested Advertising Methods.pdf\""
+    },
+    "heading": "Give the reader a reason to continue.",
+    "standfirst": "Read the bounded opening of Chapter 9, \"How to Write the First Paragraph,\" from John Caples's <em>Tested Advertising Methods</em> on printed pages 91-100. Study how an opening converts attention into involvement, then stop at printed page 100.",
+    "readerIntro": "Read this as a study of the first bridge between headline and sales argument. Mark where Caples makes the opening relevant, specific, or surprising enough to overcome indifference. Then audit one advertisement: name the reader's immediate interest, the first useful thought, and the point where the copy either earns or loses the next sentence. Stop at printed page 100.",
+    "blocks": [
+      {
+        "label": "01 / Protect the reader's interest",
+        "paragraphs": [
+          "Notice what Caples says the opening paragraph must do immediately after the headline.",
+          "Mark any sentence that begins from the reader's concern rather than from the advertiser's desire to introduce itself."
+        ]
+      },
+      {
+        "label": "02 / Continue the promise",
+        "paragraphs": [
+          "Study how the first paragraph can carry the headline's thought forward instead of restarting the advertisement.",
+          "Ask what information, tension, or benefit gives the reader a reason to read one more line."
+        ]
+      },
+      {
+        "label": "03 / Use the interrupting idea carefully",
+        "paragraphs": [
+          "Look for openings that create curiosity through a concrete fact, contrast, or unexpected turn.",
+          "Separate a useful interruption from a clever device that attracts attention without advancing the sale."
+        ]
+      },
+      {
+        "label": "04 / Run one opening audit",
+        "paragraphs": [
+          "Choose one advertisement and name the reader's immediate interest, the promise carried from the headline, and the strongest first thought.",
+          "Rewrite the opening so the next sentence feels like the natural consequence of something the reader already wants to know."
+        ]
+      }
+    ],
+    "passageAnchors": [
+      "How to Write the First Paragraph",
+      "salesmanship in print",
+      "first paragraph",
+      "reader's interest",
+      "interrupting idea"
+    ],
+    "closeReading": [
+      "What does Caples say the first paragraph must accomplish after the headline?",
+      "Where does the opening begin from the reader's interest rather than the advertiser's introduction?",
+      "How does a strong first paragraph continue the headline's promise without merely repeating it?",
+      "Which interrupting idea creates useful curiosity, and what keeps it connected to the sale?",
+      "Choose one advertisement: what would make its next sentence feel necessary to the reader?"
+    ]
+  },
+  "principle": {
+    "heading": "The opening should make continuation feel valuable.",
+    "body": "A first paragraph earns attention by advancing a reader-relevant thought, not by announcing that the advertiser is ready to speak.",
+    "exampleLabel": "One example",
+    "example": "A bookkeeping service can open with its company history, or it can begin with the moment a small-business owner discovers that last month's apparent profit concealed a cash shortfall.",
+    "practiceLabel": "Deliberate practice - 15 minutes",
+    "practice": "Choose one advertisement. Underline the reader's immediate interest, circle the sentence that carries the headline forward, and rewrite the opening so every line earns the next."
+  },
+  "output": {
+    "heading": "Let the first paragraph continue the reader's question.",
+    "body": "The strongest opening does not ask for attention as a favor. It answers the question the headline created and makes the next part of the argument worth reading."
+  },
+  "signals": {
+    "status": "morning_signals_added",
+    "fieldNotesHeading": "Signals to carry into the work",
+    "fieldNotes": [
+      {
+        "title": "Security news makes an abstract risk concrete",
+        "source": "OpenAI",
+        "sourceDate": "2026-12-05",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "whatHappened": "OpenAI and Anthropic disclosed weaknesses in some cryptography used to protect the internet, while emphasizing that NIST's post-quantum standards are unaffected and that the issue is not an immediate public threat.",
+        "whyItMatters": "The opening earns attention by naming both the concrete consequence and the boundary of the risk. Specificity prevents an important warning from becoming vague alarm.",
+        "watch": "Watch whether technical announcements lead with the reader's practical question—what is affected, what is not, and what happens next—before expanding into background.",
+        "collectedAt": "2026-12-06"
+      },
+      {
+        "title": "Dots moves a product promise into the user's day",
+        "source": "OpenAI",
+        "sourceDate": "2026-12-02",
+        "url": "https://openai.com/news/product-releases/?display=list",
+        "whatHappened": "OpenAI announced that ChatGPT Dots are available to ChatGPT Plus users worldwide as a proactive assistant for everyday tasks across apps, home, and work.",
+        "whyItMatters": "The message becomes easier to continue when a broad capability is attached to recognizable situations. Readers can test the promise against their own routine instead of decoding a category label.",
+        "watch": "Watch which examples make the assistant feel useful rather than merely more capable: the first use case will set the reader's mental model.",
+        "collectedAt": "2026-12-06"
+      },
+      {
+        "title": "A driverless launch has to answer the ordinary rider's question",
+        "source": "TechCrunch",
+        "sourceDate": "2026-12-02",
+        "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+        "whatHappened": "Motional launched a fully driverless robotaxi service in Las Vegas through Uber after pausing an earlier deployment to overhaul its self-driving system with an AI-first approach.",
+        "whyItMatters": "The strongest part of the story is not the technical milestone alone; it is the stated shift toward a robotaxi built for everyday riders. A new capability needs a human-scale reason to matter.",
+        "watch": "Watch whether product launches explain the changed experience for a normal user before asking the audience to admire the underlying system.",
+        "collectedAt": "2026-12-06"
+      },
+      {
+        "title": "Holiday shopping is asking for confidence, not only convenience",
+        "source": "Associated Press",
+        "sourceDate": "2026-11-29",
+        "url": "https://apnews.com/article/6178b8387c827d72244cf754093a5424",
+        "whatHappened": "The Associated Press reported that Cyber Monday was on track for record online spending, while shoppers were also buying everyday essentials and comparing prices closely in a budget-conscious season.",
+        "whyItMatters": "The decision is not simply online versus offline or cheap versus expensive. Value, timing, and confidence shape the action, so a persuasive offer has to make the reason to buy clear under real pressure.",
+        "watch": "Watch which messages convert urgency into a decision without relying on discount language alone.",
+        "collectedAt": "2026-12-06"
+      },
+      {
+        "title": "Creators are becoming part of the shopping argument",
+        "source": "Marketing Dive",
+        "sourceDate": "2026-12-04",
+        "url": "https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/",
+        "whatHappened": "Marketing Dive reported that creators are central to holiday playbooks as brands use them for targeted reach, content production, and social commerce; smaller creators can bring higher engagement while employee advocates are also growing.",
+        "whyItMatters": "The opening is more credible when the messenger already lives near the audience's decision. A creator's role is not just extra distribution; it can supply the context that makes the product relevant.",
+        "watch": "Watch whether creator-led openings add lived evidence and a clear use case, or merely borrow familiarity without advancing the purchase story.",
+        "collectedAt": "2026-12-06"
+      }
+    ],
+    "tweets": [
+      {
+        "collectedAt": "2026-12-06",
+        "sourceDate": "2026-12-05",
+        "feed": "for_you",
+        "author": "Tuan Le",
+        "handle": "tuanle",
+        "title": "The hook should belong to the audience",
+        "summary": "This fragment is useful beside Caples because it makes the same opening test contemporary: the hook should begin with the audience's topic and situation, not the product's desire to announce itself.",
+        "text": "The Art of Going Viral (Without Being Creative)\n\n0:00 Most viral videos aren't original\n1:03 Why creativity is a trap\n1:34 The algorithm pushes what's familiar\n2:21 The 3 layers: topic, format, hook\n3:23 Your hook should be about your audience, not your product\n4:09 \"Hey chef\" restaurant: 200 views → millions\n4:57 Buldak: dropping copied food formats into the brand\n5:58 Stan: the \"how much do you pay for rent\" office tour\n6:13 You don't need to be creative, you need to be observant",
+        "url": "https://x.com/tuanle/status/2129259551019118747"
+      }
+    ],
+    "tweetHeading": "One fragment from the timeline worth carrying into the work."
+  }
+}

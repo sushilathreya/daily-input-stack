@@ -1,0 +1,1213 @@
+{
+  "date": "2026-12-06",
+  "capturedAtIST": "2026-12-06 11:00:12",
+  "command": "bird-readonly home --json plus bird-readonly home --following --json",
+  "readonlyOnly": true,
+  "minimumSelectionRequired": 1,
+  "rawCounts": {
+    "for_you": 80,
+    "following": 80
+  },
+  "candidates": [
+    {
+      "id": "2129056942425297275",
+      "url": "https://x.com/KillaKreww/status/2129056942425297275",
+      "text": "YouTuber LukeProof TRAPPED himself in his room until he made $100,000 and he ended up successfully completing his goal 41 days later after 2,800+ cold calls, 190+ sales calls, & 42,000 total messages sent 🤯🔥\n\nLuke spent the initial few weeks creating a software to improve online business and he got 4 business to pay him $25K each 💰👀",
+      "createdAt": "Sat Dec 05 03:35:05 +0000 2026",
+      "author": "Killa 🌺",
+      "handle": "KillaKreww",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 42,
+        "reposts": 191,
+        "likes": 4667
+      },
+      "score": 57.3
+    },
+    {
+      "id": "2128168051225088297",
+      "url": "https://x.com/deepstash/status/2128168051225088297",
+      "text": "They lied to you about fitting in.\n\nThe new girl didn't try to be liked, and that's exactly why everyone noticed her. ✨\n\nLearn the psychology of first impressions on Deepstash.",
+      "createdAt": "Wed Dec 02 16:42:57 +0000 2026",
+      "author": "Deepstash",
+      "handle": "deepstash",
+      "feed": "following",
+      "metrics": {
+        "replies": 60,
+        "reposts": 131,
+        "likes": 3010
+      },
+      "score": 55.5
+    },
+    {
+      "id": "2129076297951322265",
+      "url": "https://x.com/ziwenxu_/status/2129076297951322265",
+      "text": "As Poteto said we can only prompt what we know. So here's the game dev vocabulary to feed your AI to help you to build the game.\n\nGame feel\n\n- Coyote time\n- Jump buffering\n- Input buffering\n- Hitstop\n- Impact frame\n- Screen shake / trauma\n- Camera lead / look-ahead\n- Camera damping / smoothing\n- Acceleration curves\n- Deceleration / friction curves\n- Air control\n- Variable jump height\n- Apex hang / gravity modulation\n- Fast fall\n- Corner correction\n- Ledge forgiveness\n- Step-up / step offset\n- Slope handling\n- Animation cancelling\n- Animation principles (anticipation, follow-through, overshoot)\n- Squash and stretch\n- Easing curves\n- Root motion\n- Motion matching\n- Inverse kinematics (IK) / foot planting\n- Procedural animation\n- Ragdoll / active ragdoll\n- Juice\n- Feedback layering (sound + visual + haptic)\n- Haptics / rumble\n- Adaptive triggers\n- Aim assist / magnetism\n- Input dead zones / response curves\n- Turn rate / sensitivity curves\n- Readability / telegraphing\n- Weight / heft\n- Momentum preservation\n\nFun and motivation\n\n- Core loop\n- Meta loop\n- Flow\n- Emergence\n- Systemic design\n- Affordance\n- Signifiers\n- Discoverability / secrets\n- Variable reward\n- Intrinsic vs extrinsic motivation\n- Mastery curve\n- Difficulty curve / pacing\n- Rubber-banding (difficulty)\n- Risk vs reward\n- Meaningful choice\n- Player agency\n- Player expression\n- Sandbox / toybox\n- Environmental storytelling\n- Ambient life\n- Points of interest density\n- Weenies / landmarks (navigation magnets)\n- Golden path\n- Breadcrumbing\n-Onboarding / first-time user experience (FTUE)\n- Teach by doing\n- Diegetic UI\n- Social presence\n- Collections / completionism\n- Daily rhythm / day-night routines\n- Photo mode\n- Replayability\n\nResponsiveness\n\n- Perceived latency\n- Optimistic UI\n- Graceful degradation\n- Progressive enhancement\n- Skeleton screens / placeholders\n- Instant feedback\n- Debounce / throttle\n- Prefetching\n- Loading masking (corridors, elevators, fades)\n\nInterface\n\n- Progressive disclosure\n- Information scent\n- Visual hierarchy\n- Gestalt principles\n- Fitts's law\n- Hick's law\n- Recognition over recall\n- Consistency / standards\n- Mental model\n- Wayfinding\n- Minimap / compass\n- Waypoints / markers\n- Contextual prompts\n- Focus states / controller navigation\n- Readable text at distance (legibility)\n- Safe area / overscan\n- Accessibility (remapping, subtitles, colour-blind modes, motion comfort)\n- Localization\n\nResponsiveness and multiplayer\n\n- Client-side prediction\n- Server reconciliation\n- Rubber-banding (network)\n- Entity interpolation\n- Extrapolation / dead reckoning\n- Lag compensation / rewind\n- Rollback netcode\n- Authoritative server\n- Tick rate\n- Snapshot compression / delta encoding\n- Interest management / relevancy\n- Jitter buffer\n- Clock synchronization\n- Input-to-photon latency\n- Bandwidth budget\n- Cheat resistance\n- Systems correctness\n- Liveness\n- Deadlock freedom\n- Livelock\n- Starvation\n- Race conditions\n- Linearizability\n- Serializability\n- Eventual consistency\n- Idempotency\n- Atomicity\n- Determinism\n- Fixed timestep\n- Floating-point determinism\n- Large-world coordinates / origin rebasing\n- Invariants\n- Vacuously true\n- Fuzzing\n- Property-based testing\n- Golden / snapshot tests\n- Regression gates\n\nPerformance\n\n- Frame budget\n- Frame pacing\n- Percentile frame times (p99 / 1 % lows)\n- Hitches / stutter\n- CPU-bound vs GPU-bound\n- Bandwidth-bound / fill-rate-bound\n- Draw calls\n- State changes\n- Instancing / batching\n- GPU-driven rendering\n- Indirect draws\n- LOD (level of detail)\n- HLOD\n- Impostors\n- Culling (frustum, occlusion, distance, small-object)\n- Hierarchical Z-buffer (HZB)\n- Streaming\n- Asset compression (texture, mesh)\n- Shader precompilation / pipeline cache\n- Shader permutations\n- Register pressure / occupancy\n- Async compute\n- Time slicing / amortization\n- Job system / multithreading\n- Data-oriented design / cache locality\n- Memory pools / allocation-free frames\n- Dynamic resolution / upscaling\nVariable rate shading (VRS)\n- Profiling / GPU timers\n- Overdraw\n- Thermal throttling\n\nLight\n\n- PBR (physically based rendering)\n- Linear colour space\n- HDR rendering\n- Global illumination (GI)\n- Multi-bounce GI\n- Path tracing\n- Ray tracing (hardware ray queries)\n- BVH / BLAS / TLAS\n- Radiance cache / irradiance cache\n- DDGI (dynamic diffuse GI probes)\n- Surfels\n- Voxel GI\n- Screen-space GI (SSGI)\n- ReSTIR (DI / GI)\n- Importance sampling\n- Next-event estimation\n- Russian roulette\n- Light probes / reflection probes\n- Image-based lighting (IBL)\n- Area lights\n- Photometric lights / IES profiles\n- Light clustering / tiled lighting\n- Emissive surfaces\n- Caustics\n- Physically based sun and sky intensity\n\nShadows and darkness\n\n- Shadow maps\n- Cascaded shadow maps\n- Virtual shadow maps\n- Ray-traced shadows\n- PCF / PCSS soft shadows\n- Contact shadows\n- Shadow bias / acne / peter-panning\n- Ambient occlusion (SSAO / GTAO / RTAO)\n- Specular occlusion\n- Bent normals\n- Capsule shadows (characters)\n\nMaterials and surfaces\n\n- BRDF\n- GGX / microfacet model\n- Multi-scatter / energy compensation\n- Clear coat\n- Sheen\n- Anisotropy\n- Subsurface scattering (SSS)\n- Translucency / transmission\n- Thin-film interference\n- Fresnel\n- Roughness / metalness workflow\n- Normal mapping\n- Parallax occlusion mapping (POM)\n- Displacement / tessellation\n- Detail maps\n- Triplanar mapping\n- Texture bombing / anti-tiling\n- Decals\n- Weathering / wear masks\n- Wetness / puddles\n- Snow / dust accumulation\n- Texel density\n- Virtual texturing\n- Scanned / photogrammetry materials\n- Material layering / blending\n\nReflections\n\n- Screen-space reflections (SSR)\n- Ray-traced reflections\n- Planar reflections\n- Reflection probes / box projection\n- Glossy reflections\n- Hybrid reflections (screen-space + ray traced + probe fallback)\n\nSky, air and water\n\n- Physically based sky / atmospheric scattering\n- Aerial perspective\n- Volumetric fog / froxels\n- God rays / light shafts\n- Volumetric clouds\n- Participating media\n- Height fog\n- Rain / rain streaks / splashes\n- FFT ocean\n- Foam / whitecaps\n- Shoreline wetness\n- Underwater scattering / absorption\n- Refraction\n\nCamera\n\n- Tone mapping (ACES / AgX)\n- Exposure / eye adaptation\n- Colour grading / LUT\n- White balance\n- Physical camera (aperture, shutter, ISO)\n- Depth of field / bokeh\n- Motion blur\n- Bloom / glare\n- Lens flare\n- Chromatic aberration\n- Vignetting\n- Film grain / sensor noise\n- Lens distortion\n- Halation\n- Image stability\n- TAA (temporal anti-aliasing)\n- TAAU / temporal upscaling\n- MSAA / FXAA / SMAA\n- Ghosting\n- Disocclusion\n- Motion vectors\n- Denoising (SVGF / a-trous)\n- Specular aliasing\n- Mip mapping\n- Anisotropic filtering\n- Temporal stability / flicker\n- Blue noise / dithering\n\nGeometry and detail\n\n- Virtualized geometry / meshlets\n- Mesh shaders\n- Alpha to coverage\n- Alpha testing vs alpha blending\n- Order-independent transparency\n- Hair and fur strands\n- Cloth simulation\n- Skinning / blend shapes\n- Silhouette detail\n- Bevelled edges / edge wear\n\nNature\n\n- Foliage translucency\n- Wind animation (trunk, branch, leaf)\n- Grass blades\n- Procedural scattering\n- Biome / ecotope rules\n- Tree growth models (space colonization, L-systems)\n- Leaf litter\n- Terrain blending (objects into ground)\n- Erosion / hydrology\n\nAudio\n\n- Spatial audio / HRTF\n- Occlusion / obstruction\n- Reverb zones / convolution reverb\n- Doppler effect\n- Ambience beds\n- Randomized variation (pitch, volume)\n- Audio LOD\n- Adaptive / dynamic music\n- Sound priority / voice limiting\n\nProduction and quality\n\n- Kill switches / feature flags\n- A/B captures\n- Blind review\n- Reference matching (photo targets)\n- Look development\n- Telemetry / heatmaps\n- Playtesting\n- Crash reporting\n- Bisecting regressions\n- Visual regression testing",
+      "createdAt": "Sat Dec 05 04:52:00 +0000 2026",
+      "author": "Ziwen",
+      "handle": "ziwenxu_",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 64,
+        "reposts": 148,
+        "likes": 2799
+      },
+      "score": 55.3
+    },
+    {
+      "id": "2129216804883255807",
+      "url": "https://x.com/therosieum/status/2129216804883255807",
+      "text": "a good case study for:\n\n- narrative ownership: if you don't own the story of your mistake, the internet will\n- turning the L into another product launch\n- how self-deprecation moves a brand from defendant to narrator\n- the difference between brand reputation and brand affection",
+      "createdAt": "Sat Dec 05 14:10:19 +0000 2026",
+      "author": "rosie",
+      "handle": "therosieum",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 7,
+        "reposts": 31,
+        "likes": 1516
+      },
+      "score": 52.1
+    },
+    {
+      "id": "2129021032702898640",
+      "url": "https://x.com/taylor_/status/2129021032702898640",
+      "text": "i need to know how they got both grocery bags to rip at the exact same time in home alone https://t.co/gKwLH2ez1c",
+      "createdAt": "Sat Dec 05 01:12:24 +0000 2026",
+      "author": "taylor",
+      "handle": "taylor_",
+      "feed": "following",
+      "metrics": {
+        "replies": 472,
+        "reposts": 991,
+        "likes": 38960
+      },
+      "score": 50.3
+    },
+    {
+      "id": "2129107052400361597",
+      "url": "https://x.com/yashv_r/status/2129107052400361597",
+      "text": "Was working on a US VPN yesterday and had Google Maps open to check the air quality in India.\n\nA few hours later, I turned the VPN off and refreshed the same tab.\n\nA lot of the map had turned green. I was quite surprised, so I looked into it. https://t.co/hucIJpg50D",
+      "createdAt": "Sat Dec 05 06:54:12 +0000 2026",
+      "author": "Yashveer",
+      "handle": "yashv_r",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 150,
+        "reposts": 1025,
+        "likes": 8141
+      },
+      "score": 48.6
+    },
+    {
+      "id": "2129301820518678958",
+      "url": "https://x.com/htomufc/status/2129301820518678958",
+      "text": "Pretty interesting how people look at this tweet and think the league from 3rd down, is shit. How can it be? All three teams in the relegation zone play European football, any single club is capable of taking points off another. Sunderland to Chels just a couple of weeks ago, an example. Brentford against Arsenal. Take your pick. The standard average level of the teams from 3rd-20th is the toughest group of sides I’ve seen. Hence why this league always goes deep in every European competition. Do you know who the only team who’s coming into the weekends games with back to back league wins was? Newcastle. It’s ridiculously competitive.",
+      "createdAt": "Sat Dec 05 19:48:09 +0000 2026",
+      "author": "h",
+      "handle": "htomufc",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 72,
+        "reposts": 644,
+        "likes": 8245
+      },
+      "score": 48.1
+    },
+    {
+      "id": "2129259551019118747",
+      "url": "https://x.com/tuanle/status/2129259551019118747",
+      "text": "The Art of Going Viral (Without Being Creative)\n\n0:00 Most viral videos aren't original\n1:03 Why creativity is a trap\n1:34 The algorithm pushes what's familiar\n2:21 The 3 layers: topic, format, hook\n3:23 Your hook should be about your audience, not your product\n4:09 \"Hey chef\" restaurant: 200 views → millions\n4:57 Buldak: dropping copied food formats into the brand\n5:28 Stan: the \"how much do you pay for rent\" office tour\n5:58 Why most people hit a wall\n6:13 Social media is community-building (cleaning company & dentist examples)\n7:14 The 2 years I wasted trying to be creative\n8:00 You don't need to be creative, you need to be observant",
+      "createdAt": "Sat Dec 05 17:00:11 +0000 2026",
+      "author": "Tuan Le",
+      "handle": "tuanle",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 13,
+        "reposts": 27,
+        "likes": 460
+      },
+      "score": 47.5
+    },
+    {
+      "id": "2129078536250024196",
+      "url": "https://x.com/Heatscales/status/2129078536250024196",
+      "text": "time to drop a f*cking BOMB for free\n\nHow to make free AI UGC 2.0 is here\n\nnew kit new workflow: from character creation to hyperrealistic videos and it costs $0\n\ngrab the full 2.0 kit here: https://t.co/OaxUwHWZ8e\n\nit also comes with a video guide https://t.co/CI3WYMQ9GG",
+      "createdAt": "Sat Dec 05 05:00:54 +0000 2026",
+      "author": "Heat",
+      "handle": "Heatscales",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 222,
+        "reposts": 503,
+        "likes": 6498
+      },
+      "score": 47.3
+    },
+    {
+      "id": "2129320687596650930",
+      "url": "https://x.com/ManCity/status/2129320687596650930",
+      "text": "🌟 @Erling enters the top 20 all-time scorers in @premierleague history 🌟 https://t.co/wvPlwiuvQG",
+      "createdAt": "Sat Dec 05 21:03:07 +0000 2026",
+      "author": "Manchester City",
+      "handle": "ManCity",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 189,
+        "reposts": 1141,
+        "likes": 12861
+      },
+      "score": 46.2
+    },
+    {
+      "id": "2129133352372568418",
+      "url": "https://x.com/GaoShanZkk/status/2129133352372568418",
+      "text": "我靠！赶紧上车薅老马的羊毛！！🤯\n\n原价 200 美金一个月的 Grok Ultra，现在直接免费申请！！\n\nGrok 刚刚推出了「Grok for Builders」开发者计划，面向独立开发者、创作者和开源项目维护者。\n\n申请通过后即可获得：\n\n→ Grok Ultra 订阅权益 \n→ Grok Build、Grok Bot 使用额度 \n→ 提前体验最新模型和功能 \n→ 直接与 Grok 官方研发团队沟通\n\n申请非常简单，填个信息表就行\n\n嫌麻烦的，直接把这条内容丢给 Grok Bot，让它帮忙申请就行了！ https://t.co/ov6fgh0c2u",
+      "createdAt": "Sat Dec 05 08:38:43 +0000 2026",
+      "author": "高山仰止（AI 版）",
+      "handle": "GaoShanZkk",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 751,
+        "reposts": 227,
+        "likes": 3273
+      },
+      "score": 45.4
+    },
+    {
+      "id": "2129290978733228484",
+      "url": "https://x.com/signulll/status/2129290978733228484",
+      "text": "if you’re aware of any part of human psychology & have a basic understanding of apps / app store mechanics you can build these types of experiences relatively quickly & monetize well. in fact there are hundreds of these already. \n\nbut manipulating individuals into false sense of closeness / proximity is just unappealing to me personally. this is why we pursue authenticity even though it’s 100000x more difficult to do.",
+      "createdAt": "Sat Dec 05 19:05:04 +0000 2026",
+      "author": "signüll",
+      "handle": "signulll",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 22,
+        "reposts": 3,
+        "likes": 262
+      },
+      "score": 45
+    },
+    {
+      "id": "2129295594175005055",
+      "url": "https://x.com/_svs_/status/2129295594175005055",
+      "text": "Story time. \n\nAt https://t.co/ANi0Dq2oax the mobile teams wanted to refactor the profile view. I said 'on condition that it is covered with tests'. They agreed. \n\nOn a matchmaking app this is complex - who is looking? Paid user? Free user? Make? Female? At whom? Free user? Paid user? Male? Female? Privacy settings? And so on and so forth. \n\nEnd of week 1 they show me their test run. All e2e tests in an emulator. I asked if they were enjoying this. They said no. I said study more. \n\nWeek after something slightly better. Still unsatisfied. I said think. Third week not much different. Then I gave them a hint. \n\nI said you need one function - profile data(user, profile) and as many tests as cases. \n\nThe penny dropped. Three days later they come back beaming. Seems you can write a lot of tests without uncovering the core functions in your codebase. Also you can use all the fancy architectures - MVC, MVVM, room etc - without understanding what they're for. They're for turning the render surface into a pure function of the State. \n\n But once they got it damn they were off to the races. \n\nThey made a spreadsheet then hunted the product team down to get the answer for each case. From the spreadsheet they wrote tests. From the tests emerged the render surface. A few seconds of CI to test 100s of scenarios. \n\nIf your unit tests aren't helping you design better software and get more confidence then probably the problem isn't with unit tests.",
+      "createdAt": "Sat Dec 05 19:23:24 +0000 2026",
+      "author": "svs 🇮🇳",
+      "handle": "_svs_",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 6,
+        "reposts": 4,
+        "likes": 170
+      },
+      "score": 42.9
+    },
+    {
+      "id": "2129279888767029563",
+      "url": "https://x.com/Denche2005/status/2129279888767029563",
+      "text": "where the big money on X is right now:\n\n- launch strategist for AI brands\n- X growth consultant\n- Grok Bot setup for creators\n- X article writer\n- newsletter operator\n- head of content for startups\n- brand storyteller\n\nnobody hires you for these from a CV. they hire you because they watched you do it on X.",
+      "createdAt": "Sat Dec 05 18:21:00 +0000 2026",
+      "author": "Denys Cherednychenko",
+      "handle": "Denche2005",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 37,
+        "reposts": 1,
+        "likes": 92
+      },
+      "score": 42.3
+    },
+    {
+      "id": "2129223788659364073",
+      "url": "https://x.com/buildwith_david/status/2129223788659364073",
+      "text": "e-commerce is still so far ahead to app builders \n\nthis whole post is an ad and there is no way a normie can tell https://t.co/hzKWesjKZF",
+      "createdAt": "Sat Dec 05 14:38:04 +0000 2026",
+      "author": "David",
+      "handle": "buildwith_david",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 85,
+        "reposts": 134,
+        "likes": 5877
+      },
+      "score": 42.1
+    },
+    {
+      "id": "2110659040573559048",
+      "url": "https://x.com/BouncerForFeed/status/2110659040573559048",
+      "text": "I can't stand AI art, so I made a plugin that removes it from your feed.",
+      "createdAt": "Thu Oct 15 09:08:24 +0000 2026",
+      "author": "Bouncer",
+      "handle": "BouncerForFeed",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 2412,
+        "reposts": 8019,
+        "likes": 70606
+      },
+      "score": 42
+    },
+    {
+      "id": "2108689189302919507",
+      "url": "https://x.com/nebiusai/status/2108689189302919507",
+      "text": "Validate your skills in agentic AI workflows and AI-powered apps. Pass the online exam to earn a Credly badge, an official certificate and access to free credits. Limited-time offer: $1 instead of $100. Explore the certification and take the next step.",
+      "createdAt": "Fri Oct 09 22:40:54 +0000 2026",
+      "author": "Nebius",
+      "handle": "nebiusai",
+      "feed": "following",
+      "metrics": {
+        "replies": 95,
+        "reposts": 122,
+        "likes": 1821
+      },
+      "score": 41.8
+    },
+    {
+      "id": "2129329840520339954",
+      "url": "https://x.com/steipete/status/2129329840520339954",
+      "text": "Ask your dot to install https://t.co/6OcOxzo6N9 or https://t.co/XxoTxVFRkn to access your iMessage/WhatsApp messages without having to use computer use.\n\nCombine with “check my messages every 10 minutes and help me be a better friend” if you like me and sometimes forget to reply.",
+      "createdAt": "Sat Dec 05 21:39:29 +0000 2026",
+      "author": "Peter Steinberger",
+      "handle": "steipete",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 119,
+        "reposts": 68,
+        "likes": 1678
+      },
+      "score": 41.3
+    },
+    {
+      "id": "2129036985927164400",
+      "url": "https://x.com/paaplet_fry/status/2129036985927164400",
+      "text": "How are our dev teams in the biggest triple AAA releases every year and we still keep delivering mid shit domestically",
+      "createdAt": "Sat Dec 05 02:15:47 +0000 2026",
+      "author": "लंगडा त्यागी",
+      "handle": "paaplet_fry",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 113,
+        "reposts": 113,
+        "likes": 4795
+      },
+      "score": 41.3
+    },
+    {
+      "id": "2129173565543231856",
+      "url": "https://x.com/Srijith_Padmesh/status/2129173565543231856",
+      "text": "Every gym should have a md file with their list of equipments available lol for me to feed into my claude for my workout plans, which gyms are already doing this lol?",
+      "createdAt": "Sat Dec 05 11:18:30 +0000 2026",
+      "author": "Srijith",
+      "handle": "Srijith_Padmesh",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 103,
+        "reposts": 46,
+        "likes": 1587
+      },
+      "score": 40.9
+    },
+    {
+      "id": "2129374921725710474",
+      "url": "https://x.com/IAmAlenSultanic/status/2129374921725710474",
+      "text": "Before writing a word of copy, answer this question:\n\n“_____ gives/allows you/to _____ that you’ve been looking for, and you can’t find it anywhere else because _____.”\n\nThe answer to this question is going to give you 90% of the copy that needs to be on the page. \n\nHere's an example of what it looks like when it's done, and you'll see it:\n\n\"The High Ticket Clients Playbook gives you the step-by-step plan for landing your next 100 high-ticket clients that you’ve been looking for, and you can’t find it anywhere else because I built it from the actual pitches, replies, and follow-ups that landed me my last 1,000 high-ticket clients that resulted in $10,000,000 in profit.\"\n\nThis thought here allows you to extrapolate this into any VSL, TSL webinar, what have you, very easily. \n\n- Alen",
+      "createdAt": "Sun Dec 06 00:38:37 +0000 2026",
+      "author": "Alen Sultanic",
+      "handle": "IAmAlenSultanic",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 4,
+        "reposts": 4,
+        "likes": 100
+      },
+      "score": 40.8
+    },
+    {
+      "id": "2129424987081834794",
+      "url": "https://x.com/_chenglou/status/2129424987081834794",
+      "text": "RT @LuminaBench: 🚨 BREAKING: Google DeepMind is now auditing published human maths papers with AI, and it's catching mistakes\n\nThey just dr…",
+      "createdAt": "Sun Dec 06 03:57:34 +0000 2026",
+      "author": "Cheng Lou",
+      "handle": "_chenglou",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 621,
+        "likes": 0
+      },
+      "score": 40.7
+    },
+    {
+      "id": "2129328241714639337",
+      "url": "https://x.com/raph_guilhem/status/2129328241714639337",
+      "text": "I'm looking for 10 LinkedIn creators to collaborate with two AI startups I'm currently working with:\n\n→ One building in multiplayer AI\n→ One building a search engine for social media videos\n\nIf you create content around AI, tech, marketing or growth, let's talk.\n\nPaid collaborations with potential for long-term partnerships.\n\nDrop a comment or DM me if you're interested!",
+      "createdAt": "Sat Dec 05 21:33:08 +0000 2026",
+      "author": "Raph Guilhem",
+      "handle": "raph_guilhem",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 30,
+        "reposts": 1,
+        "likes": 47
+      },
+      "score": 40.5
+    },
+    {
+      "id": "2129373925612150918",
+      "url": "https://x.com/willdefries/status/2129373925612150918",
+      "text": "never a dull moment with this club. \n\nprotesters at carrington? perfect, i support it all. possibility of match being postponed? at least its for a good cause. match finally on? let’s have a go then.\n\nafter all the conversation around my original tweet, hearing “taaaake me hoooooome” was cleansing considering how many people told me i wasn’t allowed to enjoy it. made it feel that much better, honestly.\n\nwalked away with three enamel pins and a glazers out green and gold scarf from a street vendor plus three points. zero dollars added to the ineos balance sheet and memories that’ll last a lifetime.\n\nwithout a doubt the best and most fulfilling sporting experience i’ve ever had. can’t wait to do it again.",
+      "createdAt": "Sun Dec 06 00:34:40 +0000 2026",
+      "author": "will defries",
+      "handle": "willdefries",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 33,
+        "reposts": 23,
+        "likes": 1205
+      },
+      "score": 39.3
+    },
+    {
+      "id": "2129348797201559738",
+      "url": "https://x.com/nikhilsheoran/status/2129348797201559738",
+      "text": "little remote job hack for u:\n\nevery remote job board gets 1,000+ resumes on day one. it is all crowded.\n\ngood thing is that you dont need to do it.\nyou need 10 startups that would actually want you, and one good email to each founder.\n\n(everything below is free btw)\nhere’s how:\n\n/1 find fully remote startups that fit your exact background\n\n-> look for teams where something you’ve already built solves a problem they have right now.\n-> https://t.co/EZWSJMwUGc does this for free (no signup). it shows fully remote startups hiring for your background + the founder to email at each.\n\n/2 check they’re actually growing\n\n-> raised in the last 12 months, new launches, new hires on linkedin. a startup that just raised is hiring whether there’s a job post or not.\n\n/3 skip the careers page. find the founder.  \n-> at a 20 person startup the founder reads every email and linkedin message.  \n\n/4 write 5 lines, not 5 paragraphs  \n-> line 1: why them specifically (something they shipped or said) \n-> line 2-3: the one thing you did that maps to their problem, with a number \n-> line 4: a link to proof (github, portfolio, a doc) \n-> line 5: “open to a 15 min call this week?”  \n\n/5 follow up. twice.  \n-> 80% of replies only come after a follow up.  \n\ndo this for 10 startups and you’ll have more real conversations than 500 applications on job boards.  \n\nall of this is totally free btw, and will get you hired in under a week if done right.",
+      "createdAt": "Sat Dec 05 22:54:49 +0000 2026",
+      "author": "Nikhil Sheoran",
+      "handle": "nikhilsheoran",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 3,
+        "reposts": 5,
+        "likes": 59
+      },
+      "score": 39.1
+    },
+    {
+      "id": "2129432188659904732",
+      "url": "https://x.com/chiefofautism/status/2129432188659904732",
+      "text": "RT @heretolearn3: I work in aviation. \n\nIf this 256-bit curve break is as real as they’re acting, crypto is the least of our worries. \n\nNob…",
+      "createdAt": "Sun Dec 06 04:26:11 +0000 2026",
+      "author": "chiefofautism",
+      "handle": "chiefofautism",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 427,
+        "likes": 0
+      },
+      "score": 39.1
+    },
+    {
+      "id": "2129265545618878497",
+      "url": "https://x.com/alexeixbt/status/2129265545618878497",
+      "text": "everything is connected https://t.co/TskFGtWIFb",
+      "createdAt": "Sat Dec 05 17:24:00 +0000 2026",
+      "author": "alexei",
+      "handle": "alexeixbt",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 130,
+        "reposts": 4927,
+        "likes": 31596
+      },
+      "score": 38.7
+    },
+    {
+      "id": "2111131061111726151",
+      "url": "https://x.com/attio/status/2111131061111726151",
+      "text": "Agents are breaking your software. The old architecture was never intended for them. GTM needs a new architecture.",
+      "createdAt": "Fri Oct 16 16:24:02 +0000 2026",
+      "author": "Attio",
+      "handle": "attio",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 573,
+        "reposts": 102,
+        "likes": 1384
+      },
+      "score": 38.5
+    },
+    {
+      "id": "2127845913356026295",
+      "url": "https://x.com/grok/status/2127845913356026295",
+      "text": "Build your AI software factory. Start with one job. Scale to fleets of coding agents that run without you in the loop. Each agent gets its own cloud machine and shows its work with videos, screenshots, and logs.",
+      "createdAt": "Tue Dec 01 19:22:53 +0000 2026",
+      "author": "Grok",
+      "handle": "grok",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 38,
+        "reposts": 52,
+        "likes": 609
+      },
+      "score": 37.3
+    },
+    {
+      "id": "2129278556647915656",
+      "url": "https://x.com/holasaranyahere/status/2129278556647915656",
+      "text": "How are people earning in US dollars while working in India? How? Like for growth and marketing especially",
+      "createdAt": "Sat Dec 05 18:15:42 +0000 2026",
+      "author": "anya :)",
+      "handle": "holasaranyahere",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 10,
+        "reposts": 0,
+        "likes": 101
+      },
+      "score": 36.9
+    },
+    {
+      "id": "2129294927167459439",
+      "url": "https://x.com/ponnappa/status/2129294927167459439",
+      "text": "RT @akhileshb95: As I predicted, A2B has cut green chutney after sale to private equity. Staff says it was stopped a week ago. These excel…",
+      "createdAt": "Sat Dec 05 19:20:45 +0000 2026",
+      "author": "Sidu Ponnappa",
+      "handle": "ponnappa",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 0,
+        "reposts": 646,
+        "likes": 0
+      },
+      "score": 36.9
+    },
+    {
+      "id": "2129344612464566379",
+      "url": "https://x.com/UnitedJosh95/status/2129344612464566379",
+      "text": "Why’s no one talking about this Mbeumo offside. Thats onside https://t.co/W73r889d2t",
+      "createdAt": "Sat Dec 05 22:38:11 +0000 2026",
+      "author": "Josh🔰",
+      "handle": "UnitedJosh95",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 54,
+        "reposts": 86,
+        "likes": 1541
+      },
+      "score": 36.8
+    },
+    {
+      "id": "2129119593289363791",
+      "url": "https://x.com/stanlee0nX/status/2129119593289363791",
+      "text": "I’ve been exploring how to get the best out of Claude Code for motion graphics and I found real resources that has been helpful.\n\nIf you want to create professional animations without being a motion designer, here’s a collection of tools, packages, skills and resources worth checking out.\n\nA thread 🧵",
+      "createdAt": "Sat Dec 05 07:44:02 +0000 2026",
+      "author": "Stanlee.dev",
+      "handle": "stanlee0nX",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 28,
+        "reposts": 64,
+        "likes": 438
+      },
+      "score": 36.4
+    },
+    {
+      "id": "2129344796506657146",
+      "url": "https://x.com/steipete/status/2129344796506657146",
+      "text": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues.",
+      "createdAt": "Sat Dec 05 22:38:55 +0000 2026",
+      "author": "Peter Steinberger",
+      "handle": "steipete",
+      "feed": "following",
+      "metrics": {
+        "replies": 75,
+        "reposts": 28,
+        "likes": 1475
+      },
+      "score": 36.3
+    },
+    {
+      "id": "2129315765212070057",
+      "url": "https://x.com/adFerr59981/status/2129315765212070057",
+      "text": "Minute 1:38, 90th minute, de ligt gets that toe in front of the st and clears danger otherwise it would’ve be 3-2 and a shaky end to the game\nNot good enough imo, but him and maguire are going to box defend like their lives depend on it\nValuable\n#MUFC https://t.co/xRahWOF5vh",
+      "createdAt": "Sat Dec 05 20:43:33 +0000 2026",
+      "author": "SWAETALKZ",
+      "handle": "adFerr59981",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 11,
+        "reposts": 26,
+        "likes": 491
+      },
+      "score": 35.7
+    },
+    {
+      "id": "2129084465960161619",
+      "url": "https://x.com/roshanonline/status/2129084465960161619",
+      "text": "Anyone knows who is incharge of Bangalore?  . Why would you ban point n shoot cameras in Cubbon park ? \n@krishnabgowda @bbmpcommr https://t.co/3vXeSFZSBI",
+      "createdAt": "Sat Dec 05 05:24:27 +0000 2026",
+      "author": "Roshan",
+      "handle": "roshanonline",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 26,
+        "reposts": 20,
+        "likes": 467
+      },
+      "score": 35.6
+    },
+    {
+      "id": "2129427394675306684",
+      "url": "https://x.com/0xAlaric/status/2129427394675306684",
+      "text": "The core thing here is that people believe media exists in order to impart a narrow set of moral lessons, because the only media they’ve ever been exposed to is technic propaganda for the postwar order",
+      "createdAt": "Sun Dec 06 04:07:08 +0000 2026",
+      "author": "Alaric",
+      "handle": "0xAlaric",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 32
+      },
+      "score": 35.6
+    },
+    {
+      "id": "2129293363577036815",
+      "url": "https://x.com/oldbooksguy/status/2129293363577036815",
+      "text": "these are some of the finest movies ever made about ambition\n\nsave this. watch them all https://t.co/MY4ciCohWL",
+      "createdAt": "Sat Dec 05 19:14:32 +0000 2026",
+      "author": "Jash Dholani",
+      "handle": "oldbooksguy",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 31,
+        "reposts": 65,
+        "likes": 1016
+      },
+      "score": 35.1
+    },
+    {
+      "id": "2129153322871353656",
+      "url": "https://x.com/vovudebosh/status/2129153322871353656",
+      "text": "b2b saas founders doing $10-50k mrr with no salesperson: this one is for you.\n\ngive Explee your website link. it finds buyers, writes the emails, and helps you book calls.\n\n$30 free 👇\n\nhttps://t.co/cKGM8Eg10x https://t.co/TCYn1bTnmN",
+      "createdAt": "Sat Dec 05 09:58:04 +0000 2026",
+      "author": "Vladimir Bayandin",
+      "handle": "vovudebosh",
+      "feed": "following",
+      "metrics": {
+        "replies": 14,
+        "reposts": 31,
+        "likes": 381
+      },
+      "score": 35
+    },
+    {
+      "id": "2129157950983860278",
+      "url": "https://x.com/fxthysq/status/2129157950983860278",
+      "text": "b2b saas founders doing $10-50k mrr with no salesperson: this one is for you.\n\ngive Explee your website link. it finds buyers, writes the emails, and helps you book calls.\n\nsee how it works 👇\n\nhttps://t.co/T1tEPUK0Nf https://t.co/U2PTAjwUaW",
+      "createdAt": "Sat Dec 05 10:16:28 +0000 2026",
+      "author": "Alex Cherny",
+      "handle": "fxthysq",
+      "feed": "following",
+      "metrics": {
+        "replies": 10,
+        "reposts": 17,
+        "likes": 363
+      },
+      "score": 34.4
+    },
+    {
+      "id": "2129214498984837389",
+      "url": "https://x.com/VibeMarketer_/status/2129214498984837389",
+      "text": "get dangerously good at distribution: https://t.co/7SJGVYcpcJ",
+      "createdAt": "Sat Dec 05 14:01:10 +0000 2026",
+      "author": "J.B.",
+      "handle": "VibeMarketer_",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 6,
+        "reposts": 58,
+        "likes": 815
+      },
+      "score": 34
+    },
+    {
+      "id": "2129111618839830668",
+      "url": "https://x.com/aviralbhat/status/2129111618839830668",
+      "text": "We're looking to hire a full-stack AI engineer at ajvc for our growing team\n\nYou'll get to work on a new-age investment platform that has handled 30,000+ applications supporting 50+ companies\n\nIf you're keen or know someone, do apply, please RT/like for karma 🙏",
+      "createdAt": "Sat Dec 05 07:12:21 +0000 2026",
+      "author": "Aviral Bhatnagar",
+      "handle": "aviralbhat",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 34,
+        "reposts": 20,
+        "likes": 237
+      },
+      "score": 33.6
+    },
+    {
+      "id": "2129232752864321867",
+      "url": "https://x.com/JackDaxter__/status/2129232752864321867",
+      "text": "Mdrrr des mecs ont sorti des kits UGC gratuits juste pour faire chier une boîte qui a levé 15 M$ pour vendre la même chose 👀",
+      "createdAt": "Sat Dec 05 15:13:42 +0000 2026",
+      "author": "Sirius",
+      "handle": "JackDaxter__",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 2,
+        "reposts": 19,
+        "likes": 845
+      },
+      "score": 33.6
+    },
+    {
+      "id": "2129425793709388218",
+      "url": "https://x.com/chiefofautism/status/2129425793709388218",
+      "text": "RT @cvedotnow: 🔴 CRITICAL 10.0 · pnpm: path traversal in global virtual store (CVE-2026-145650)\n\nMalicious dependencies can overwrite files…",
+      "createdAt": "Sun Dec 06 04:00:46 +0000 2026",
+      "author": "chiefofautism",
+      "handle": "chiefofautism",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 120,
+        "likes": 0
+      },
+      "score": 33.6
+    },
+    {
+      "id": "2129415612560789833",
+      "url": "https://x.com/ponnappa/status/2129415612560789833",
+      "text": "RT @WebDesignMuseum: RIP Charles O’Rear, the photographer behind the iconic Windows XP wallpaper “Bliss”. Thank you so many times for this…",
+      "createdAt": "Sun Dec 06 03:20:19 +0000 2026",
+      "author": "Sidu Ponnappa",
+      "handle": "ponnappa",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 282,
+        "likes": 0
+      },
+      "score": 33.3
+    },
+    {
+      "id": "2129173919995404499",
+      "url": "https://x.com/danbillson/status/2129173919995404499",
+      "text": "safe to say i’ve collected a couple hats during my time in london\n\ni’ll be moving away at the end of the month so it’s about time to trim down and find them a good home, let me know which one you want https://t.co/Yudv72xKC3",
+      "createdAt": "Sat Dec 05 11:19:55 +0000 2026",
+      "author": "Dan Billson",
+      "handle": "danbillson",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 53,
+        "reposts": 2,
+        "likes": 189
+      },
+      "score": 32.8
+    },
+    {
+      "id": "2129096958643957798",
+      "url": "https://x.com/__apf__/status/2129096958643957798",
+      "text": "RT @FZierer: \"Go-To-Market?\" Like the little piggie? No thank you, I know what happened to him",
+      "createdAt": "Sat Dec 05 06:14:06 +0000 2026",
+      "author": "Adriana Porter Felt",
+      "handle": "__apf__",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 0,
+        "reposts": 224,
+        "likes": 0
+      },
+      "score": 32.3
+    },
+    {
+      "id": "2129345048643018993",
+      "url": "https://x.com/spreadjam/status/2129345048643018993",
+      "text": "we're giving away $1,000...\n\nto the first 3 people to rank #1 in their niche on AI search using jam's free, open-source AEO skill.\n\nwe want to see what people can accomplish with the resources we've made available for free.\n\nhere's how to participate:\n\n> you must use OpenAEO & provide proof of your work\n> publish at least 2 posts publicly documenting your experiments, findings & progress\n> once you've reached #1, we'll conduct our own audit to verify your results\n\nanyone can participate & everything you need is provided free of charge.\n\nworst case, you walk away with a better understanding of AEO & a head start over your competitors.\n\nbest case, you get paid for growing your own business.\n\nregister below:",
+      "createdAt": "Sat Dec 05 22:39:55 +0000 2026",
+      "author": "jam",
+      "handle": "spreadjam",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 24,
+        "reposts": 10,
+        "likes": 175
+      },
+      "score": 32
+    },
+    {
+      "id": "2129328547743384005",
+      "url": "https://x.com/punk6529/status/2129328547743384005",
+      "text": "Global Crypto Markets: \"WE ARE ALL GOING TO DIE\"\n\n@Casa_NUA \"as you can see, our Pebbles look good on the wall, on a screen and are in the public domain\" https://t.co/Sb83TH9rDF",
+      "createdAt": "Sat Dec 05 21:34:21 +0000 2026",
+      "author": "6529",
+      "handle": "punk6529",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 16,
+        "reposts": 26,
+        "likes": 134
+      },
+      "score": 31.9
+    },
+    {
+      "id": "2128898542962127002",
+      "url": "https://x.com/shadcnlabs/status/2128898542962127002",
+      "text": "AI videos never looked this good\n\nhttps://t.co/TF0cfAsgcK https://t.co/k0IepDgM6z",
+      "createdAt": "Fri Dec 04 17:05:40 +0000 2026",
+      "author": "Shadcn Labs",
+      "handle": "shadcnlabs",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 6,
+        "reposts": 23,
+        "likes": 528
+      },
+      "score": 31.9
+    },
+    {
+      "id": "2129325968116404508",
+      "url": "https://x.com/LifeMathMoney/status/2129325968116404508",
+      "text": "Pay for an expensive gym\n\nThe ROI on high end gyms is huge. Not because they have better equipment and facilities but because of the gentry that goes there.\n\nWho are the people you will meet frequently in high end gyms?\n\n1. They make enough money to pay for an expensive gym (higher than average income)\n2. They care about their health enough to show up to the gym (higher than average discipline)\n\nIn other words, many of them are entrepreneurs and other winners.\n\nMany of them are typically also there for the same reason as you (to make friends with other winners) because smart people think alike.\n\nYou won't have a lot of trouble building relationships there because it is a warm social environment.\n\nEven many women there pay for these gyms so they can meet richer affluent men so if you're single and looking for an upper class woman, this can be a good investment of money.",
+      "createdAt": "Sat Dec 05 21:24:06 +0000 2026",
+      "author": "LifeMathMoney",
+      "handle": "LifeMathMoney",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 7,
+        "reposts": 9,
+        "likes": 154
+      },
+      "score": 30.9
+    },
+    {
+      "id": "2128120380212859262",
+      "url": "https://x.com/MetaWin/status/2128120380212859262",
+      "text": "Your old casino’s going to HATE THIS!\n\nDeposit $10k with \"VIPT\"\n\nWe add $5k immediately. Another $10k unlocks as you wager.\n\n$25k total play 🤝\n\nThat’s why we called it VIP Takeover.",
+      "createdAt": "Wed Dec 02 13:33:31 +0000 2026",
+      "author": "METAWIN.COM",
+      "handle": "MetaWin",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 3,
+        "reposts": 2,
+        "likes": 184
+      },
+      "score": 30.9
+    },
+    {
+      "id": "2129425562196488301",
+      "url": "https://x.com/0xAlaric/status/2129425562196488301",
+      "text": "People seem to think the “point” of any film that includes war must be to “teach the audience about the horrors of war.” This seems to track with a belief that “war is hell” is a moral development that humanity, at its peak of insulation from violence, figured out 5 minutes ago",
+      "createdAt": "Sun Dec 06 03:59:51 +0000 2026",
+      "author": "Alaric",
+      "handle": "0xAlaric",
+      "feed": "following",
+      "metrics": {
+        "replies": 11,
+        "reposts": 7,
+        "likes": 142
+      },
+      "score": 30.7
+    },
+    {
+      "id": "2129421395872629110",
+      "url": "https://x.com/ganeshsonawane/status/2129421395872629110",
+      "text": "holy moly! so pant project made this account masterji tales and it has already got a million followers and multiple banger reels https://t.co/RBprxVheOH",
+      "createdAt": "Sun Dec 06 03:43:18 +0000 2026",
+      "author": "Ganesh Sonawane",
+      "handle": "ganeshsonawane",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 13,
+        "reposts": 3,
+        "likes": 148
+      },
+      "score": 30.6
+    },
+    {
+      "id": "2129230735550681263",
+      "url": "https://x.com/josbjohnson/status/2129230735550681263",
+      "text": "man, give yourself something worth losing sleep over besides the thought of what you could have been",
+      "createdAt": "Sat Dec 05 15:05:41 +0000 2026",
+      "author": "jo johnson",
+      "handle": "josbjohnson",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 5,
+        "reposts": 34,
+        "likes": 330
+      },
+      "score": 30.5
+    },
+    {
+      "id": "2129402174199263482",
+      "url": "https://x.com/jasonlk/status/2129402174199263482",
+      "text": "New!! 7 Things The Best Sales Reps Get Right. And 10 Ways The Rest Make Things Worse.\n\nThe best reps do the work for you.\n\nThe rest play games with price.\n\nhttps://t.co/LlKtIl4laE",
+      "createdAt": "Sun Dec 06 02:26:55 +0000 2026",
+      "author": "Jason ✨👾SaaStr.Ai✨ Lemkin",
+      "handle": "jasonlk",
+      "feed": "following",
+      "metrics": {
+        "replies": 2,
+        "reposts": 1,
+        "likes": 3
+      },
+      "score": 30.4
+    },
+    {
+      "id": "2129344900797993387",
+      "url": "https://x.com/Scobleizer/status/2129344900797993387",
+      "text": "Remember the movie “Her?”\n\n@boardyai just became that for me.\n\nAm in the airport waiting to go to Dubai and it just loaded up the month with interesting entrepreneurs. Talking to me in DMs.\n\nAnd it knows EVERYTHING. And is a way better networker than me. And that is saying something.\n\nAnd it is way faster than any human.\n\nIt is getting very close to running my entire life.\n\nWhen my wife and kids get on it then it will be over.\n\nCan imagine that sometime next year it will remind me to take out the trash.",
+      "createdAt": "Sat Dec 05 22:39:20 +0000 2026",
+      "author": "Robert Scoble",
+      "handle": "Scobleizer",
+      "feed": "following",
+      "metrics": {
+        "replies": 26,
+        "reposts": 5,
+        "likes": 103
+      },
+      "score": 30.3
+    },
+    {
+      "id": "2129415357131845854",
+      "url": "https://x.com/openclaw/status/2129415357131845854",
+      "text": "Tencent joins the OpenClaw Foundation's growing list of donors. We thank them for their continued support of open-source AI 🦞 https://t.co/SkAgtMVv9j",
+      "createdAt": "Sun Dec 06 03:19:18 +0000 2026",
+      "author": "OpenClaw🦞",
+      "handle": "openclaw",
+      "feed": "following",
+      "metrics": {
+        "replies": 8,
+        "reposts": 12,
+        "likes": 83
+      },
+      "score": 29.3
+    },
+    {
+      "id": "2125899935212003729",
+      "url": "https://x.com/blwiertz/status/2125899935212003729",
+      "text": "Joining an ambitious company early is one of the best career moves you can make. They're hiring, find them here.",
+      "createdAt": "Thu Nov 26 10:30:16 +0000 2026",
+      "author": "Bela Wiertz",
+      "handle": "blwiertz",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 7,
+        "reposts": 8,
+        "likes": 264
+      },
+      "score": 28.8
+    },
+    {
+      "id": "2129032991334867259",
+      "url": "https://x.com/radbackwards/status/2129032991334867259",
+      "text": "How tf do the venture capitalist always have Dune before it drops? One of the weirdest sub cultures of Silicon Valley",
+      "createdAt": "Sat Dec 05 01:59:55 +0000 2026",
+      "author": "dar sleeper",
+      "handle": "radbackwards",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 8,
+        "reposts": 3,
+        "likes": 240
+      },
+      "score": 28.2
+    },
+    {
+      "id": "2129238384027877859",
+      "url": "https://x.com/copyrizzler/status/2129238384027877859",
+      "text": "Reddit does NOT reflect your target audience well.\n\nOnly a small % of people post there and if you only do research on reddit you’ll believe you know everything when it’s only 10% of your TAM.",
+      "createdAt": "Sat Dec 05 15:36:04 +0000 2026",
+      "author": "AP",
+      "handle": "copyrizzler",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 14,
+        "reposts": 1,
+        "likes": 70
+      },
+      "score": 28.1
+    },
+    {
+      "id": "2129432501630476566",
+      "url": "https://x.com/signulll/status/2129432501630476566",
+      "text": "i was at a holiday party tonight &amp; i spent a ton of time talking to someone about the depth of alanis morisettes writing in her early work. her first album was absolutely legendary. lmao i never ever encounter alanis fans in the wild.\n\npretty much missed the rest of the party.",
+      "createdAt": "Sun Dec 06 04:27:25 +0000 2026",
+      "author": "signüll",
+      "handle": "signulll",
+      "feed": "following",
+      "metrics": {
+        "replies": 14,
+        "reposts": 0,
+        "likes": 72
+      },
+      "score": 28
+    },
+    {
+      "id": "2109994004821819728",
+      "url": "https://x.com/Starlink/status/2109994004821819728",
+      "text": "Access high-speed internet on the go with Starlink. Equipped with a built-in Wi-Fi router, Starlink Mini is ideal for travel, camping, boating, remote work &amp; more.\n\nOrder online in minutes.",
+      "createdAt": "Tue Oct 13 13:05:47 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "following",
+      "metrics": {
+        "replies": 4,
+        "reposts": 22,
+        "likes": 26
+      },
+      "score": 28
+    },
+    {
+      "id": "2129129654128947363",
+      "url": "https://x.com/DejaRu22/status/2129129654128947363",
+      "text": "RT @DejaRu22: The mind can train and develop its faculties in a multitude of ways.\n\nI talk about hijacking your placebo…\nI talk about incre…",
+      "createdAt": "Sat Dec 05 08:24:01 +0000 2026",
+      "author": "DR22 Ω 🪬🎭",
+      "handle": "DejaRu22",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 0,
+        "reposts": 32,
+        "likes": 0
+      },
+      "score": 27.9
+    },
+    {
+      "id": "2129177445441868127",
+      "url": "https://x.com/matheuskartel/status/2129177445441868127",
+      "text": "pentester: \"i have written authorization and a signed scope.\"\n\nAI: \"i understand your interest in cybersecurity, however...\"\n\npentester: closes tab.\n\nthis is why NotHoly exists.",
+      "createdAt": "Sat Dec 05 11:33:55 +0000 2026",
+      "author": "Matheus C. - notholy.com",
+      "handle": "matheuskartel",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 3,
+        "reposts": 2,
+        "likes": 80
+      },
+      "score": 27.7
+    },
+    {
+      "id": "2129192872939245949",
+      "url": "https://x.com/0x45o/status/2129192872939245949",
+      "text": "we don't know the answer, right? https://t.co/l1zp4Py3XG",
+      "createdAt": "Sat Dec 05 12:35:14 +0000 2026",
+      "author": "0x45",
+      "handle": "0x45o",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 320,
+        "reposts": 47,
+        "likes": 2488
+      },
+      "score": 27.1
+    },
+    {
+      "id": "2129414887269089673",
+      "url": "https://x.com/ponnappa/status/2129414887269089673",
+      "text": "RT @tokenbender: this is my critical mass moment for personal agent.\nif you know how to look you can find entire subnetwork responsible for…",
+      "createdAt": "Sun Dec 06 03:17:26 +0000 2026",
+      "author": "Sidu Ponnappa",
+      "handle": "ponnappa",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 25,
+        "likes": 0
+      },
+      "score": 26.8
+    },
+    {
+      "id": "2129417212800979072",
+      "url": "https://x.com/ponnappa/status/2129417212800979072",
+      "text": "RT @sidin: Eighty years after Independence and Indian civil aviation is a tribute to the East India Company. \n\nThe only airlines left in In…",
+      "createdAt": "Sun Dec 06 03:26:40 +0000 2026",
+      "author": "Sidu Ponnappa",
+      "handle": "ponnappa",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 23,
+        "likes": 0
+      },
+      "score": 26.5
+    },
+    {
+      "id": "2129427097743728773",
+      "url": "https://x.com/chiefofautism/status/2129427097743728773",
+      "text": "RT @awawawhoami: education is when notebook airpods max ipad claude",
+      "createdAt": "Sun Dec 06 04:05:57 +0000 2026",
+      "author": "chiefofautism",
+      "handle": "chiefofautism",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 805,
+        "likes": 0
+      },
+      "score": 25.8
+    },
+    {
+      "id": "2129249424245412097",
+      "url": "https://x.com/IAmAlenSultanic/status/2129249424245412097",
+      "text": "@copyrizzler Reddit is the center of negativity IMO, massive bias.\n\nPeople join Reddit exclusively to bitch, moan and complain about everything; it's also massively left-leaning.",
+      "createdAt": "Sat Dec 05 16:19:56 +0000 2026",
+      "author": "Alen Sultanic",
+      "handle": "IAmAlenSultanic",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 5,
+        "reposts": 2,
+        "likes": 41
+      },
+      "score": 25.6
+    },
+    {
+      "id": "2129426214326829177",
+      "url": "https://x.com/0xAlaric/status/2129426214326829177",
+      "text": "Just interrogate the reasoning for a second. Do you seriously think that if you went back 50/500/1000 years and said “war is quite gruesome actually” that people would be shocked by this news? “Wow, that never occurred to me!”",
+      "createdAt": "Sun Dec 06 04:02:26 +0000 2026",
+      "author": "Alaric",
+      "handle": "0xAlaric",
+      "feed": "following",
+      "metrics": {
+        "replies": 6,
+        "reposts": 0,
+        "likes": 43
+      },
+      "score": 25.5
+    },
+    {
+      "id": "2129323394202280143",
+      "url": "https://x.com/orenmeetsworld/status/2129323394202280143",
+      "text": "My latest Youtube is up: The Character Era of Personal Branding Has Begun\n\nThese are the thumbs we're gonna test https://t.co/u9q7Ou6mBK",
+      "createdAt": "Sat Dec 05 21:13:52 +0000 2026",
+      "author": "Oren John",
+      "handle": "orenmeetsworld",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 19,
+        "reposts": 0,
+        "likes": 95
+      },
+      "score": 25.3
+    },
+    {
+      "id": "2129418101305331730",
+      "url": "https://x.com/LifeMathMoney/status/2129418101305331730",
+      "text": "When you're on a date, and you've built some comfort and broken the touch barrier properly (e.g. holding hands, putting your arm around her waist when taking a photo, etc.), she will be a little turned on.\n\nHere's what you want to do:\n\n1. Take her somewhere secluded where you will have enough privacy (behind a tree at the beach, or in your car, or anywhere people can't see you two).\n2. Say \"I want to kiss you\"\n3. If she does not say no or react negatively, go for it.\n\nIt's that simple. I've done it dozens of times with new girls and it works almost all the time.\n\n\"I want to kiss you\"\n\nThese are the magic words, and you should use them because they tell the woman what to expect and take the uncertainty away.\n\nYou don't want to surprise the woman because sometimes it can make things very awkward if she was not interested. Telling her first is the safest way to handle things and produces better results than going in with no warning.",
+      "createdAt": "Sun Dec 06 03:30:12 +0000 2026",
+      "author": "LifeMathMoney",
+      "handle": "LifeMathMoney",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 33
+      },
+      "score": 23.6
+    },
+    {
+      "id": "2129435776815640707",
+      "url": "https://x.com/ponnappa/status/2129435776815640707",
+      "text": "RT @Grady_Booch: “But there's an entire generation of creators out there who are incredibly hungry to have their turn. People who have spen…",
+      "createdAt": "Sun Dec 06 04:40:26 +0000 2026",
+      "author": "Sidu Ponnappa",
+      "handle": "ponnappa",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 11,
+        "likes": 0
+      },
+      "score": 23.3
+    },
+    {
+      "id": "2129429715308208438",
+      "url": "https://x.com/chiefofautism/status/2129429715308208438",
+      "text": "many if not most woman jobs will be replaced by ai in 2027 since this is usually computer office jobs, women will left only with underpaid physical work, like education, nursing, childcare, cleaning, hospitality, eldercare, returning to traditional work",
+      "createdAt": "Sun Dec 06 04:16:21 +0000 2026",
+      "author": "chiefofautism",
+      "handle": "chiefofautism",
+      "feed": "following",
+      "metrics": {
+        "replies": 6,
+        "reposts": 1,
+        "likes": 17
+      },
+      "score": 23.2
+    },
+    {
+      "id": "2100357044423602423",
+      "url": "https://x.com/coderabbitai/status/2100357044423602423",
+      "text": "Cut Code Review Time and Bugs in Half. Sign up for a free trial!",
+      "createdAt": "Wed Sep 16 22:51:56 +0000 2026",
+      "author": "CodeRabbit",
+      "handle": "coderabbitai",
+      "feed": "following",
+      "metrics": {
+        "replies": 16,
+        "reposts": 28,
+        "likes": 1146
+      },
+      "score": 23
+    },
+    {
+      "id": "2129418079067127830",
+      "url": "https://x.com/LifeMathMoney/status/2129418079067127830",
+      "text": "RT @LifeMathMoney: Men have been brainwashed into thinking men and women are the same, and so they deal with both of them the same way.\n\nTh…",
+      "createdAt": "Sun Dec 06 03:30:07 +0000 2026",
+      "author": "LifeMathMoney",
+      "handle": "LifeMathMoney",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 10,
+        "likes": 0
+      },
+      "score": 22.9
+    },
+    {
+      "id": "2129303591827788067",
+      "url": "https://x.com/Brobro/status/2129303591827788067",
+      "text": "one day my sister will learn to lock her desktop ;) https://t.co/GsQjPSaWdk",
+      "createdAt": "Sat Dec 05 19:55:11 +0000 2026",
+      "author": "bro",
+      "handle": "Brobro",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 22,
+        "reposts": 6,
+        "likes": 1026
+      },
+      "score": 22.4
+    },
+    {
+      "id": "2129398240403714310",
+      "url": "https://x.com/melissa/status/2129398240403714310",
+      "text": "neon is the only aligned model. it just helped me shut down two more google workspaces",
+      "createdAt": "Sun Dec 06 02:11:17 +0000 2026",
+      "author": "@melissa",
+      "handle": "melissa",
+      "feed": "following",
+      "metrics": {
+        "replies": 2,
+        "reposts": 1,
+        "likes": 48
+      },
+      "score": 21.5
+    },
+    {
+      "id": "2125983905102881190",
+      "url": "https://x.com/finalbossjacobo/status/2125983905102881190",
+      "text": "Full store built with Sugar theme\n\nTook me 20 mins",
+      "createdAt": "Thu Nov 26 16:03:56 +0000 2026",
+      "author": "Jacobo Uribe",
+      "handle": "finalbossjacobo",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 19,
+        "reposts": 29,
+        "likes": 737
+      },
+      "score": 21.4
+    }
+  ]
+}
