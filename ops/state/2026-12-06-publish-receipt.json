@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-06",
+  "status": "published_and_emailed",
+  "delivery_status": "on_time",
+  "target_inbox_time_ist": "2026-12-06 12:00:00 IST",
+  "local_verified": true,
+  "git_commit": "c6ed34ec50c76d7c73056a09d2ed8c9c148b457a",
+  "github_pages_run_id": "",
+  "live_verified": true,
+  "live_url": "https://sushilathreya.github.io/daily-input-stack/",
+  "live_checks": [
+    "Sunday, 6 December 2026",
+    "Issue 127",
+    "Make the first paragraph earn the next one."
+  ],
+  "email_recipient": "stickmansubscriptions@gmail.com",
+  "email_sent": true,
+  "email_subject": "Studying the Masters - Sunday - 6 December 2026",
+  "gmail_message_id": "01a24a07-061b-799c-a2e7-018c20a85414",
+  "completed_at_ist": "2026-12-06 11:55:04 IST"
+}
