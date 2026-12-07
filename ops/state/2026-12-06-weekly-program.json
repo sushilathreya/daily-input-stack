@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-06",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "status": "planned",
+  "theme": "Make the next choice easier: belonging earns consent, scenes turn pressure into consequence, availability makes brands findable, context reveals desire, strategy fits the market, distribution compounds access, and copy turns clarity into action.",
+  "days": [
+    {
+      "date": "2026-12-07",
+      "master": "Robert B. Cialdini",
+      "work": "Influence: The Psychology of Persuasion",
+      "chapter_or_section": "Chapter 8, \"Unity: The 'Us' of Influence\" — bounded reading of the chapter's opening argument and examples",
+      "fundamental": "Persuasion: a request becomes more compelling when it feels native to a shared identity, not merely supported by a shared interest.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Influence - Robert Cialdini.pdf",
+      "drive_link": "https://drive.google.com/file/d/1sTpikK8Y7ebUBiSRRkiZoBcbNSh4Dk_Y/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history does not record Unity; canon prep must verify the Chapter 8 heading and keep the assigned section under 60 pages."
+    },
+    {
+      "date": "2026-12-08",
+      "master": "Robert McKee",
+      "work": "Story: Substance, Structure, Style, and the Principles of Screenwriting",
+      "chapter_or_section": "The Rhythm of the Scene — bounded reading of the chapter's core treatment of pacing, beats, and value movement",
+      "fundamental": "Storytelling: vary the rhythm of beats and reversals so a scene converts pressure into a felt change rather than a static exchange of information.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Robert McKee - Story .pdf",
+      "drive_link": "https://drive.google.com/file/d/1B1FBVTR0Z2YvQYJ7zoEOgmEI-q8GHetu/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history does not record The Rhythm of the Scene; canon prep must verify the scanned PDF heading and stop before the next chapter."
+    },
+    {
+      "date": "2026-12-09",
+      "master": "Byron Sharp",
+      "work": "How Brands Grow",
+      "chapter_or_section": "Chapter 8, next unstudied section after the recorded brand-growth chapters, focused on mental availability",
+      "fundamental": "Positioning/brand: growth depends on being easy for many category buyers to think of in the buying situations where the brand can win.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/How Brands Grow - Byron Sharp.pdf",
+      "drive_link": "https://drive.google.com/file/d/1v-1gh4_y8s4yauwnVTEpphSBhpEBbBJE/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history records Chapter 10 but not Chapter 8; canon prep must verify the exact local heading and assign a bounded section under 60 pages."
+    },
+    {
+      "date": "2026-12-10",
+      "master": "Rory Sutherland",
+      "work": "Alchemy",
+      "chapter_or_section": "The Power of Context — bounded reading of the chapter's opening section and core examples",
+      "fundamental": "Human desire/psychology: the frame around an offer changes its perceived value, so behavior can move without changing the underlying object.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Alchemy - Rory Sutherland.pdf",
+      "drive_link": "https://drive.google.com/file/d/1N3T4Qh1LHH6_Fibe-8WlW6COvwEiJyN4/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history does not record The Power of Context; canon prep must verify the scanned contents and bound the reading under 60 pages."
+    },
+    {
+      "date": "2026-12-11",
+      "master": "Eugene Schwartz",
+      "work": "Breakthrough Advertising",
+      "chapter_or_section": "Part II, next unstudied breakthrough-copy technique after \"The Third Technique of Breakthrough Copy: Gradualization\"",
+      "fundamental": "Tech/strategy: choose the message mechanism that matches the prospect's awareness and the market's sophistication instead of forcing one universal pitch.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Breakthrough Advertising Eugene Schwartz.pdf",
+      "drive_link": "https://drive.google.com/file/d/1HMVnMMmOMxmqrZz0Zcb6-dmbTdMZ0ezI/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history records several named techniques but not the intervening technique; canon prep must inspect the PDF contents, confirm the exact heading, and assign only that bounded section under 60 pages."
+    },
+    {
+      "date": "2026-12-12",
+      "master": "Byron Sharp",
+      "work": "How Brands Grow",
+      "chapter_or_section": "Chapter 9, next unstudied section after the recorded brand-growth chapters, focused on physical availability",
+      "fundamental": "Distribution/growth: make the brand easy to find, buy, and encounter across the situations and channels where category demand occurs.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/How Brands Grow - Byron Sharp.pdf",
+      "drive_link": "https://drive.google.com/file/d/1v-1gh4_y8s4yauwnVTEpphSBhpEBbBJE/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history does not record a completed Chapter 9; canon prep must verify the exact local heading and assign a bounded section under 60 pages."
+    },
+    {
+      "date": "2026-12-13",
+      "master": "John Caples",
+      "work": "Tested Advertising Methods",
+      "chapter_or_section": "Chapter 9, next unstudied chapter after \"How to Write the First Paragraph\"",
+      "fundamental": "Writing/taste: make the opening earn continued attention by moving quickly from a clear promise into concrete, credible, interested reading.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Tested Advertising Methods.pdf",
+      "drive_link": "https://drive.google.com/file/d/16fm09bdOkdiH8MZwoTKFnOXV16fJcZOZ/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history records through the first-paragraph chapter; canon prep must verify the scanned edition's exact Chapter 9 heading and bound the reading under 60 pages."
+    }
+  ],
+  "created_at_ist": "2026-12-06 18:01:47 IST",
+  "created_by": "weekly-program-agent"
+}

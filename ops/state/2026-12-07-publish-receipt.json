@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-07",
+  "status": "published_and_emailed",
+  "delivery_status": "on_time",
+  "target_inbox_time_ist": "2026-12-07 10:00:00 IST",
+  "local_verified": true,
+  "git_commit": "e420ab658ee0171fc2e05a0f6c28fbf1ad246744",
+  "github_pages_run_id": "",
+  "live_verified": true,
+  "live_url": "https://sushilathreya.github.io/daily-input-stack/",
+  "live_checks": [
+    "Monday, 7 December 2026",
+    "Issue 128",
+    "Make the dealer part of the selling system."
+  ],
+  "email_recipient": "stickmansubscriptions@gmail.com",
+  "email_sent": true,
+  "email_subject": "Studying the Masters - 7 December 2026",
+  "gmail_message_id": "01a24ebf-85ae-7e68-9a0c-376bab662e46",
+  "completed_at_ist": "2026-12-07 09:55:04 IST"
+}
