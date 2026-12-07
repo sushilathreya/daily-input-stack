@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-07",
+  "displayDate": "Monday, 7 December 2026",
+  "issueNumber": 128,
+  "title": "Make the dealer part of the selling system.",
+  "eyebrow": "The Apprentice's Desk",
+  "dek": "In Chapter 16 of <em>Scientific Advertising</em>, Claude C. Hopkins shows why advertisers must work with dealers deliberately instead of treating distribution as someone else's problem.",
+  "meta": {
+    "canon": "Claude C. Hopkins, <em>Scientific Advertising</em>",
+    "study": "20-30 min",
+    "practice": "one availability-path audit"
+  },
+  "marginNote": {
+    "label": "Apprenticeship Note",
+    "body": "A persuasive message is wasted when the buyer cannot find the product. Make the route from interest to stocked availability visible and workable."
+  },
+  "canon": {
+    "author": "Claude C. Hopkins",
+    "work": "Scientific Advertising",
+    "chapter": "Leaning On Dealers",
+    "chapterLabel": "Chapter 16, \"Leaning On Dealers\"",
+    "field": "advertising / distribution / trade relations / market access",
+    "pageRange": "PDF pages 49-50 in the local text-verified edition; begin at Chapter 16, \"Leaning On Dealers,\" on PDF page 49 and stop before Chapter 17, \"Individuality,\" begins on PDF page 51.",
+    "pageCount": 2,
+    "stopPoint": "Stop at the end of PDF page 50. Do not continue into Chapter 17, \"Individuality,\" which begins on PDF page 51.",
+    "allowRepeat": false,
+    "source": {
+      "kind": "local_public_domain_pdf",
+      "localPath": "/Users/sushil/Documents/Operation Alpine Thunder/Books/Scientific Advertising - Claude C. Hopkins.pdf",
+      "driveUrl": "https://jonrognerud.com/claude.pdf",
+      "booksFolderUrl": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "parserPreflight": {
+        "status": "manual_verified",
+        "classification": "native_text_pdf_with_local_stream_boundary_verification",
+        "tool": "local PDF page-stream decompression and text inspection with Python",
+        "nativeTextPages": "Chapter 16, \"Leaning On Dealers,\" opens on PDF page 49 and Chapter 17, \"Individuality,\" opens on PDF page 51, yielding the bounded two-page reading on PDF pages 49-50.",
+        "tableOfContentsVerified": true,
+        "notes": "The VPS source was inspected directly. The verified page-stream boundary places Chapter 16 after Chapter 15 on PDF page 49 and before Chapter 17 on PDF page 51."
+      }
+    },
+    "sourceLinks": {
+      "readOnPhone": "https://jonrognerud.com/claude.pdf",
+      "booksFolder": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "copyOpenCommand": "open \"/Users/sushil/Documents/Operation Alpine Thunder/Books/Scientific Advertising - Claude C. Hopkins.pdf\""
+    },
+    "heading": "Make distribution part of the promise.",
+    "standfirst": "Read Chapter 16, \"Leaning On Dealers,\" from Claude C. Hopkins's <em>Scientific Advertising</em> on PDF pages 49-50. Study how advertising and dealer cooperation reinforce each other, then stop before Chapter 17.",
+    "readerIntro": "Read this as a study of the handoff between demand and availability. Mark how Hopkins describes dealer incentives, practical cooperation, and the limits of relying on intermediaries. Then audit one offer: map the buyer's interest, the expected place to find it, and the first distribution failure. Stop at PDF page 50.",
+    "blocks": [
+      {
+        "label": "01 / Treat dealers as part of the system",
+        "paragraphs": [
+          "Hopkins shows that advertising cannot do its full work when dealers are uninformed, uncooperative, or unable to supply the demand it creates.",
+          "Notice how distribution changes the practical meaning of a persuasive message."
+        ]
+      },
+      {
+        "label": "02 / Give the trade a reason to help",
+        "paragraphs": [
+          "Study the forms of cooperation Hopkins asks advertisers to earn from dealers.",
+          "Ask what makes a product easier for the trade to recommend, stock, and keep visible."
+        ]
+      },
+      {
+        "label": "03 / Make the handoff visible",
+        "paragraphs": [
+          "Follow the path from an advertisement to a dealer, from a dealer to stocked goods, and from stocked goods to a completed sale.",
+          "Mark the point where a modern offer assumes availability without proving it."
+        ]
+      },
+      {
+        "label": "04 / Audit one broken route",
+        "paragraphs": [
+          "Choose one offer and name the buyer's next expected place to find it, the dealer or channel responsible, and the first likely failure.",
+          "Design one small improvement: a named stockist, a clearer handoff, a partner incentive, or a direct-order route."
+        ]
+      }
+    ],
+    "passageAnchors": [
+      "Leaning On Dealers",
+      "dealer cooperation",
+      "getting distribution",
+      "stocked goods",
+      "advertising and dealers"
+    ],
+    "closeReading": [
+      "Why does Hopkins treat dealers as part of the advertising system rather than as a separate retail concern?",
+      "What practical cooperation does he believe an advertiser must earn from the trade?",
+      "Where can a persuasive message lose force because the buyer cannot find the product or the next step?",
+      "What is the smallest change that would make one current offer easier for a dealer or partner to carry?",
+      "How would you measure whether a clearer availability path creates completed customers rather than only more inquiries?"
+    ]
+  },
+  "principle": {
+    "heading": "Make the path to purchase part of the offer.",
+    "body": "Advertising creates useful pressure only when the buyer can follow it to a stocked product, a partner, or a clear next action.",
+    "exampleLabel": "One example",
+    "example": "A specialist service names three stocked referral partners, gives each a simple booking route, and sends qualified prospects directly to the partner who can serve them. The campaign is judged by completed engagements, not inquiries alone.",
+    "practiceLabel": "Deliberate practice - 15 minutes",
+    "practice": "Choose one offer. Draw the route from first attention to completed purchase, mark the first handoff that depends on an assumption, and design one measurable availability improvement."
+  },
+  "output": {
+    "heading": "Make the next step findable.",
+    "body": "A message earns its keep when interest can travel through a visible, stocked, and workable route to purchase."
+  },
+  "signals": {
+    "status": "morning_signals_added",
+    "fieldNotesHeading": "Signals to carry into the work",
+    "fieldNotes": [
+      {
+        "title": "OpenAI makes continuity part of the assistant promise",
+        "source": "OpenAI",
+        "sourceDate": "2026-12-02",
+        "url": "https://openai.com/news/product-releases/",
+        "whatHappened": "OpenAI said Dots are now available to ChatGPT Plus users worldwide, describing them as proactive assistants that can keep working between conversations and take on recurring responsibilities with connected apps.",
+        "whyItMatters": "The promise is not only better answers; it is continuity across the user's work. A product becomes easier to choose when the next action, the connected system, and the ongoing responsibility are all made visible.",
+        "watch": "Watch whether users can understand what a Dot is doing, what it changed, and where approval is still required. Continuity earns trust only when the handoff remains legible.",
+        "collectedAt": "2026-12-07"
+      },
+      {
+        "title": "Sally Beauty and Uber put availability inside the holiday campaign",
+        "source": "Marketing Dive",
+        "sourceDate": "2026-12-03",
+        "url": "https://www.marketingdive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876209/",
+        "whatHappened": "Sally Beauty partnered with Uber on a holiday campaign that includes co-branded vehicles, a $10 ride offer to Sally Beauty stores, and national placement across Uber and Uber Eats apps.",
+        "whyItMatters": "The campaign treats access as part of the message. The brand is not merely saying that its products are useful; it is giving the buyer a clearer route to a store during a high-pressure shopping window.",
+        "watch": "Watch whether the partnership produces store visits and completed purchases, not only campaign reach. The value of the creative depends on the route it creates after attention.",
+        "collectedAt": "2026-12-07"
+      },
+      {
+        "title": "Shopify turns peak-season fulfillment into a customer-facing promise",
+        "source": "Shopify",
+        "sourceDate": "2026-12-01",
+        "url": "https://www.shopify.com/blog/fulfillment-on-shopify-2026",
+        "whatHappened": "Shopify outlined new peak-season fulfillment features for delivery choices, batch order handling, returns, claims, and market-specific shipping rates, with guidance on setting up packages and shipping options before demand peaks.",
+        "whyItMatters": "Distribution is part of the offer even when the ad never mentions it. Delivery choices, reliable costs, and a workable returns path make the promise believable at the moment a buyer is deciding whether to complete the order.",
+        "watch": "Watch which operational details reduce abandonment: delivery choice, shipping price, or post-purchase support. Fix the first broken handoff instead of adding more promotional pressure.",
+        "collectedAt": "2026-12-07"
+      },
+      {
+        "title": "Retailers enter the holidays with less confidence in the handoff",
+        "source": "ifo Institute",
+        "sourceDate": "2026-12-04",
+        "url": "https://www.ifo.de/en/press-release/2026-12-04/retailers-rather-pessimistic-about-holiday-shopping-season",
+        "whatHappened": "The ifo Institute reported that 23% of retail companies were pessimistic about the holiday season, while only 8.4% expected a good season; 36.9% expected business to be worse than in 2025.",
+        "whyItMatters": "A crowded promotion calendar does not guarantee a completed sale. When retailers expect weaker demand and intense online competition, the useful response is to make value, availability, and the reason to choose the offer clearer.",
+        "watch": "Watch whether discounting creates durable demand or only shifts timing. The stronger signal is the share of interest that survives into a completed, fulfilled purchase.",
+        "collectedAt": "2026-12-07"
+      }
+    ],
+    "tweets": [
+      {
+        "collectedAt": "2026-12-07",
+        "sourceDate": "2026-12-07",
+        "feed": "following",
+        "author": "Rohit Mittal",
+        "handle": "rohitdotmittal",
+        "title": "A startup wins when the new physics force a new story",
+        "summary": "This is worth keeping because it treats narrative as part of the operating system, not decoration. A strange technical or market bet has to become desirable before incumbents copy it, and the company has to keep moving fast enough that the story remains attached to real progress.",
+        "text": "$20M worth of learnings went to zero when the startup decided to shut down.\n\nI don’t know the specifics of this startup, but many founders don’t try acquisitions if it’s not working and shut down.\n\nMoving on makes sense - the opportunity cost of running a failing startup is too damn high.\n\nBut I always ask founder to try for acquisition. It could be the team, the product, the customers, or the business.\n\nFounders owe it to their investors, team members, customers, themselves, and their initial vision.\n\nAt the minimum the product could still be around, the customers could continue using the product, the team could still have jobs, and their vision could live on.\n\nWith a buyer like Helium Ventures, the process can be quick and the founder’s legacy could continue.",
+        "url": "https://x.com/rohitdotmittal/status/2129744979815800865"
+      }
+    ],
+    "tweetHeading": "One fragment from the timeline worth carrying into the work."
+  }
+}
