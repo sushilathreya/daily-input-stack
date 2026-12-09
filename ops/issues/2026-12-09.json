@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-09",
+  "displayDate": "Wednesday, 9 December 2026",
+  "issueNumber": 130,
+  "title": "Change the frame before you change the facts.",
+  "eyebrow": "The Apprentice's Desk",
+  "dek": "In the bounded section \"Same Facts, Different Context\" from <em>Alchemy</em>, Rory Sutherland shows how the frame around information can change what people perceive and choose.",
+  "meta": {
+    "canon": "Rory Sutherland, <em>Alchemy</em>",
+    "study": "20-30 min",
+    "practice": "one context audit"
+  },
+  "marginNote": {
+    "label": "Apprenticeship Note",
+    "body": "When the facts are not moving the decision, inspect the frame that gives them meaning. The same information can produce a different choice when context changes what it signals or makes salient."
+  },
+  "canon": {
+    "author": "Rory Sutherland",
+    "work": "Alchemy",
+    "chapter": "Same Facts, Different Context",
+    "chapterLabel": "Section 1.15, \"Same Facts, Different Context\" (bounded section)",
+    "field": "human behaviour / perception / framing / decision-making",
+    "pageRange": "PDF pages 95-97 in the local edition; begin at Section 1.15, \"Same Facts, Different Context,\" on PDF page 95 and stop before Section 1.16 begins on PDF page 98.",
+    "pageCount": 3,
+    "stopPoint": "Stop at the end of PDF page 97. Do not continue into Section 1.16, \"Success Is Rarely Scientific — Even in Science,\" which begins on PDF page 98.",
+    "allowRepeat": false,
+    "source": {
+      "kind": "local_pdf",
+      "localPath": "/Users/sushil/Documents/Operation Alpine Thunder/Books/Alchemy - Rory Sutherland.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1N3T4Qh1LHH6_Fibe-8WlW6COvwEiJyN4/view?usp=drivesdk",
+      "booksFolderUrl": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "parserPreflight": {
+        "status": "manual_verified",
+        "classification": "native_text_pdf_with_outline_boundary_verification",
+        "tool": "local raw PDF outline and page-object inspection with Node",
+        "nativeTextPages": "The local PDF outline identifies Section 1.15, \"Same Facts, Different Context,\" at page object 124 and the next Section 1.16 at page object 127. The established page-object mapping places those boundaries at PDF pages 95 and 98 respectively, confirming the bounded three-page reading on PDF pages 95-97.",
+        "tableOfContentsVerified": true,
+        "notes": "The VPS copy at /home/sushil/studying-the-masters/Books/Alchemy - Rory Sutherland.pdf was checked directly. The weekly program's context assignment is source-available; the source heading governs the manifest, and canon history does not record this named section."
+      }
+    },
+    "sourceLinks": {
+      "readOnPhone": "https://drive.google.com/file/d/1N3T4Qh1LHH6_Fibe-8WlW6COvwEiJyN4/view?usp=drivesdk",
+      "booksFolder": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "copyOpenCommand": "open \"/Users/sushil/Documents/Operation Alpine Thunder/Books/Alchemy - Rory Sutherland.pdf\""
+    },
+    "heading": "Let context do the explanatory work.",
+    "standfirst": "Read Section 1.15, \"Same Facts, Different Context,\" from Rory Sutherland's <em>Alchemy</em> on PDF pages 95-97. Study how framing changes the meaning and force of identical information, then stop before Section 1.16.",
+    "readerIntro": "Read this as a study of interpretation rather than information volume. Mark where the same facts acquire a different meaning because of sequence, comparison, language, or surrounding expectations. Then audit one decision: write the current frame, the facts being presented, and one honest context change that could make the intended choice easier to understand. Stop at PDF page 97.",
+    "blocks": [
+      {
+        "label": "01 / Hold the facts constant",
+        "paragraphs": [
+          "Begin by identifying the information that remains unchanged across the examples.",
+          "Notice what the reader is tempted to treat as a new fact when the real change is in presentation or context."
+        ]
+      },
+      {
+        "label": "02 / Find the frame",
+        "paragraphs": [
+          "Mark the surrounding cue that changes what the facts seem to imply.",
+          "Look for comparison, sequence, language, expectation, or social meaning doing work that a narrow rational model would miss."
+        ]
+      },
+      {
+        "label": "03 / Separate clarity from manipulation",
+        "paragraphs": [
+          "A useful frame helps people perceive a real implication that was difficult to see; it does not require hiding the underlying facts.",
+          "Ask whether the changed context improves understanding or merely steers attention away from an inconvenient truth."
+        ]
+      },
+      {
+        "label": "04 / Run one context audit",
+        "paragraphs": [
+          "Choose one offer or decision and write its current frame, the facts being shown, and the behaviour you want to make easier.",
+          "Design one honest change in comparison, sequence, wording, or setting, then state what evidence would show that comprehension—not confusion—improved."
+        ]
+      }
+    ],
+    "passageAnchors": [
+      "Same Facts, Different Context",
+      "context",
+      "framing",
+      "comparison",
+      "interpretation"
+    ],
+    "closeReading": [
+      "Which examples keep the facts constant while changing the reader's interpretation?",
+      "What contextual cue does the narrow rational model fail to account for?",
+      "Where does framing improve understanding, and where would it become manipulation?",
+      "What honest change in sequence, comparison, wording, or setting could make one current offer easier to understand?",
+      "What evidence would distinguish improved comprehension from a merely stronger nudge?"
+    ]
+  },
+  "principle": {
+    "heading": "Design the meaning around the information.",
+    "body": "People do not respond to isolated facts; they respond to facts as interpreted through context, comparison, expectation, and identity.",
+    "exampleLabel": "One example",
+    "example": "A pricing page shows the same annual fee beside a transparent monthly equivalent, a relevant usage comparison, and the concrete outcome the plan supports. The frame clarifies the trade-off without changing the price or hiding the commitment.",
+    "practiceLabel": "Deliberate practice - 15 minutes",
+    "practice": "Choose one decision. Hold the underlying facts constant, write the current frame, then test one honest change in context and define the evidence that would show better understanding."
+  },
+  "output": {
+    "heading": "Change the frame, then test the meaning.",
+    "body": "The useful intervention is often not another fact but a clearer context that lets the existing facts become legible."
+  },
+  "signals": {
+    "status": "morning_signals_added",
+    "fieldNotes": [
+      {
+        "title": "Canva makes the assistant the product surface",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+        "sourceDate": "2026-12-08",
+        "collectedAt": "2026-12-09",
+        "whatHappened": "Canva launched Cora, an AI assistant that can create posters, websites, spreadsheets, presentations, and charts across the platform. Canva says its internally built approach should reduce AI costs by 90%, and it is rolling Cora out to free and paid users with model-selection tiers.",
+        "whyItMatters": "The frame is shifting from adding isolated AI features to making the whole product legible as one coordinated capability. The product promise is not merely faster generation; it is helping users discover what the tool can do.",
+        "watch": "Whether the assistant increases the range of work users attempt, rather than only increasing usage among people who already know Canva's feature set."
+      },
+      {
+        "title": "Sally Beauty puts convenience inside the holiday frame",
+        "source": "Retail Dive",
+        "url": "https://www.retaildive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876403/",
+        "sourceDate": "2026-12-07",
+        "collectedAt": "2026-12-09",
+        "whatHappened": "Sally Beauty partnered with Uber on a holiday campaign: co-branded vehicles will run in Los Angeles through December 30, selected riders receive an in-car gift, and Uber users nationwide can unlock $10 off a ride to a Sally Beauty store from December 11-20.",
+        "whyItMatters": "The offer changes the context around the same beauty purchase by reducing the friction of getting there. Value is framed as access and convenience, not only as a lower shelf price.",
+        "watch": "Whether the activation drives store visits and younger-customer consideration, especially as Sally Beauty expands its refreshed store model."
+      },
+      {
+        "title": "Instacart introduces sponsored products inside conversation",
+        "source": "Adweek",
+        "url": "https://www.adweek.com/commerce/instacart-opens-up-ads-in-ai-assistant-clementine/",
+        "sourceDate": "2026-12-03",
+        "collectedAt": "2026-12-09",
+        "whatHappened": "Instacart is rolling out sponsored product ads inside Clementine, its AI shopping assistant. The assistant uses Instacart's order and product data to help with recipes, lists, reorders, and deals; Instacart reports that AI message sessions have grown fourfold and daily sessions with orders fivefold since its broader rollout.",
+        "whyItMatters": "The ad unit is being placed in a decision-making context rather than beside a search result. That can make relevance more useful, but it also makes clear labeling and the boundary between recommendation and paid placement more important.",
+        "watch": "Whether sponsored products preserve trust when the assistant is helping users choose, and which signals distinguish an ad from a genuinely best-fit recommendation."
+      },
+      {
+        "title": "OpenAI expands proactive assistants beyond the chat box",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "sourceDate": "2026-12-02",
+        "collectedAt": "2026-12-09",
+        "whatHappened": "OpenAI announced that dots are available with ChatGPT Plus worldwide and across business plans, describing assistants that work across connected apps, handle recurring tasks, and support work such as campaign updates, budget checks, and meeting preparation. Enterprise access is offered at no additional charge through January 13, 2027 before billing begins.",
+        "whyItMatters": "The frame for AI is moving from answering a prompt to taking responsibility for an ongoing job. That makes permissions, review points, and the user's mental model part of the product experience rather than secondary documentation.",
+        "watch": "Where users want proactive delegation versus explicit control, and whether the promised time savings survive the need to verify actions and outputs."
+      }
+    ],
+    "tweets": [
+      {
+        "title": "A large legal corpus gets a formal proof frame",
+        "summary": "Roon shared that the team behind the project had formalized U.S. federal law in Lean, covering 302,443 sections of the Constitution, the U.S. Code, and the Code of Federal Regulations.",
+        "text": "RT @lexifinadotcom: We formalised US federal law in Lean.\n\n302,443 sections of the Constitution, the US Code and the Code of Federal Regula…",
+        "author": "roon (@tszzl)",
+        "url": "https://x.com/tszzl/status/2130464563820904843",
+        "sourceDate": "2026-12-09",
+        "collectedAt": "2026-12-09"
+      }
+    ]
+  }
+}
