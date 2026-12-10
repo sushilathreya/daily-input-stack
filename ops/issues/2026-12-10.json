@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-10",
+  "displayDate": "Thursday, 10 December 2026",
+  "issueNumber": 131,
+  "title": "Change the context before you change the thing.",
+  "eyebrow": "The Apprentice's Desk",
+  "dek": "In the bounded section \"Context Is Everything\" from <em>Alchemy</em>, Rory Sutherland shows how the setting around an offer changes what people perceive it to mean and what they are willing to do.",
+  "meta": {
+    "canon": "Rory Sutherland, <em>Alchemy</em>",
+    "study": "20-30 min",
+    "practice": "one context audit"
+  },
+  "marginNote": {
+    "label": "Apprenticeship Note",
+    "body": "When an offer is not moving, inspect the context before adding features or cutting price. Meaning, comparison, expectation, and setting can change the value people perceive without changing the underlying object."
+  },
+  "canon": {
+    "author": "Rory Sutherland",
+    "work": "Alchemy",
+    "chapter": "Context Is Everything",
+    "chapterLabel": "Introduction, \"Context Is Everything\" (bounded section)",
+    "field": "human behaviour / perception / framing / value creation",
+    "pageRange": "PDF pages 37-40 in the local edition; begin at the named section \"Context Is Everything\" on PDF page 37 and stop before \"The Four S-es\" begins on PDF page 41.",
+    "pageCount": 4,
+    "stopPoint": "Stop at the end of PDF page 40. Do not continue into the next named section, \"The Four S-es,\" which begins on PDF page 41.",
+    "allowRepeat": false,
+    "source": {
+      "kind": "local_pdf",
+      "localPath": "/Users/sushil/Documents/Operation Alpine Thunder/Books/Alchemy - Rory Sutherland.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1N3T4Qh1LHH6_Fibe-8WlW6COvwEiJyN4/view?usp=drivesdk",
+      "booksFolderUrl": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "parserPreflight": {
+        "status": "manual_verified",
+        "classification": "native_text_pdf_with_outline_boundary_verification",
+        "tool": "local raw PDF outline and page-object mapping with Node",
+        "nativeTextPages": "The local PDF outline identifies \"Context Is Everything\" at page object 66 and the next named section, \"The Four S-es,\" at page object 70. Mapping those destinations across the 628 /Type/Page objects places the boundaries at PDF pages 37 and 41, confirming the bounded four-page reading on PDF pages 37-40.",
+        "tableOfContentsVerified": true,
+        "notes": "The VPS copy at /home/sushil/studying-the-masters/Books/Alchemy - Rory Sutherland.pdf was checked directly. The weekly program's \"The Power of Context\" assignment is source-available; the exact local source heading governs the manifest, and canon history does not record this named section."
+      }
+    },
+    "sourceLinks": {
+      "readOnPhone": "https://drive.google.com/file/d/1N3T4Qh1LHH6_Fibe-8WlW6COvwEiJyN4/view?usp=drivesdk",
+      "booksFolder": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "copyOpenCommand": "open \"/Users/sushil/Documents/Operation Alpine Thunder/Books/Alchemy - Rory Sutherland.pdf\""
+    },
+    "heading": "Change the context before you change the thing.",
+    "standfirst": "Read the bounded section \"Context Is Everything\" from Rory Sutherland's <em>Alchemy</em> on PDF pages 37-40. Study how setting, comparison, expectation, and meaning alter perceived value, then stop before \"The Four S-es.\"",
+    "readerIntro": "Read this as a study of value that appears around the object rather than only inside it. Mark the moments where context changes interpretation or makes a choice feel easier, safer, more prestigious, or more worthwhile. Then audit one offer: name the object, the current frame, the human meaning sought, and one honest contextual change that could make the value clearer. Stop at PDF page 40.",
+    "blocks": [
+      {
+        "label": "01 / Separate the object from its setting",
+        "paragraphs": [
+          "Identify what remains materially or functionally unchanged while the surrounding situation changes.",
+          "Notice which parts of the experience come from the object and which come from the frame around it."
+        ]
+      },
+      {
+        "label": "02 / Track the meaning shift",
+        "paragraphs": [
+          "Mark the cues that alter what the same offer seems to signal about quality, identity, effort, risk, or belonging.",
+          "Ask what the narrow product description leaves out when it treats context as decoration."
+        ]
+      },
+      {
+        "label": "03 / Test the honest frame",
+        "paragraphs": [
+          "A useful frame helps people experience a real benefit more clearly; it does not conceal a cost or invent a benefit.",
+          "Separate contextual value from empty theatre by naming the human job the changed setting is meant to support."
+        ]
+      },
+      {
+        "label": "04 / Run one context audit",
+        "paragraphs": [
+          "Choose one offer and write the object, its current context, the behaviour you want, and the meaning the buyer may be seeking.",
+          "Design one small change in sequence, comparison, wording, setting, or choice architecture, then define the evidence that would show clearer value rather than mere pressure."
+        ]
+      }
+    ],
+    "passageAnchors": [
+      "Context Is Everything",
+      "context",
+      "perceived value",
+      "comparison",
+      "meaning"
+    ],
+    "closeReading": [
+      "Which examples show the surrounding context changing the meaning or value of an otherwise similar object?",
+      "What human need, signal, or expectation does the context make visible?",
+      "Where does contextual design improve understanding, and where could it become manipulation?",
+      "What current offer could become easier to choose through an honest change in setting, sequence, comparison, or wording?",
+      "What evidence would show that the change improved perceived value without hiding the underlying trade-off?"
+    ]
+  },
+  "principle": {
+    "heading": "Design the context that lets the value be felt.",
+    "body": "Perceived value is produced by the object and the context around it. Before adding features or cutting price, inspect the frame, comparison, expectation, and choice architecture that determine what the offer means.",
+    "exampleLabel": "One example",
+    "example": "A premium workshop keeps the same curriculum but makes the outcome, cohort, preparation, and post-session support visible. The added context helps a buyer understand the value without pretending the workshop contains different material.",
+    "practiceLabel": "Deliberate practice - 15 minutes",
+    "practice": "Choose one offer. Write the object, current context, human meaning the buyer is seeking, and one honest change in framing, sequence, comparison, or setting that could make the value easier to perceive."
+  },
+  "output": {
+    "heading": "Change the context, then measure the meaning.",
+    "body": "The useful intervention is often not another feature but a clearer situation in which the existing value can be recognised and chosen."
+  },
+  "signals": {
+    "status": "morning_signals_added",
+    "heading": "Four current signals about making value legible through context.",
+    "fieldNotes": [
+      {
+        "title": "The strongest campaigns are becoming platforms, not bursts",
+        "source": "Marketing Dive",
+        "url": "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/",
+        "sourceDate": "2026-12-08",
+        "collectedAt": "2026-12-10",
+        "whatHappened": "Marketing Dive's review of 2026's standout campaigns found brands such as Burger King and Coach building on listening, distinctiveness, physical experiences, and long-term platforms rather than chasing isolated attention spikes.",
+        "whyItMatters": "The context is doing strategic work: a campaign becomes a repeated setting in which people can recognise a brand's point of view, participate, and update their expectations over time.",
+        "watch": "Whether the platform produces durable shifts in consideration and behaviour, rather than only a memorable burst of cultural attention."
+      },
+      {
+        "title": "Holiday shoppers are borrowing inside a tighter value frame",
+        "source": "Retail Dive",
+        "url": "https://www.retaildive.com/news/us-consumers-debt-credit-holiday-season-bnpl/876206/",
+        "sourceDate": "2026-12-08",
+        "collectedAt": "2026-12-10",
+        "whatHappened": "Retail Dive reported that average credit-card balances rose 6.2% year over year in Q3 2026, essentials accounted for more than 40% of tracked spending, and nearly 30% of Americans expected to use savings or an emergency fund for holiday costs.",
+        "whyItMatters": "A discount is not the whole value proposition when the surrounding frame is financial pressure. Clarity about total cost, timing, and trade-offs may matter more than a louder price signal.",
+        "watch": "Whether retailers make affordability legible without encouraging customers to mistake deferred payment for lower cost."
+      },
+      {
+        "title": "Meta makes scam safety a community resource",
+        "source": "Meta",
+        "url": "https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/",
+        "sourceDate": "2026-12-09",
+        "collectedAt": "2026-12-10",
+        "whatHappened": "Meta and the American Society on Aging launched practical scam-prevention guides for older adults and families, alongside a training program for professionals in more than 150 aging-focused organizations.",
+        "whyItMatters": "The intervention changes the context in which safety information is encountered: from a generic warning to a trusted, local conversation with clear next steps and people who can help interpret them.",
+        "watch": "Whether the resources improve the speed and confidence of real-world reporting, not only awareness of common scam patterns."
+      },
+      {
+        "title": "OpenAI frames security work as a coordinated response",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/scaling-a-coordinated-response-to-critical-vulnerabilities/",
+        "sourceDate": "2026-12-08",
+        "collectedAt": "2026-12-10",
+        "whatHappened": "OpenAI described how it uses Codex to coordinate vulnerability response across software products, test defenses, and help teams work before patches are available.",
+        "whyItMatters": "The security practice is framed as an operating system for response rather than a single tool or patch. That context makes coordination, evidence, and handoffs part of the value proposition.",
+        "watch": "Whether the process makes response more legible and reliable without turning speed into a substitute for independent review and careful disclosure."
+      }
+    ],
+    "tweets": [
+      {
+        "collectedAt": "2026-12-10",
+        "sourceDate": "2026-12-09",
+        "feed": "following",
+        "author": "Oren John",
+        "handle": "orenmeetsworld",
+        "title": "A product fragment on turning capability into behavior",
+        "summary": "This fragment is useful because it names the behavioral question behind a new capability. The important test is not whether the feature is impressive, but whether it changes a repeated workflow enough for the user to adopt it.",
+        "text": "So many of the most highly regarded products in modern times have a number in their name, why?\n\nExploring numeric precision bias and r&dslop in marketing 👇",
+        "url": "https://x.com/orenmeetsworld/status/2130712557912809912"
+      }
+    ],
+    "tweetHeading": "One fragment from the timeline worth carrying into the work."
+  }
+}
