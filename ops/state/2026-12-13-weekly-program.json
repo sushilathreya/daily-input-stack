@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-13",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "status": "planned",
+  "theme": "Make commercial meaning travel farther: turn motive into persuasion, pressure into story, memory into position, irrational value into insight, technology into strategy, availability into growth, and clarity into writing.",
+  "days": [
+    {
+      "date": "2026-12-14",
+      "master": "Claude C. Hopkins",
+      "work": "Scientific Advertising",
+      "chapter_or_section": "Chapter 17, \"Individuality\" — bounded reading of the chapter's core argument and examples",
+      "fundamental": "Persuasion: a recognizable, ownable point of view makes a commercial promise easier to believe and remember.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Scientific Advertising - Claude C. Hopkins.pdf",
+      "drive_link": "",
+      "fallback_acquire_note": "Available locally. No matching Drive file is listed for Scientific Advertising; canon prep must verify the scanned edition's exact chapter heading and keep the reading under 60 pages."
+    },
+    {
+      "date": "2026-12-15",
+      "master": "Robert McKee",
+      "work": "Story: Substance, Structure, Style, and the Principles of Screenwriting",
+      "chapter_or_section": "Chapter 11, \"Analysis of Scene\" — bounded reading of the chapter's method for identifying beats, turns, and value change",
+      "fundamental": "Storytelling: diagnose the value movement inside a scene so commercial narrative creates consequence rather than merely explaining a claim.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Robert McKee - Story .pdf",
+      "drive_link": "https://drive.google.com/file/d/1B1FBVTR0Z2YvQYJ7zoEOgmEI-q8GHetu/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon prep must verify the scanned PDF heading and stop before the next chapter; this section is not recorded in canon history."
+    },
+    {
+      "date": "2026-12-16",
+      "master": "Byron Sharp",
+      "work": "How Brands Grow",
+      "chapter_or_section": "Chapter 11, next unstudied section after the recorded mental- and physical-availability chapters",
+      "fundamental": "Positioning/brand: build distinctive, widely available memory structures that help a brand enter more buying situations without narrowing its market.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/How Brands Grow - Byron Sharp.pdf",
+      "drive_link": "https://drive.google.com/file/d/1v-1gh4_y8s4yauwnVTEpphSBhpEBbBJE/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon prep must inspect the local table of contents, confirm the exact Chapter 11 heading, and assign a bounded section under 60 pages."
+    },
+    {
+      "date": "2026-12-17",
+      "master": "Rory Sutherland",
+      "work": "Alchemy",
+      "chapter_or_section": "Chapter 6, next unstudied main chapter after the recorded Chapter 5 material — bounded opening section and core examples",
+      "fundamental": "Human desire/psychology: people respond to symbolic, contextual, and emotional value that conventional rational analysis can miss.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Alchemy - Rory Sutherland.pdf",
+      "drive_link": "https://drive.google.com/file/d/1N3T4Qh1LHH6_Fibe-8WlW6COvwEiJyN4/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon prep must verify the exact Chapter 6 heading in the scanned contents and bound the assigned reading under 60 pages; Chapter 6 is not recorded in canon history."
+    },
+    {
+      "date": "2026-12-18",
+      "master": "Clayton M. Christensen",
+      "work": "The Innovator's Dilemma",
+      "chapter_or_section": "Chapter 11, next unstudied section after \"The Dilemmas of Disruptive Technology\" — bounded reading of the chapter's operating implications",
+      "fundamental": "Tech/strategy: organize decision rights and resources around the market a new technology actually serves, not only the customers funding the current business.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/The Innovator’s Dilemma - Clayton Christensen.pdf",
+      "drive_link": "https://drive.google.com/file/d/1X5-ZodswFwiIg2uFtgLMZNHzmJqCtu8w/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon prep must inspect the scanned table of contents, confirm the exact unstudied Chapter 11 heading, and bound the reading under 60 pages."
+    },
+    {
+      "date": "2026-12-19",
+      "master": "Sean Ellis and Morgan Brown",
+      "work": "Hacking Growth",
+      "chapter_or_section": "Chapter Ten, next unstudied section after \"A Virtuous Growth Cycle\" — bounded reading on scaling the growth system",
+      "fundamental": "Distribution/growth: turn repeated learning into a cross-functional loop that compounds acquisition, activation, retention, and monetization.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Hacking Growth.epub",
+      "drive_link": "https://drive.google.com/file/d/1wtU-SZ-6s0zCpw7s_M1XVrGJaLE6m8Mk/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon prep must inspect the EPUB table of contents, confirm the exact Chapter Ten section heading, and assign a bounded reading under 60 pages."
+    },
+    {
+      "date": "2026-12-20",
+      "master": "John Caples",
+      "work": "Tested Advertising Methods",
+      "chapter_or_section": "Chapter 10, next unstudied chapter after the recorded Chapter 9 reading — bounded reading on turning a clear selling idea into copy",
+      "fundamental": "Writing/taste: make the selling idea concrete, specific, and easy to continue reading so style serves response rather than display.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Tested Advertising Methods.pdf",
+      "drive_link": "https://drive.google.com/file/d/16fm09bdOkdiH8MZwoTKFnOXV16fJcZOZ/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon prep must verify the scanned edition's exact Chapter 10 heading and bound the reading under 60 pages; do not repeat the recorded Chapter 9 reading."
+    }
+  ],
+  "created_at_ist": "2026-12-13 18:00:00 IST",
+  "created_by": "weekly-program-agent"
+}
