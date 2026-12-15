@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-15",
+  "displayDate": "Tuesday, 15 December 2026",
+  "issueNumber": 135,
+  "title": "Reward the behavior that grows the brand, not the loyalty you wish existed.",
+  "eyebrow": "The Apprentice's Desk",
+  "dek": "In the opening of Chapter 11 of <em>How Brands Grow</em>, Byron Sharp explains why loyalty programs usually reward existing behavior more than they create meaningful growth.",
+  "meta": {
+    "canon": "Byron Sharp, <em>How Brands Grow</em>",
+    "study": "30-40 min",
+    "practice": "one loyalty-program audit"
+  },
+  "marginNote": {
+    "label": "Apprenticeship Note",
+    "body": "A program that reaches the people already most likely to buy may look busy while leaving the growth problem untouched. Check who the mechanism can actually reach before judging its promise."
+  },
+  "canon": {
+    "author": "Byron Sharp",
+    "work": "How Brands Grow",
+    "chapter": "Why Loyalty Programs Don't Work",
+    "chapterLabel": "Chapter 11, \"Why Loyalty Programs Don't Work\" (bounded opening section)",
+    "field": "brand growth / loyalty / marketing effectiveness / customer acquisition",
+    "pageRange": "PDF pages 222-241 in the local edition; begin at Chapter 11, \"Why Loyalty Programs Don't Work,\" on PDF page 222 and stop at the end of PDF page 241.",
+    "pageCount": 20,
+    "stopPoint": "Stop at the end of PDF page 241. Do not continue into the later portion of Chapter 11 or Chapter 12, \"Mental and Physical Availability.\"",
+    "allowRepeat": false,
+    "source": {
+      "kind": "local_scanned_pdf",
+      "localPath": "/Users/sushil/Documents/Operation Alpine Thunder/Books/How Brands Grow - Byron Sharp.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1v-1gh4_y8s4yauwnVTEpphSBhpEBbBJE/view?usp=drivesdk",
+      "booksFolderUrl": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDgDfzRnnIRHVkhqU",
+      "parserPreflight": {
+        "status": "manual_verified",
+        "classification": "scanned_image_pdf_with_page_object_boundary_verification",
+        "tool": "local PDF page-object sequence and rendered-page boundary inspection",
+        "nativeTextPages": "The VPS PDF sequence places Chapter 10 before Chapter 11 and Chapter 12, \"Mental and Physical Availability,\" after Chapter 11. The Chapter 11 opener is PDF page 222; the assigned opening section is bounded to PDF pages 222-241.",
+        "tableOfContentsVerified": true,
+        "notes": "The local VPS source at /home/sushil/studying-the-masters/Books/How Brands Grow - Byron Sharp.pdf was inspected directly. Chapter 11 is the next distinct source-available weekly-program reading after the scheduled McKee item was rejected as a repeat/mismatched heading."
+      }
+    },
+    "sourceLinks": {
+      "readOnPhone": "https://drive.google.com/file/d/1v-1gh4_y8s4yauwnVTEpphSBhpEBbBJE/view?usp=drivesdk",
+      "booksFolder": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDgDfzRnnIRHVkhqU",
+      "copyOpenCommand": "open \"/Users/sushil/Documents/Operation Alpine Thunder/Books/How Brands Grow - Byron Sharp.pdf\""
+    },
+    "heading": "Test whether loyalty creates growth or merely records it.",
+    "standfirst": "Read the bounded opening section of Chapter 11, \"Why Loyalty Programs Don't Work,\" from Byron Sharp's <em>How Brands Grow</em> on PDF pages 222-241. Study the selection effects that make loyalty programs attractive to existing buyers, then stop at PDF page 241.",
+    "readerIntro": "Read this as a study of reach, selection, and causal evidence. Mark who notices the program, who joins, what behavior the program can realistically change, and which apparent improvement may be regression or selection rather than a program effect. Then audit one loyalty mechanism: identify its reachable audience, the behavior it claims to change, and the evidence that would separate growth from reward. Stop at PDF page 241.",
+    "blocks": [
+      {
+        "label": "01 / Name the loyalty promise",
+        "paragraphs": [
+          "Write down what the program claims to improve: frequency, retention, share of requirements, or total penetration.",
+          "Notice which outcome is being promised and which outcome would actually constitute brand growth."
+        ]
+      },
+      {
+        "label": "02 / Find the selection effect",
+        "paragraphs": [
+          "Identify why existing or heavier buyers are more likely to notice and join the program.",
+          "Ask which potential buyers the mechanism cannot easily reach, even if its membership numbers look large."
+        ]
+      },
+      {
+        "label": "03 / Separate reward from causation",
+        "paragraphs": [
+          "Mark where observed loyalty could reflect who joined rather than what the program changed.",
+          "Look for the benchmark or comparison needed to distinguish a real effect from regression to the mean and pre-existing propensity."
+        ]
+      },
+      {
+        "label": "04 / Run one loyalty-program audit",
+        "paragraphs": [
+          "Choose one program and map its reachable audience, claimed behavior change, selection bias, and growth metric.",
+          "State the smallest test that would show whether the program recruited new buyers or mainly rewarded people who were already buying."
+        ]
+      }
+    ],
+    "passageAnchors": [
+      "Why Loyalty Programs Don't Work",
+      "selection effect",
+      "loyalty",
+      "growth",
+      "existing buyers"
+    ],
+    "closeReading": [
+      "What does the program promise to change, and what would count as actual brand growth?",
+      "Why are existing or heavier buyers more likely to notice and join the program?",
+      "Where does Sharp distinguish a program effect from selection or regression to the mean?",
+      "Which potential buyers are difficult for the program to reach, and why does that limit its growth potential?",
+      "What evidence would show that one loyalty program recruited new buyers rather than rewarding existing behavior?"
+    ]
+  },
+  "principle": {
+    "heading": "Audit reach before celebrating loyalty.",
+    "body": "A mechanism can increase recorded loyalty without increasing the number of people who buy the brand. Growth claims need a reachable audience, a causal comparison, and a measure tied to penetration.",
+    "exampleLabel": "One example",
+    "example": "A coffee app may issue rewards to frequent customers and report high engagement, while the real growth question is whether occasional category buyers who do not yet choose the brand became easier to recruit.",
+    "practiceLabel": "Deliberate practice - 15 minutes",
+    "practice": "Choose one loyalty program. Write its target behavior, reachable audience, likely selection effect, growth metric, and one comparison that could test whether it changed buying rather than simply recorded it."
+  },
+  "output": {
+    "heading": "Measure the buyers the mechanism can still win.",
+    "body": "The useful question is not whether a loyalty program produces activity. It is whether the activity expands the brand's buyer base or only rewards the people already closest to it."
+  },
+  "signals": {
+    "status": "morning_signals_added",
+    "fieldNotes": [
+      {
+        "title": "The strongest campaigns are turning consumer listening into long-term platforms",
+        "source": "Marketing Dive",
+        "url": "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/",
+        "sourceDate": "2026-12-08",
+        "collectedAt": "2026-12-15",
+        "whatHappened": "Marketing Dive's 2026 campaign roundup says long-term characters and platforms outperformed quick hits in a noisy, AI-dominated environment. It highlights Tapestry's reported 2.6 million new consumers in a quarter, including 35% Gen Z, alongside 25 million first-party data points and more than 1,500 influencers.",
+        "whyItMatters": "The useful distinction is between collecting engagement and building a repeatable route to new buyers. A platform can compound memory and distribution, but only if the reported audience expansion is measured as buyers rather than attention alone.",
+        "watch": "Watch whether brand platforms produce incremental reach and buyer growth over time, not just social share of voice or first-party data volume."
+      },
+      {
+        "title": "Google's Demand Gen update puts incremental reach and channel proof in the same brief",
+        "source": "Google Ads & Commerce",
+        "url": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
+        "sourceDate": "2026-12-10",
+        "collectedAt": "2026-12-15",
+        "whatHappened": "Google's December Demand Gen release adds creative adaptation across formats, a channel performance report, shoppable CTV, and stronger measurement and attribution options for 2027 planning.",
+        "whyItMatters": "The interesting shift is from producing more variants to making distribution legible. Creative scale only matters if marketers can see which surfaces are finding customers and whether the result is incremental.",
+        "watch": "Watch whether channel-level reporting changes budget allocation and new-customer penetration, not just CPA or ROAS inside an already-converted audience."
+      },
+      {
+        "title": "Holiday spending is up, but transaction size is under pressure",
+        "source": "Retail Dive",
+        "url": "https://www.retaildive.com/topic/holiday-shopping-season/",
+        "sourceDate": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "whatHappened": "Retail Dive reports that holiday spending is up, with lower-income shoppers and Gen Z driving sales, while average transaction sizes remain under pressure according to a new report.",
+        "whyItMatters": "A topline sales lift can conceal a harder acquisition and value equation. Brands need to distinguish more occasions or more buyers from customers simply trading down, buying earlier, or responding to deeper promotions.",
+        "watch": "Watch buyer count, repeat rate, and full-price mix alongside revenue; the mix will show whether demand expanded or merely became more price-sensitive."
+      },
+      {
+        "title": "AI-native ordering is trying to remove the marketplace toll without removing convenience",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+        "sourceDate": "2026-12-08",
+        "collectedAt": "2026-12-15",
+        "whatHappened": "TechCrunch reports that Bites raised $6 million to connect diners directly to restaurants through websites and POS systems, with ChatGPT compatibility and a $1 customer/$1 restaurant order fee. The company says it has reached more than 100,000 restaurants.",
+        "whyItMatters": "The product bet is not simply AI ordering; it is a distribution and cost proposition. The hard growth question is whether an assistant can make direct ordering habitual enough to overcome the convenience advantage of an incumbent marketplace.",
+        "watch": "Watch active diners and direct-order frequency, not restaurant listings alone; supply breadth is not proof that consumers changed where they buy."
+      }
+    ],
+    "tweets": [
+      {
+        "collectedAt": "2026-12-15",
+        "sourceDate": "2026-12-15",
+        "feed": "for_you",
+        "author": "GREG ISENBERG",
+        "handle": "gregisenberg",
+        "title": "Selling is the fastest test of whether the market cares",
+        "summary": "This is useful because it collapses a comforting research loop into the market's actual test: will anyone take action? It belongs beside the canon as a reminder that evidence improves a diagnosis only when it changes what you do next.",
+        "text": "Here's a fun little thing you can do now that Grok Bot can deploy apps.\n\nSearch X for \"I wish there was an app that\", pick one, and have Grok Bot build it with hosting and logins. Then reply to that person with the link.\n\nYou used to build something and then go look for a customer and now you can find the customer first and build it for them the same day!!\n\nI'd give your agent this:\n\n\"Search X for posts from the last 24 hours that say 'I wish there was an app that', 'is there a tool that', 'why is there no app for' or 'I'd pay for'. Show me the 5 with the most replies saying 'same' or 'need this'. When I pick one, build it with hosting, a database and user sign-in. Then give me the link and draft a 2 sentence reply. Don't post anything until I approve it.\"\n\nEveryone in the replies who wrote \"same\" is kinda your first waitlist, so send them the link too.\n\nAnd because the app has logins, you'll know by tomorrow if anyone came back. If they did, put a price on it.\n\nPeople have always posted what they want in public. The building just took so long that by the time you shipped, they'd moved on (I don't blame them, life is busy).\n\nI think that's what's cool about this Grok Bot launch. It makes just in time business ideas possible, where you see someone ask for something and it's live before they log off.",
+        "url": "https://x.com/gregisenberg/status/2132637898381869494"
+      }
+    ],
+    "tweetHeading": "One fragment from the timeline worth carrying into the work."
+  }
+}
