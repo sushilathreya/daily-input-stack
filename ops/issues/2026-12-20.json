@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-20",
+  "displayDate": "Sunday, 20 December 2026",
+  "issueNumber": 140,
+  "title": "Build availability before asking for loyalty.",
+  "eyebrow": "The Apprentice's Desk",
+  "dek": "In Chapter 12 of <em>How Brands Grow</em>, Byron Sharp explains why mental and physical availability make a brand easier to notice and buy across more category situations.",
+  "meta": {
+    "canon": "Byron Sharp, <em>How Brands Grow</em>",
+    "study": "30-40 min",
+    "practice": "one availability audit"
+  },
+  "marginNote": {
+    "label": "Apprenticeship Note",
+    "body": "A brand grows when it is easy to notice and easy to buy in the situations where the category is already being considered. Availability is a practical condition, not a slogan."
+  },
+  "canon": {
+    "author": "Byron Sharp",
+    "work": "How Brands Grow",
+    "chapter": "Mental and Physical Availability",
+    "chapterLabel": "Chapter 12, \"Mental and Physical Availability\" (bounded opening section)",
+    "field": "brand growth / availability / memory / distribution",
+    "pageRange": "PDF pages 242-261 in the local edition; begin at Chapter 12, \"Mental and Physical Availability,\" immediately after the Chapter 11 opening assigned on pages 222-241 and stop at the end of PDF page 261.",
+    "pageCount": 20,
+    "stopPoint": "Stop at the end of PDF page 261. Do not continue beyond this bounded opening section of Chapter 12.",
+    "allowRepeat": false,
+    "source": {
+      "kind": "local_scanned_pdf",
+      "localPath": "/Users/sushil/Documents/Operation Alpine Thunder/Books/How Brands Grow - Byron Sharp.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1v-1gh4_y8s4yauwnVTEpphSBhpEBbBJE/view?usp=drivesdk",
+      "booksFolderUrl": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "parserPreflight": {
+        "status": "manual_verified",
+        "classification": "scanned_pdf_with_page_tree_and_rendered_boundary_cross_check",
+        "tool": "local How Brands Grow PDF page-sequence inspection with established rendered-page boundary cross-check",
+        "nativeTextPages": "The VPS PDF sequence places Chapter 12 after Chapter 11; the assigned opening is bounded to the first 20 PDF pages of the chapter.",
+        "tableOfContentsVerified": true,
+        "notes": "The local VPS source was checked directly. The established PDF sequence places Chapter 11 on pages 222-241 and Chapter 12, Mental and Physical Availability, beginning on page 242. The assigned opening is bounded to pages 242-261."
+      }
+    },
+    "sourceLinks": {
+      "readOnPhone": "https://drive.google.com/file/d/1v-1gh4_y8s4yauwnVTEpphSBhpEBbBJE/view?usp=drivesdk",
+      "booksFolder": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "copyOpenCommand": "open \"/Users/sushil/Documents/Operation Alpine Thunder/Books/How Brands Grow - Byron Sharp.pdf\""
+    },
+    "heading": "Make the brand easy to notice and buy.",
+    "standfirst": "Read the bounded opening of Chapter 12, \"Mental and Physical Availability,\" from Byron Sharp's <em>How Brands Grow</em> on PDF pages 242-261. Study the conditions that make a brand easier to retrieve and choose, then stop at PDF page 261.",
+    "readerIntro": "Read this as a study of availability as a growth condition. Mark how mental availability helps a brand come to mind in buying situations and how physical availability makes that remembered choice possible. Then audit one brand: list the buying situations it is easy to enter, the cues that retrieve it, and the distribution friction that still blocks choice. Stop at PDF page 261.",
+    "blocks": [
+      {
+        "label": "01 / Find the buying situations",
+        "paragraphs": [
+          "Mark the situations in which a buyer might enter the category and notice the jobs, needs, or cues that make those situations different.",
+          "Ask which buying situations the brand is easy to retrieve in and which remain outside its memory structure."
+        ]
+      },
+      {
+        "label": "02 / Build mental availability",
+        "paragraphs": [
+          "Find the distinctive assets, category cues, and repeated associations that help the brand come to mind.",
+          "Notice whether the brand can be retrieved beyond one narrow message, audience, or occasion."
+        ]
+      },
+      {
+        "label": "03 / Remove physical friction",
+        "paragraphs": [
+          "Identify the places, formats, stock conditions, or paths that make the brand available when the buyer is ready to act.",
+          "Separate a brand that is remembered from one that can actually be bought in the moment of need."
+        ]
+      },
+      {
+        "label": "04 / Run one availability audit",
+        "paragraphs": [
+          "Choose one brand and map three buying situations, the memory cues that retrieve it, and the physical access points that complete the choice.",
+          "Name the smallest change that would make the brand easier to think of or easier to buy."
+        ]
+      }
+    ],
+    "passageAnchors": [
+      "Mental and Physical Availability",
+      "buying situations",
+      "memory structures",
+      "mental availability",
+      "physical availability",
+      "brand growth"
+    ],
+    "closeReading": [
+      "How does Sharp distinguish mental availability from physical availability?",
+      "Which buying situations does the brand need to be remembered in, and what cues help retrieve it?",
+      "Where does broad availability matter more than a narrow loyalty story?",
+      "What distribution or access friction prevents a remembered brand from becoming a chosen brand?",
+      "What small change could make one brand easier to think of or easier to buy?"
+    ]
+  },
+  "principle": {
+    "heading": "Growth needs memory and access.",
+    "body": "A brand cannot be chosen in a buying situation unless it is both easy to retrieve and available where the choice is completed.",
+    "exampleLabel": "One example",
+    "example": "A coffee brand may be strongly remembered by existing fans but still miss growth if it is absent from the convenience stores, delivery apps, and neighborhood occasions where new buyers make the category choice.",
+    "practiceLabel": "Deliberate practice - 15 minutes",
+    "practice": "Choose one brand. List three buying situations, one memory cue for each, and the physical access point that completes the purchase. Identify the largest availability gap and one practical fix."
+  },
+  "output": {
+    "heading": "Make the brand present at the moment of choice.",
+    "body": "Growth comes from being easy to remember across more buying situations and easy to find when the buyer is ready to act."
+  },
+  "signals": {
+    "status": "morning_signals_added",
+    "heading": "Four current signals about making a brand easier to remember and buy.",
+    "fieldNotes": [
+      {
+        "title": "ChatGPT is being framed as a personal helper",
+        "source": "Marketing Dive",
+        "url": "https://www.marketingdive.com/news/chatgpt-vies-for-a-larger-role-in-consumers-lives-with-brand-campaign/886102/",
+        "sourceDate": "2026-12-17",
+        "collectedAt": "2026-12-20",
+        "whatHappened": "OpenAI's new Make a Day Do Anything campaign positions ChatGPT as a personal helper through cinema, television, online video, social, and creator partnerships, with later work planned for Dots.",
+        "whyItMatters": "The campaign expands the situations in which the product can come to mind: not only asking for information, but planning a day, coordinating people, and pursuing an ambition. Mental availability grows when the brand is attached to more concrete category-entry moments.",
+        "watch": "Whether the broader helper framing creates repeated use across more life situations, rather than only increasing awareness of the campaign."
+      },
+      {
+        "title": "Holiday demand is splitting across physical and digital paths",
+        "source": "Retail Dive",
+        "url": "https://www.retaildive.com/news/nrf-super-saturday-record-number-shoppers/886166/",
+        "sourceDate": "2026-12-17",
+        "collectedAt": "2026-12-20",
+        "whatHappened": "The National Retail Federation expects a record 173.8 million Super Saturday shoppers; 55% say they plan to use AI for the rest of their holiday shopping, while shoppers intend to use online, department-store, discount-store, and mixed channels.",
+        "whyItMatters": "A remembered brand can still lose the moment if it is missing from the channel or format a shopper actually uses. The same buying situation now includes AI research, online checkout, and store visits, so physical availability has to follow the whole path.",
+        "watch": "Which brands remain easy to find, compare, and buy across both AI-assisted research and the final online or in-store purchase."
+      },
+      {
+        "title": "Meta is putting brand access inside an everyday assistant",
+        "source": "Meta",
+        "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+        "sourceDate": "2026-12-15",
+        "collectedAt": "2026-12-20",
+        "whatHappened": "Meta launched Muse in India with connectors to services including Zomato, Swiggy, Blinkit, BigBasket, MakeMyTrip, BookMyShow, and several retail and service brands, allowing users to discover and act through a conversational interface with approval before purchase or booking.",
+        "whyItMatters": "Distribution is moving into an interface where the brand must be retrievable by a need and callable through a connector. Being present in the assistant's available choices may become part of physical availability for digital categories.",
+        "watch": "Whether connector presence translates into incremental choice and repeat use, and whether approval and control keep the new path trustworthy."
+      },
+      {
+        "title": "Payment infrastructure is being prepared for agentic checkout",
+        "source": "Stripe",
+        "url": "https://stripe.com/blog/introducing-stripe-vault",
+        "sourceDate": "2026-12-18",
+        "collectedAt": "2026-12-20",
+        "whatHappened": "Stripe introduced Vault to store and protect payment credentials for human or agentic transactions, including agentic tokens and single-use cryptograms so an agent can complete a purchase without handling a raw card number.",
+        "whyItMatters": "The final availability test is not only whether a product is remembered or surfaced; the path must also complete reliably. Reducing payment and credential friction makes a remembered choice more likely to become a finished purchase.",
+        "watch": "Whether agent-ready payment rails improve completion without making consent, merchant identity, and the buyer's control harder to see."
+      }
+    ],
+    "tweets": [
+      {
+        "collectedAt": "2026-12-20",
+        "sourceDate": "2026-12-20",
+        "feed": "for_you",
+        "author": "peach",
+        "handle": "33b345",
+        "title": "A product fragment on turning capability into behavior",
+        "summary": "This fragment is useful because it names the behavioral question behind a new capability. The important test is not whether the feature is impressive, but whether it changes a repeated workflow enough for the user to adopt it.",
+        "text": "the measure of a tool in art is whether it better allows the thing stuck inside someone’s head to be expressed\n\nI don’t think I’ve seen a single take on ai and art on the entire internet that is more than just a pandering to either side of a bad discussion\n\nthere’s not yet been a single thing that suggests that the best music will be generated by ai, though semantically that’s a flawed statement. ai cannot, by design, do anything in formative reasoning. it can only look backwards and pattern match, which is entirely format. most marvel type movies or pop chart songs have been format optimisation for a while. slop existed long before ai, and is just output format optimisation. which tiktok~ dynamics compounded humans into for art anyway. ai only compounds optimisation. ie you’ll get a lot more 6/10’s. music is math, but not in the way that most math/ tech world people mean when they say it\n\nbut whether ai can generate songs is a different discussion to whether it will be used as a tool to reduce the barriers of creative expression",
+        "url": "https://x.com/33b345/status/2134507811610743240"
+      }
+    ],
+    "tweetHeading": "One fragment from the timeline worth carrying into the work."
+  }
+}
