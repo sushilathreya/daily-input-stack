@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-20",
+  "status": "published_and_emailed",
+  "delivery_status": "on_time",
+  "target_inbox_time_ist": "2026-12-20 12:00:00 IST",
+  "local_verified": true,
+  "git_commit": "19d619fd894525fcaf6b527f71995de1d6423f4e",
+  "github_pages_run_id": "",
+  "live_verified": true,
+  "live_url": "https://sushilathreya.github.io/daily-input-stack/",
+  "live_checks": [
+    "Sunday, 20 December 2026",
+    "Issue 140",
+    "Build availability before asking for loyalty."
+  ],
+  "email_recipient": "stickmansubscriptions@gmail.com",
+  "email_sent": true,
+  "email_subject": "Studying the Masters - Sunday - 20 December 2026",
+  "gmail_message_id": "01a29220-0f5d-7e10-8dc8-d9b7b5d1365d",
+  "completed_at_ist": "2026-12-20 11:55:04 IST"
+}
