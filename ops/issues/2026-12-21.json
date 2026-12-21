@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-21",
+  "displayDate": "Monday, 21 December 2026",
+  "issueNumber": 141,
+  "title": "Make the ending earn its final change.",
+  "eyebrow": "The Apprentice's Desk",
+  "dek": "In Chapter 19 of <em>Story</em>, Robert McKee shows how a climax concentrates the story's values, choices, and consequences into a decisive resolution.",
+  "meta": {
+    "canon": "Robert McKee, <em>Story: Substance, Structure, Style, and the Principles of Screenwriting</em>",
+    "study": "35-45 min",
+    "practice": "one climax map"
+  },
+  "marginNote": {
+    "label": "Apprenticeship Note",
+    "body": "A climax is not merely the last event. It is the final change that makes the story's accumulated values, choices, and consequences visible at once."
+  },
+  "canon": {
+    "author": "Robert McKee",
+    "work": "Story: Substance, Structure, Style, and the Principles of Screenwriting",
+    "chapter": "The Climax",
+    "chapterLabel": "Chapter 19, \"The Climax\" (bounded core treatment of resolution and value change)",
+    "field": "storytelling / narrative design / resolution / value change",
+    "pageRange": "PDF pages 429-448 in the local scanned edition; begin at Chapter 19, \"The Climax,\" after Chapter 18 ends on page 428, and stop at the end of PDF page 448.",
+    "pageCount": 20,
+    "stopPoint": "Stop at the end of PDF page 448. Do not continue beyond this bounded core treatment of Chapter 19.",
+    "allowRepeat": false,
+    "source": {
+      "kind": "local_scanned_pdf",
+      "localPath": "/Users/sushil/Documents/Operation Alpine Thunder/Books/Robert McKee - Story .pdf",
+      "driveUrl": "https://drive.google.com/file/d/1B1FBVTR0Z2YvQYJ7zoEOgmEI-q8GHetu/view?usp=drivesdk",
+      "booksFolderUrl": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "parserPreflight": {
+        "status": "manual_verified",
+        "classification": "scanned_pdf_with_page_tree_and_rendered_page_boundary_verification",
+        "tool": "local McKee PDF page-tree inspection and established rendered-page boundary sequence",
+        "nativeTextPages": "The local McKee PDF is image-only. The established rendered page sequence places Chapter 18, The Crisis, on PDF pages 409-428 and Chapter 19, The Climax, immediately after it; pages 429-448 are the bounded opening/core treatment.",
+        "tableOfContentsVerified": true,
+        "notes": "The VPS copy was checked directly. Chapter 19 is the next distinct McKee reading after Chapter 18 in canon history; the assigned range is 20 pages and ends before later chapter material."
+      }
+    },
+    "sourceLinks": {
+      "readOnPhone": "https://drive.google.com/file/d/1B1FBVTR0Z2YvQYJ7zoEOgmEI-q8GHetu/view?usp=drivesdk",
+      "booksFolder": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "copyOpenCommand": "open \"/Users/sushil/Documents/Operation Alpine Thunder/Books/Robert McKee - Story .pdf\""
+    },
+    "heading": "Make the ending carry the change.",
+    "standfirst": "Read the bounded core treatment of Chapter 19, \"The Climax,\" from Robert McKee's <em>Story</em> on PDF pages 429-448. Study how resolution turns accumulated pressure and value into a final change, then stop at page 448.",
+    "readerIntro": "Read this as a study of earned resolution. Mark the value at stake, the choice that resolves the central conflict, and the change the ending makes visible. Then map one story, offer, or product narrative: name its final choice, the value it proves, and the consequence that makes the ending feel earned. Stop at PDF page 448.",
+    "blocks": [
+      {
+        "label": "01 / Find the final value change",
+        "paragraphs": [
+          "Mark the value that is changing in the climax and the action that makes the change visible.",
+          "Ask what the ending proves that the opening could only promise."
+        ]
+      },
+      {
+        "label": "02 / Follow the decisive choice",
+        "paragraphs": [
+          "Locate the choice that resolves the central conflict rather than merely ending the sequence of events.",
+          "Notice what the protagonist gains, loses, or accepts through that choice."
+        ]
+      },
+      {
+        "label": "03 / Test whether the ending is earned",
+        "paragraphs": [
+          "Trace the pressures, desires, and consequences that make the final turn feel prepared rather than arbitrary.",
+          "Identify any resolution that would feel unearned because it has not been built by the preceding story."
+        ]
+      },
+      {
+        "label": "04 / Map one live narrative",
+        "paragraphs": [
+          "Choose one story, offer, or product narrative and write its final choice, value change, and consequence in three lines.",
+          "Strengthen the ending until it resolves the central tension and teaches the audience what changed."
+        ]
+      }
+    ],
+    "passageAnchors": [
+      "The Climax",
+      "resolution",
+      "value",
+      "choice",
+      "change",
+      "consequence"
+    ],
+    "closeReading": [
+      "What makes a climax a decisive resolution rather than simply the last event?",
+      "Which value changes, and what action makes that change visible?",
+      "How does the final choice resolve the central conflict while preserving consequence?",
+      "Which earlier pressures or desires make the ending feel earned?",
+      "What story, offer, or product narrative would become clearer if its final change were made more concrete?"
+    ]
+  },
+  "principle": {
+    "heading": "Let the ending prove what the story values.",
+    "body": "A strong climax concentrates the story's accumulated pressure into a choice whose consequence makes the final value change visible.",
+    "exampleLabel": "One example",
+    "example": "A product story should not end with a feature list. It should show the customer making the consequential choice the product makes possible and the better condition that choice creates.",
+    "practiceLabel": "Deliberate practice - 15 minutes",
+    "practice": "Choose one story, offer, or product narrative. Write the central conflict, the final choice, the value it proves, and the consequence. Remove any ending that changes events without changing meaning."
+  },
+  "output": {
+    "heading": "Make the final change unmistakable.",
+    "body": "An earned ending does more than close the sequence. It resolves the central tension and makes the story's deepest value visible through consequence."
+  },
+  "signals": {
+    "status": "morning_signals_added",
+    "fieldNotesHeading": "Signals to carry into the work",
+    "fieldNotes": [
+      {
+        "title": "ChatGPT campaign makes the assistant a character in an ordinary day",
+        "source": "Marketing Dive",
+        "url": "https://www.marketingdive.com/news/chatgpt-vies-for-a-larger-role-in-consumers-lives-with-brand-campaign/886102/",
+        "sourceDate": "2026-12-17",
+        "collectedAt": "2026-12-21",
+        "whatHappened": "OpenAI's Make a Day Do Anything campaign uses two movie-trailer-style spots to show people using ChatGPT as a personal helper for business, planning, and everyday coordination.",
+        "whyItMatters": "The campaign turns abstract capability into a visible before-and-after: a day changes because the user makes a different choice with help. That is a stronger narrative than listing features without showing the life they alter.",
+        "watch": "Whether the audience remembers a changed situation and a new behavior, or only the category claim that the tool can do many things. The ending should prove the promise through a concrete consequence."
+      },
+      {
+        "title": "NRF expects a record Super Saturday as shoppers finish holiday buying",
+        "source": "Retail Dive",
+        "url": "https://www.retaildive.com/news/nrf-super-saturday-record-number-shoppers/886166/",
+        "sourceDate": "2026-12-17",
+        "collectedAt": "2026-12-21",
+        "whatHappened": "The National Retail Federation expects 173.8 million shoppers on the last Saturday before Christmas, while 55% of consumers say they plan to use AI tools for the remainder of holiday shopping.",
+        "whyItMatters": "The late-season decision is being shaped by both urgency and assistance. The useful narrative is not that shoppers are simply spending more, but that the final choice is increasingly made with a tool that narrows options and surfaces value.",
+        "watch": "Which channels convert last-minute intent into a satisfying purchase, and whether convenience survives returns, exchanges, and post-holiday evaluation. The consequence comes after the click."
+      },
+      {
+        "title": "OpenAI reports a widening gap between typical and frontier AI users",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/enterprise-ai-in-2027/",
+        "sourceDate": "2026-12-15",
+        "collectedAt": "2026-12-21",
+        "whatHappened": "OpenAI said typical enterprise AI use more than doubled in 2026 while the gap between frontier firms and typical firms widened from 4.9x in May to 8.1x in November. It also reported agents spreading across industries.",
+        "whyItMatters": "Adoption is no longer a sufficient climax for the enterprise AI story. The decisive change is whether a company redesigns work around agents deeply enough to create a different operating condition than a firm that merely adds a chatbot.",
+        "watch": "Outcome measures beyond token volume: cycle time, quality, revenue, risk, and the number of workflows that actually change. A larger usage number is setup; the consequence determines whether the transformation is real."
+      }
+    ],
+    "tweets": [
+      {
+        "collectedAt": "2026-12-21",
+        "sourceDate": "2026-12-21",
+        "feed": "following",
+        "author": "Tiv",
+        "handle": "tivollem",
+        "title": "A product fragment on turning capability into behavior",
+        "summary": "This fragment is useful because it names the behavioral question behind a new capability. The important test is not whether the feature is impressive, but whether it changes a repeated workflow enough for the user to adopt it.",
+        "text": "2.3M followers for a supplement brand with almost only AI videos 😭\n\nno influencers, no film crew, no editor\n\nthe format is a problem, a thing to eat and just one hook per video, with a word to drop in the comments to get the product in your DMs\n\nI made you a breakdown with all the data to understand the video, why the format worked and remake it for your business in 5 minutes with AI https://t.co/uOdeK6GTtW",
+        "url": "https://x.com/tivollem/status/2134826184823447865"
+      }
+    ],
+    "tweetHeading": "One fragment from the timeline worth carrying into the work."
+  }
+}

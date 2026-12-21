@@ -1,0 +1,1213 @@
+{
+  "date": "2026-12-21",
+  "capturedAtIST": "2026-12-21 09:00:12",
+  "command": "bird-readonly home --json plus bird-readonly home --following --json",
+  "readonlyOnly": true,
+  "minimumSelectionRequired": 1,
+  "rawCounts": {
+    "for_you": 80,
+    "following": 80
+  },
+  "candidates": [
+    {
+      "id": "2132665921437372736",
+      "url": "https://x.com/sangngqang/status/2132665921437372736",
+      "text": "HappyWan Reference to Video API from $0.0269 a second at 480p (official $0.05). Send pictures of your person or product, get a clip up to 45 seconds with sound. A video that fails costs nothing.",
+      "createdAt": "Tue Dec 15 02:35:53 +0000 2026",
+      "author": "Sang Nguyen 🧧",
+      "handle": "sangngqang",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 173,
+        "reposts": 454,
+        "likes": 10185
+      },
+      "score": 60.8
+    },
+    {
+      "id": "2134574473290616877",
+      "url": "https://x.com/SumiNakaya/status/2134574473290616877",
+      "text": "さっきドラッグストアで。\n私「すみません。重曹ってどこですか？」\nスタッフ「ここから左手に歩いたら阪急の駅がありますので、梅田行きに乗ってください」\n私「？…」\nスタッフ「？…」",
+      "createdAt": "Sun Dec 20 08:59:47 +0000 2026",
+      "author": "なかや　すみ",
+      "handle": "SumiNakaya",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 218,
+        "reposts": 6961,
+        "likes": 71515
+      },
+      "score": 53.7
+    },
+    {
+      "id": "2134741710647242841",
+      "url": "https://x.com/crazygrrrls/status/2134741710647242841",
+      "text": "not only is this unnecessarily mean to your postpartum sister it’s also just not developmentally true lmaoooo",
+      "createdAt": "Sun Dec 20 20:04:20 +0000 2026",
+      "author": "miss misery 𖤓",
+      "handle": "crazygrrrls",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 58,
+        "reposts": 1325,
+        "likes": 55497
+      },
+      "score": 51.8
+    },
+    {
+      "id": "2134657928775049407",
+      "url": "https://x.com/jordanreviewsit/status/2134657928775049407",
+      "text": "Amazon makes holiday shopping so easy when all of my favorite brands like XOONSHA, THUMMO, and JARIPPU ￼are all in one place",
+      "createdAt": "Sun Dec 20 14:31:24 +0000 2026",
+      "author": "Jordanreviewsittt",
+      "handle": "jordanreviewsit",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 120,
+        "reposts": 1313,
+        "likes": 34086
+      },
+      "score": 49.8
+    },
+    {
+      "id": "2134597582114713727",
+      "url": "https://x.com/DrHomeostatic/status/2134597582114713727",
+      "text": "People who put their addresses on their shop boards have no idea how helpful that little thing is to someone travelling.",
+      "createdAt": "Sun Dec 20 10:31:37 +0000 2026",
+      "author": "Dr Prteek",
+      "handle": "DrHomeostatic",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 165,
+        "reposts": 3120,
+        "likes": 25635
+      },
+      "score": 49.5
+    },
+    {
+      "id": "2134681033111146750",
+      "url": "https://x.com/capitalwire360/status/2134681033111146750",
+      "text": "I’ve never seen a URL this ridiculously long in my life 😭 https://t.co/ZXby3Ln9T5",
+      "createdAt": "Sun Dec 20 16:03:13 +0000 2026",
+      "author": "Capital Wire",
+      "handle": "capitalwire360",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 61,
+        "reposts": 367,
+        "likes": 21298
+      },
+      "score": 47.5
+    },
+    {
+      "id": "2134778375894180032",
+      "url": "https://x.com/zanehengsperger/status/2134778375894180032",
+      "text": "my favorite customer is the guy who orders 2 pieces of stainless steel, disappears for 8 months, then comes back and orders 4,000\n\nwhatever you were working on congrats man",
+      "createdAt": "Sun Dec 20 22:30:01 +0000 2026",
+      "author": "Zane Hengsperger",
+      "handle": "zanehengsperger",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 38,
+        "reposts": 84,
+        "likes": 7065
+      },
+      "score": 46.7
+    },
+    {
+      "id": "2134594006428618912",
+      "url": "https://x.com/Jwestrob/status/2134594006428618912",
+      "text": "Since he's not on Twitter, here's Martin Steinegger on LinkedIn. https://t.co/GMNcAgZJYQ",
+      "createdAt": "Sun Dec 20 10:17:24 +0000 2026",
+      "author": "Jacob West-Roberts",
+      "handle": "Jwestrob",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 62,
+        "reposts": 1082,
+        "likes": 8535
+      },
+      "score": 44.8
+    },
+    {
+      "id": "2127845762830881151",
+      "url": "https://x.com/grok/status/2127845762830881151",
+      "text": "Build your AI software factory. Start with one job. Scale to fleets of coding agents that run without you in the loop. Each agent gets its own cloud machine and shows its work with videos, screenshots, and logs.",
+      "createdAt": "Tue Dec 01 19:22:17 +0000 2026",
+      "author": "Grok",
+      "handle": "grok",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 176,
+        "reposts": 238,
+        "likes": 3207
+      },
+      "score": 44.3
+    },
+    {
+      "id": "2134670675000557708",
+      "url": "https://x.com/SahilBloom/status/2134670675000557708",
+      "text": "The older I get, the more I realize that people want to do business with people they like. So, being likable and pleasant to be around is actually a durable competitive advantage.",
+      "createdAt": "Sun Dec 20 15:22:03 +0000 2026",
+      "author": "Sahil Bloom",
+      "handle": "SahilBloom",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 180,
+        "reposts": 191,
+        "likes": 2916
+      },
+      "score": 43.9
+    },
+    {
+      "id": "2134571540037710324",
+      "url": "https://x.com/cryptoady/status/2134571540037710324",
+      "text": "So Bank of Maharastra hackers, were able to find a way to bypass OTP. \n\nOut of all the Bank accounts decided to go after BCCI &amp; CM Sadak Yojana.",
+      "createdAt": "Sun Dec 20 08:48:08 +0000 2026",
+      "author": "Aditya Singh",
+      "handle": "cryptoady",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 33,
+        "reposts": 135,
+        "likes": 2271
+      },
+      "score": 42.4
+    },
+    {
+      "id": "2134659373326651546",
+      "url": "https://x.com/0xAlaric/status/2134659373326651546",
+      "text": "Is literally everything in this country just a charity operation for foreigners now",
+      "createdAt": "Sun Dec 20 14:37:09 +0000 2026",
+      "author": "Alaric",
+      "handle": "0xAlaric",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 45,
+        "reposts": 244,
+        "likes": 4525
+      },
+      "score": 41.3
+    },
+    {
+      "id": "2133182141534269532",
+      "url": "https://x.com/fxthysq/status/2133182141534269532",
+      "text": "we're sorry, sales agencies\n\ngive Explee your website link. it finds the companies that need your product, emails them, and helps you book calls.\n\n$30 free 👇\n\nhttps://t.co/f1651NvhuK https://t.co/gg24iwDJ56",
+      "createdAt": "Wed Dec 16 12:47:09 +0000 2026",
+      "author": "Alex Cherny",
+      "handle": "fxthysq",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 3,
+        "reposts": 3,
+        "likes": 109
+      },
+      "score": 41
+    },
+    {
+      "id": "2134811720283779463",
+      "url": "https://x.com/0xAlaric/status/2134811720283779463",
+      "text": "Interesting post. The transition from “old Bond” to Craig Bond wasn’t downstream of 9/11 in itself — the comparison to the Troubles here is apt — but in response to the *intelligence community’s* reaction to 9/11. National governments (and thus agents of statecraft) reimagined themselves and their image in the early days of GWOT, as guardians against the forces of Discord: radicalism, international crime, “terror” itself. This was of course already present — after the fall of the USSR, the old rationale of protecting the nuclear order (and opposing the Soviets, but only within that frame) had lost its force. The late 80s and early 90s saw the birth of the medical-managerial state, of international bodies as hedges against amorphous forces of Injustice, and more in that vein.\n\nFunnily enough I’d bet that the public image created by media like Bond films contributed to this; the goal of government work became “to protect the world” rather than “to advance one’s interests.” War goals shifted toward “state-building,” “deradicalization”… every woman doing data entry in Langley a 00x, facing off against the forces of destruction on behalf of a thankful World.\n\nThis change — along with shifts in warfighting and the expansion of SOF — coincided with a generalization of the “operator” type, and GWOT finalized its evolution into what Bond eventually became. An “operator” is military in origin, someone de-individuated and reshaped by “hell weeks” and other extreme rituals into a blank, disciplined machine, a breathing Predator drone. An “operator” is also tormented by newly-popularized “PTSD,” as well as moral injury and cynicism from the sheer absurdity of the larger effort his work supports…\n\nThe tension, then, is not between gentleman and savage (as it was with old Bond) but between person and instrument — an instrument of a goal he is *expected to be cynical about.* This odd combo of moralistic aims and institutional skepticism created the psychology of nu-Bond, fitting neatly into larger cultural movements away from “outdated standards of masculinity.”\n\nCraig’s Bond is the self-portrait of an intelligence community that flatters itself even in deprecation. “What we’re doing is corrupt on a basic level…” is openly acknowledged, buffered by Clancyesque competence porn that frames every action as inevitable. “…but what else do you expect from us?” It’s Globalist Noir; Bond desperately trying to enforce a moral compass on a world that no longer cares, as part of a multinational cabal that certainly lacks one.\n\nThis Bond is a clean break from Fleming’s character, rewritten to integrate a jarring and schizophrenic new era of statecraft into popular images of the order that existed before. A Reconstruction of one pillar of the mass imagination.",
+      "createdAt": "Mon Dec 21 00:42:31 +0000 2026",
+      "author": "Alaric",
+      "handle": "0xAlaric",
+      "feed": "following",
+      "metrics": {
+        "replies": 3,
+        "reposts": 10,
+        "likes": 86
+      },
+      "score": 40.9
+    },
+    {
+      "id": "2134573439285620889",
+      "url": "https://x.com/virajraundal8/status/2134573439285620889",
+      "text": "To put this into perspective, PSL has offered to pay Head ~5 Million USD per season.\n\nPSL goes on for 46 days or 6 weeks excluding play-offs.\n\nThey are basically offering him about 800k USD per week.\n\nHalland makes 671k per week while Mbappe and Vinicius make 641k.",
+      "createdAt": "Sun Dec 20 08:55:41 +0000 2026",
+      "author": "Viraj Raundal",
+      "handle": "virajraundal8",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 28,
+        "reposts": 101,
+        "likes": 1501
+      },
+      "score": 40.7
+    },
+    {
+      "id": "2134533894167052324",
+      "url": "https://x.com/chiragbarjatya/status/2134533894167052324",
+      "text": "You can live in luxury only before having a kid or after 6 years of having a kid. Veer broke our OLED yesterday by throwing a toy at it, and it's over. Now we are watching web series on phones and playing ps on pc monitor now.",
+      "createdAt": "Sun Dec 20 06:18:32 +0000 2026",
+      "author": "Chirag Barjatya",
+      "handle": "chiragbarjatya",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 92,
+        "reposts": 24,
+        "likes": 1529
+      },
+      "score": 40.5
+    },
+    {
+      "id": "2134828688680403213",
+      "url": "https://x.com/0xAlaric/status/2134828688680403213",
+      "text": "Slugsy taking on an overtly-Anglo name to “go legit” while getting involved in corrupt entertainment and advertising businesses certainly gives it a tilt though",
+      "createdAt": "Mon Dec 21 01:49:57 +0000 2026",
+      "author": "Alaric",
+      "handle": "0xAlaric",
+      "feed": "following",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 94
+      },
+      "score": 39.9
+    },
+    {
+      "id": "2133970202752581856",
+      "url": "https://x.com/EspressioAI/status/2133970202752581856",
+      "text": "hosting a free live webinar on Tuesday, Jan 5 (17:00 CET): SEO &amp; AEO in 2027 — how marketing leaders can win in AI search.\n\nwe're covering what buyers type, answer-first content, measuring AI mentions, and a live demo of our SEO engine.\n\nregister free: https://t.co/TTW3IaBoBr",
+      "createdAt": "Fri Dec 18 16:58:38 +0000 2026",
+      "author": "Espressio",
+      "handle": "EspressioAI",
+      "feed": "following",
+      "metrics": {
+        "replies": 4,
+        "reposts": 4,
+        "likes": 67
+      },
+      "score": 39.4
+    },
+    {
+      "id": "2134820567467643293",
+      "url": "https://x.com/AlexHormozi/status/2134820567467643293",
+      "text": "The people whose judgment you fear already dont think youre impressive. And never will. Because theyll always compare whoever you become w the younger lamer you. They cant unsee it. You’ll never impress them. Once u realize this, youre free to do whatever the fuck you wanted to.",
+      "createdAt": "Mon Dec 21 01:17:40 +0000 2026",
+      "author": "Alex Hormozi",
+      "handle": "AlexHormozi",
+      "feed": "following",
+      "metrics": {
+        "replies": 70,
+        "reposts": 66,
+        "likes": 847
+      },
+      "score": 38.7
+    },
+    {
+      "id": "2134804899833487674",
+      "url": "https://x.com/ArtButSports/status/2134804899833487674",
+      "text": "Li(v)erty Leading the People, by Eugène Delacroix, 1830, 📸 by @Alex_Jurkuta https://t.co/ChDCIaUhK0",
+      "createdAt": "Mon Dec 21 00:15:25 +0000 2026",
+      "author": "ArtButMakeItSports",
+      "handle": "ArtButSports",
+      "feed": "following",
+      "metrics": {
+        "replies": 7,
+        "reposts": 212,
+        "likes": 1845
+      },
+      "score": 38
+    },
+    {
+      "id": "2134736080402567182",
+      "url": "https://x.com/signulll/status/2134736080402567182",
+      "text": "i find it fascinating that a single reply from an employee likely did more reputational damage to the company than the actual announcement heavily restricting ai research on its platform.\n\noften times the most revealing part of a corp announcement is watching employees in the replies. this applies to all ai companies, not just the one that announced on friday.",
+      "createdAt": "Sun Dec 20 19:41:57 +0000 2026",
+      "author": "signüll",
+      "handle": "signulll",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 31,
+        "reposts": 8,
+        "likes": 822
+      },
+      "score": 37.6
+    },
+    {
+      "id": "2133613942232473893",
+      "url": "https://x.com/andrewdsouza/status/2133613942232473893",
+      "text": "“But Boardy didn’t introduce me to anyone good” is neither the flex nor the insult you think it is.\n\n@boardyai makes close to 4000 double opt-in intros every day. Many of them lead to customers, investments, job opportunities, partnerships, etc.\n\nIf he’s not connecting you with anyone worthwhile, it’s because he isn’t willing to stake his reputation on you.",
+      "createdAt": "Thu Dec 17 17:22:59 +0000 2026",
+      "author": "Andrew D'Souza",
+      "handle": "andrewdsouza",
+      "feed": "following",
+      "metrics": {
+        "replies": 156,
+        "reposts": 20,
+        "likes": 517
+      },
+      "score": 37.5
+    },
+    {
+      "id": "2134653868806164580",
+      "url": "https://x.com/LynAldenContact/status/2134653868806164580",
+      "text": "Finales are really hard. After two stories there are a lot of characters and moving pieces, and the expectation is to wrap up all the arcs into an epic conclusion.",
+      "createdAt": "Sun Dec 20 14:15:16 +0000 2026",
+      "author": "Lyn Alden",
+      "handle": "LynAldenContact",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 103,
+        "reposts": 9,
+        "likes": 467
+      },
+      "score": 36.5
+    },
+    {
+      "id": "2134531308638568697",
+      "url": "https://x.com/lichthauch/status/2134531308638568697",
+      "text": "Being a father is like getting thrown into the deep end, only you realized the deep end was really the edge of space, and now here you are, floating in the infinite, holding this tiny hand that looks at the universe and sees you",
+      "createdAt": "Sun Dec 20 06:08:16 +0000 2026",
+      "author": "🕊️",
+      "handle": "lichthauch",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 5,
+        "reposts": 39,
+        "likes": 573
+      },
+      "score": 36.5
+    },
+    {
+      "id": "2115370806616399966",
+      "url": "https://x.com/PlaymakerAI/status/2115370806616399966",
+      "text": "Can City win without Haaland? Ask Claude. Our plugin runs the simulation: 59% becomes 57%.\n\nPredictions, xG and what-if simulations for 40 football leagues. Free, no sign-in.",
+      "createdAt": "Wed Oct 28 09:11:16 +0000 2026",
+      "author": "PlaymakerAI",
+      "handle": "PlaymakerAI",
+      "feed": "following",
+      "metrics": {
+        "replies": 16,
+        "reposts": 18,
+        "likes": 612
+      },
+      "score": 36.4
+    },
+    {
+      "id": "2133611997229130220",
+      "url": "https://x.com/MetaWin/status/2133611997229130220",
+      "text": "The MetaWin Christmas MILLION is officially LIVE! 🎄\n\nCLAIM YOUR FREE ENTRY into our $500,000 Christmas Clash Competition!\n\nPlus enjoy 6 more ways to WIN your share of the drop.",
+      "createdAt": "Thu Dec 17 17:15:15 +0000 2026",
+      "author": "METAWIN.COM",
+      "handle": "MetaWin",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 33,
+        "reposts": 32,
+        "likes": 495
+      },
+      "score": 36.2
+    },
+    {
+      "id": "2134838960425779525",
+      "url": "https://x.com/0xAlaric/status/2134838960425779525",
+      "text": "RT @ABDELAESPRIELLA: En El Bagre, Antioquia, nuestra Fuerza Pública asestó un nuevo golpe contra la minería ilegal. En una operación conjun…",
+      "createdAt": "Mon Dec 21 02:30:46 +0000 2026",
+      "author": "Alaric",
+      "handle": "0xAlaric",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 215,
+        "likes": 0
+      },
+      "score": 36.1
+    },
+    {
+      "id": "2134737424018546774",
+      "url": "https://x.com/FrontierBDesign/status/2134737424018546774",
+      "text": "Tales From the Slopes:\n\nRental staff: “Have you skied before?”\n\nLady in pink jacket: “Yes, I’m from California. We grew up skiing. I’ve taken my family every year since our kids were able to. We usually ski closer to Aspen or Vail along I-70, but are visiting family down here so decided to come today.”\n\nRental Staff: “What size boot do you wear?”",
+      "createdAt": "Sun Dec 20 19:47:18 +0000 2026",
+      "author": "John Claborn",
+      "handle": "FrontierBDesign",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 21,
+        "reposts": 5,
+        "likes": 544
+      },
+      "score": 35.8
+    },
+    {
+      "id": "2134827817481470002",
+      "url": "https://x.com/0xAlaric/status/2134827817481470002",
+      "text": "This movie walks a very thin line by refusing to clarify if aliens are meant to represent blacks, immigrants, or jews https://t.co/ECPE4PN0ZS",
+      "createdAt": "Mon Dec 21 01:46:29 +0000 2026",
+      "author": "Alaric",
+      "handle": "0xAlaric",
+      "feed": "following",
+      "metrics": {
+        "replies": 18,
+        "reposts": 10,
+        "likes": 522
+      },
+      "score": 35.7
+    },
+    {
+      "id": "2134806844920967388",
+      "url": "https://x.com/cory/status/2134806844920967388",
+      "text": "when I was in high school I got to shadow people at Founders Fund and Union Square Ventures. it changed my life, and I'm forever grateful.\n\nI'm launching something new to give others the same chance.\n\nspend a year shadowing one of the top 0.01% of people in tech\n\n@ reply if you are interested or know someone who is",
+      "createdAt": "Mon Dec 21 00:23:09 +0000 2026",
+      "author": "Cory Levy",
+      "handle": "cory",
+      "feed": "following",
+      "metrics": {
+        "replies": 70,
+        "reposts": 14,
+        "likes": 366
+      },
+      "score": 35.4
+    },
+    {
+      "id": "2134688629905576113",
+      "url": "https://x.com/ArtButSports/status/2134688629905576113",
+      "text": "@jpm_skye usually, yeah. sometimes it’s recognizing that it matches a certain artist’s style and then looking through their portfolio, which is honestly more fun/impressive IMO because it’s. It leveraging just the photographic memory, but also art history",
+      "createdAt": "Sun Dec 20 16:33:24 +0000 2026",
+      "author": "ArtButMakeItSports",
+      "handle": "ArtButSports",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 5,
+        "reposts": 5,
+        "likes": 462
+      },
+      "score": 34.9
+    },
+    {
+      "id": "2134802084683710779",
+      "url": "https://x.com/punk6529/status/2134802084683710779",
+      "text": "RT @NeerajKA: KYC to buy a computer (export controls)\nKYC to get online (age verification) \nKYC to use AI (TRACE Act &amp; Centralized models o…",
+      "createdAt": "Mon Dec 21 00:04:14 +0000 2026",
+      "author": "6529",
+      "handle": "punk6529",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 160,
+        "likes": 0
+      },
+      "score": 34.8
+    },
+    {
+      "id": "2134724132646318502",
+      "url": "https://x.com/JoshPurtell/status/2134724132646318502",
+      "text": "Whenever you see some unctuous weasel sneer at any criticism of Anthropic.\n\nYep, they are! https://t.co/vYnVCUikJS",
+      "createdAt": "Sun Dec 20 18:54:29 +0000 2026",
+      "author": "Josh",
+      "handle": "JoshPurtell",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 14,
+        "reposts": 72,
+        "likes": 838
+      },
+      "score": 34.3
+    },
+    {
+      "id": "2134733814442381805",
+      "url": "https://x.com/ControGorilla/status/2134733814442381805",
+      "text": "i understand why this is happening but it’s still hysterical https://t.co/ZyUVOIPGif",
+      "createdAt": "Sun Dec 20 19:32:57 +0000 2026",
+      "author": "Sunni",
+      "handle": "ControGorilla",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 26,
+        "reposts": 8,
+        "likes": 980
+      },
+      "score": 34.2
+    },
+    {
+      "id": "2134491928364474806",
+      "url": "https://x.com/styt101/status/2134491928364474806",
+      "text": "One of the most brutal and horrific ratios of all time",
+      "createdAt": "Sun Dec 20 03:31:47 +0000 2026",
+      "author": "Dr. Toledo Dem",
+      "handle": "styt101",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 31,
+        "reposts": 289,
+        "likes": 15069
+      },
+      "score": 34
+    },
+    {
+      "id": "2134685230661288137",
+      "url": "https://x.com/yapetretti/status/2134685230661288137",
+      "text": "My 𝕏 feed is full of SF bros. \nI’d love to connect with more people working in tech and AI in Europe.",
+      "createdAt": "Sun Dec 20 16:19:54 +0000 2026",
+      "author": "yann alexandre petretti",
+      "handle": "yapetretti",
+      "feed": "following",
+      "metrics": {
+        "replies": 236,
+        "reposts": 11,
+        "likes": 490
+      },
+      "score": 34
+    },
+    {
+      "id": "2134410332504568162",
+      "url": "https://x.com/mr_e_tech_16/status/2134410332504568162",
+      "text": "Can I interview for @SarvamAI if i built a 186 KB VAD that beats silero VAD and benchmarked it on 40 hrs of speech?\n\nAlso have LLMs in prod handling 7K+ insurance claims/day and 3 research papers with one published in an international conference.\n\n@itsOmSarraf_ any opportunities open ?",
+      "createdAt": "Sat Dec 19 22:07:33 +0000 2026",
+      "author": "Abhi",
+      "handle": "mr_e_tech_16",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 18,
+        "reposts": 3,
+        "likes": 327
+      },
+      "score": 33.7
+    },
+    {
+      "id": "2134740537739706675",
+      "url": "https://x.com/dannynewman/status/2134740537739706675",
+      "text": "I’m in my 40s, building in Denver.\n\nI host ~100 AI builders in our vibey clubhouse/warehouse every Wednesday.\n\nI’m starting a 6-week accelerator for solo founders &amp; tiny teams chasing $1B, filmed like a show.\n\nI’m looking to meet builders who’d rather ship than fundraise.",
+      "createdAt": "Sun Dec 20 19:59:40 +0000 2026",
+      "author": "Danny Newman",
+      "handle": "dannynewman",
+      "feed": "following",
+      "metrics": {
+        "replies": 51,
+        "reposts": 2,
+        "likes": 234
+      },
+      "score": 33.4
+    },
+    {
+      "id": "2134641241187061976",
+      "url": "https://x.com/Skeleman71/status/2134641241187061976",
+      "text": "Remembered this post https://t.co/tj3U5o2pMc",
+      "createdAt": "Sun Dec 20 13:25:06 +0000 2026",
+      "author": "skeleman 🇨🇦🌈",
+      "handle": "Skeleman71",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 12,
+        "reposts": 597,
+        "likes": 11312
+      },
+      "score": 33.2
+    },
+    {
+      "id": "2134790874731049034",
+      "url": "https://x.com/tszzl/status/2134790874731049034",
+      "text": "RT @theojaffee: It’s just so so simple. All you have to do is not allow violent criminals with 30 prior arrests to prowl the subways curbst…",
+      "createdAt": "Sun Dec 20 23:19:41 +0000 2026",
+      "author": "roon",
+      "handle": "tszzl",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 0,
+        "reposts": 107,
+        "likes": 0
+      },
+      "score": 33.1
+    },
+    {
+      "id": "2134762692564881635",
+      "url": "https://x.com/signulll/status/2134762692564881635",
+      "text": "you’re under no obligation to mourn someone, forgive them, or revise your assessment of their life simply cuz they died.\n\nbut there’s something deeply undignified about performing joy or criticism after someone’s death for an audience.\n\nutterly classless & tasteless behavior through & through. lack of grace too.",
+      "createdAt": "Sun Dec 20 21:27:42 +0000 2026",
+      "author": "signüll",
+      "handle": "signulll",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 21,
+        "reposts": 3,
+        "likes": 267
+      },
+      "score": 33
+    },
+    {
+      "id": "2134832843381715136",
+      "url": "https://x.com/collision/status/2134832843381715136",
+      "text": "I'm confused why makers of road bikes are not embracing a single electrical system and single battery. Road bikes now have separate batteries to manage for: 1) bike computer 2) power meter 3) headlight 4) rear light/radar 5) rear derailleur 6) wireless shifters. You should instead just be able to plug in the bike and charge the system.",
+      "createdAt": "Mon Dec 21 02:06:27 +0000 2026",
+      "author": "John Collison",
+      "handle": "collision",
+      "feed": "following",
+      "metrics": {
+        "replies": 38,
+        "reposts": 4,
+        "likes": 201
+      },
+      "score": 32.6
+    },
+    {
+      "id": "2134742980225531979",
+      "url": "https://x.com/HYPEconomist/status/2134742980225531979",
+      "text": "if you run a trading app or terminal with existing distribution, dm me\n\nmight have something interesting for you",
+      "createdAt": "Sun Dec 20 20:09:22 +0000 2026",
+      "author": "HYPEconomist",
+      "handle": "HYPEconomist",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 4,
+        "reposts": 0,
+        "likes": 34
+      },
+      "score": 32.3
+    },
+    {
+      "id": "2134700714530365804",
+      "url": "https://x.com/ADoricko/status/2134700714530365804",
+      "text": "“I looked around the Idaho farmland as drops started to smear the ink in my notebook, and it felt thrilling to imagine that this was true.”\n\nThis precip was from us! Stats from this operation w @TheAtlantic :\n\nSEEDING TIME: 27hr 10m\nPROVABLE PRODUCTION: 64M gal\nRATE: 2.3M gal/hr",
+      "createdAt": "Sun Dec 20 17:21:25 +0000 2026",
+      "author": "Augustus Doricko",
+      "handle": "ADoricko",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 10,
+        "reposts": 11,
+        "likes": 204
+      },
+      "score": 32.1
+    },
+    {
+      "id": "2134815854600605739",
+      "url": "https://x.com/0xAlaric/status/2134815854600605739",
+      "text": "RT @realhumanschwab: No one believes the large language model is a threat to humanity. It's a fake hysteria. Where are the firebombed data…",
+      "createdAt": "Mon Dec 21 00:58:57 +0000 2026",
+      "author": "Alaric",
+      "handle": "0xAlaric",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 149,
+        "likes": 0
+      },
+      "score": 30.5
+    },
+    {
+      "id": "2134831194789585017",
+      "url": "https://x.com/jasonlk/status/2134831194789585017",
+      "text": "1999-2024: SEO\n2025-2026: AEO/GEO\n2027+: Agent-Led Marketing\n\nWill Agents Pick You?\n\nFind Out Here -&gt; https://t.co/7wywjHZGvF https://t.co/fDThucqt7N",
+      "createdAt": "Mon Dec 21 01:59:54 +0000 2026",
+      "author": "Jason ✨👾SaaStr.Ai✨ Lemkin",
+      "handle": "jasonlk",
+      "feed": "following",
+      "metrics": {
+        "replies": 2,
+        "reposts": 1,
+        "likes": 3
+      },
+      "score": 30.4
+    },
+    {
+      "id": "2134741825680441776",
+      "url": "https://x.com/milkkarten/status/2134741825680441776",
+      "text": "talked to the @nytimes about what we lose when every comment section is filled with the same word over and over again https://t.co/sn989YqXcd",
+      "createdAt": "Sun Dec 20 20:04:47 +0000 2026",
+      "author": "Rachel Karten",
+      "handle": "milkkarten",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 4,
+        "reposts": 7,
+        "likes": 123
+      },
+      "score": 29.8
+    },
+    {
+      "id": "2134814488503459872",
+      "url": "https://x.com/jessepollak/status/2134814488503459872",
+      "text": "never been a better time to build the future of the global financial system on @base",
+      "createdAt": "Mon Dec 21 00:53:31 +0000 2026",
+      "author": "jesse.base.eth",
+      "handle": "jessepollak",
+      "feed": "following",
+      "metrics": {
+        "replies": 63,
+        "reposts": 20,
+        "likes": 183
+      },
+      "score": 29.7
+    },
+    {
+      "id": "2134549281398984836",
+      "url": "https://x.com/Appyg99/status/2134549281398984836",
+      "text": "It’s my dad’s birthday in a few days and I’m looking for a lunch/dinner place in Bangalore. He doesn’t enjoy overly spicy food, but he’s a big fan of soft buttery kulchas. \n\nAny recs?",
+      "createdAt": "Sun Dec 20 07:19:41 +0000 2026",
+      "author": "Apoorva Govind",
+      "handle": "Appyg99",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 31,
+        "reposts": 1,
+        "likes": 72
+      },
+      "score": 29.4
+    },
+    {
+      "id": "2082225878076154072",
+      "url": "https://x.com/attio/status/2082225878076154072",
+      "text": "Attio builds the workflow for you to approve",
+      "createdAt": "Tue Jul 28 22:05:09 +0000 2026",
+      "author": "Attio",
+      "handle": "attio",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 801,
+        "reposts": 343,
+        "likes": 2419
+      },
+      "score": 29
+    },
+    {
+      "id": "2134741561972052329",
+      "url": "https://x.com/PalmerLuckey/status/2134741561972052329",
+      "text": "@ADoricko @TheAtlantic Uh, didn't you read the article? Nobody knows if it works.",
+      "createdAt": "Sun Dec 20 20:03:44 +0000 2026",
+      "author": "Palmer Luckey",
+      "handle": "PalmerLuckey",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 14,
+        "reposts": 6,
+        "likes": 236
+      },
+      "score": 28.5
+    },
+    {
+      "id": "2109994004590764276",
+      "url": "https://x.com/Starlink/status/2109994004590764276",
+      "text": "Access high-speed internet on the go with Starlink. Equipped with a built-in Wi-Fi router, Starlink Mini is ideal for travel, camping, boating, remote work &amp; more.\n\nOrder online in minutes.",
+      "createdAt": "Tue Oct 13 13:05:47 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "following",
+      "metrics": {
+        "replies": 4,
+        "reposts": 19,
+        "likes": 40
+      },
+      "score": 28.3
+    },
+    {
+      "id": "2134816133966369084",
+      "url": "https://x.com/tivollem/status/2134816133966369084",
+      "text": "i can drop 30 cartoon ads for your product in under 1h 🥵\n\nClaude handles everything for me, the story, the shots, the subtitles, the music and the AI footage\n\nno CapCut. no editing a single video by hand\n\ni documented everything step by step\n\ni put it here 100% free\n\nhttps://t.co/WiL8PF7fXk",
+      "createdAt": "Mon Dec 21 01:00:03 +0000 2026",
+      "author": "Tiv",
+      "handle": "tivollem",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 5
+      },
+      "score": 27.8
+    },
+    {
+      "id": "2134650038957564316",
+      "url": "https://x.com/aleckrem/status/2134650038957564316",
+      "text": "Ramp's CEO knew my name before I'd done a single day of work.\n\nEric Glyman walked up to our onboarding table: \"What's up, Alec? Super excited to have you join the growth team.\"\n\nI asked how he knew.\n\nStraight-faced: \"Who do you think signs off on all the applications?\"\n\nThen he did the same for everyone else being onboarded that day. Full names, and the team each person was joining.\n\nThat's when I knew Ramp was special, and that I'd made the right call. You could see how much Eric and the exec team invest in their people.",
+      "createdAt": "Sun Dec 20 14:00:03 +0000 2026",
+      "author": "Alec Kremins",
+      "handle": "aleckrem",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 84
+      },
+      "score": 27.6
+    },
+    {
+      "id": "2134576431573422549",
+      "url": "https://x.com/shantanugoel/status/2134576431573422549",
+      "text": "This tv is great. Usually i switch on the tv while having lunch, browse various apps while eating to decide what to watch, and then switch it off because lunch is done before i can decide.\n\nNow I can just turn the tv on and off to take up the lunch time without having to waste time browsing. https://t.co/yCt1A4VSoM",
+      "createdAt": "Sun Dec 20 09:07:34 +0000 2026",
+      "author": "Shantanu Goel",
+      "handle": "shantanugoel",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 7,
+        "reposts": 1,
+        "likes": 66
+      },
+      "score": 27.2
+    },
+    {
+      "id": "2134766771009884603",
+      "url": "https://x.com/emilylai/status/2134766771009884603",
+      "text": "@matthewbarby @t3dotcodes @CryptoCred I am loving it. I’ve made a full custom setup that’s purpose built for marketing and my personal vibe coded projects",
+      "createdAt": "Sun Dec 20 21:43:54 +0000 2026",
+      "author": "Emily Lai",
+      "handle": "emilylai",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 2
+      },
+      "score": 27
+    },
+    {
+      "id": "2134836251052171267",
+      "url": "https://x.com/tivollem/status/2134836251052171267",
+      "text": "123K followers in 79 reels with Pixar style 3D 😭\n\nthe biggest one is at 51.8 MILLION views, another one at 31.1M\n\nthe format is a 15 second story with no voice, just music, so it works in every country\n\nI made you a breakdown with all the data to understand the video, why the format worked and remake it for your business in 5 minutes with AI https://t.co/M5a91RkC2i",
+      "createdAt": "Mon Dec 21 02:20:00 +0000 2026",
+      "author": "Tiv",
+      "handle": "tivollem",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 4
+      },
+      "score": 27
+    },
+    {
+      "id": "2134804128010469502",
+      "url": "https://x.com/BoredElonMusk/status/2134804128010469502",
+      "text": "You know what might be way more dangerous to society than AI, but no one talks about?\n\nQuadrupling the currency supply in 25 years. If you don’t understand why…feed this post to your favorite AI and it will explain to you. https://t.co/xNj5yx4n4J",
+      "createdAt": "Mon Dec 21 00:12:21 +0000 2026",
+      "author": "BORED",
+      "handle": "BoredElonMusk",
+      "feed": "following",
+      "metrics": {
+        "replies": 7,
+        "reposts": 2,
+        "likes": 57
+      },
+      "score": 26.9
+    },
+    {
+      "id": "2134804531762643336",
+      "url": "https://x.com/goodside/status/2134804531762643336",
+      "text": "In hindsight, Nanda should have announced his resignation while standing next to Jason Momoa, Anya Taylor-Joy, and Charli XCX. I’m baffled he didn’t think of this.",
+      "createdAt": "Mon Dec 21 00:13:57 +0000 2026",
+      "author": "Riley Goodside",
+      "handle": "goodside",
+      "feed": "following",
+      "metrics": {
+        "replies": 4,
+        "reposts": 1,
+        "likes": 61
+      },
+      "score": 26.6
+    },
+    {
+      "id": "2134667934937014647",
+      "url": "https://x.com/NeilMac555/status/2134667934937014647",
+      "text": "This is incredible. Zero chance it survives the next 24 hours",
+      "createdAt": "Sun Dec 20 15:11:10 +0000 2026",
+      "author": "Neil Mac",
+      "handle": "NeilMac555",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 11,
+        "reposts": 39,
+        "likes": 2346
+      },
+      "score": 26
+    },
+    {
+      "id": "2134826589804536167",
+      "url": "https://x.com/0xAlaric/status/2134826589804536167",
+      "text": "RT @ScottMGreer: In America B Zoroastrianism, Santa Claus (the god of light) is locked in eternal combat with the Grinch (the god of chaos)",
+      "createdAt": "Mon Dec 21 01:41:36 +0000 2026",
+      "author": "Alaric",
+      "handle": "0xAlaric",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 49,
+        "likes": 0
+      },
+      "score": 25.7
+    },
+    {
+      "id": "2134779529868816843",
+      "url": "https://x.com/Pitt_VB/status/2134779529868816843",
+      "text": "Four. Points. In. A. Row. 😼😼😼😼\n\nS4|\nPitt - 16\nLouisville - 11 https://t.co/QISElrVHdS",
+      "createdAt": "Sun Dec 20 22:34:36 +0000 2026",
+      "author": "Pitt Volleyball",
+      "handle": "Pitt_VB",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 1,
+        "reposts": 7,
+        "likes": 120
+      },
+      "score": 25.6
+    },
+    {
+      "id": "2134789751488287007",
+      "url": "https://x.com/nedwin/status/2134789751488287007",
+      "text": "I've been living in Claude Code but needing to get a better setup so I can make best use of local models, my Claude Team + Pro accounts, antigravity etc. Tried Cursor + Conductor in the past. Am I going back to one of those, trying a third option or something else?\n\nSuch a PITA to setup / switch",
+      "createdAt": "Sun Dec 20 23:15:13 +0000 2026",
+      "author": "Ned Dwyer",
+      "handle": "nedwin",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 23,
+        "reposts": 0,
+        "likes": 10
+      },
+      "score": 25.6
+    },
+    {
+      "id": "2134797243873947767",
+      "url": "https://x.com/premierleague/status/2134797243873947767",
+      "text": "The definition of INSTANT impact ⚡️\n\n@BHAFC https://t.co/0hKRv439Ub",
+      "createdAt": "Sun Dec 20 23:45:00 +0000 2026",
+      "author": "Premier League",
+      "handle": "premierleague",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 9,
+        "reposts": 57,
+        "likes": 1817
+      },
+      "score": 25
+    },
+    {
+      "id": "2134823089699717188",
+      "url": "https://x.com/radbackwards/status/2134823089699717188",
+      "text": "RT @farbood: Violet Phone\n\n- a new OS\n- military grade kernel\n- mathematically verifiable \n- open source\n- no subscription\n- no account\n- r…",
+      "createdAt": "Mon Dec 21 01:27:42 +0000 2026",
+      "author": "dar sleeper",
+      "handle": "radbackwards",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 16,
+        "likes": 0
+      },
+      "score": 24.9
+    },
+    {
+      "id": "2134818229629391069",
+      "url": "https://x.com/packyM/status/2134818229629391069",
+      "text": "People need to disambiguate “the models are getting weirdly capable” from “ermahgerd the whole world is going to get so weird.”\n\nLike, ahead of time, we would have thought by the time that the world would be really weird whenever models cracked all of math and the actual world is pretty normal. The world is very resilient.",
+      "createdAt": "Mon Dec 21 01:08:23 +0000 2026",
+      "author": "Packy McCormick",
+      "handle": "packyM",
+      "feed": "following",
+      "metrics": {
+        "replies": 5,
+        "reposts": 1,
+        "likes": 29
+      },
+      "score": 24.3
+    },
+    {
+      "id": "2134497060233867267",
+      "url": "https://x.com/nixxin/status/2134497060233867267",
+      "text": "Best use of TPU for 3D printing so far for me: custom printed door handle bumpers.\n\nParents will understand how panicky it is to gave sharp door handles around a kid. This fits like a glove. https://t.co/dtujguUSAN",
+      "createdAt": "Sun Dec 20 03:52:10 +0000 2026",
+      "author": "Nikhil Pahwa",
+      "handle": "nixxin",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 4,
+        "reposts": 1,
+        "likes": 26
+      },
+      "score": 23.8
+    },
+    {
+      "id": "2133901995992060023",
+      "url": "https://x.com/ImagineArt_X/status/2133901995992060023",
+      "text": "We give better price than Google on Nano Banana 3\n2K is at $0.045 on the ImagineArt API\n\nThe Best Price you can get.\nSame Model, Smaller Bill",
+      "createdAt": "Fri Dec 18 12:27:36 +0000 2026",
+      "author": "ImagineArt",
+      "handle": "ImagineArt_X",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 36
+      },
+      "score": 23.7
+    },
+    {
+      "id": "2134734697691484622",
+      "url": "https://x.com/devahaz/status/2134734697691484622",
+      "text": "“Let’s connect”\n“I’m the X guy”\n“I’m begging you to read this”\n\nAI bot era of this site https://t.co/z5XHk3ySAC",
+      "createdAt": "Sun Dec 20 19:36:28 +0000 2026",
+      "author": "Deva Hazarika",
+      "handle": "devahaz",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 5,
+        "reposts": 1,
+        "likes": 76
+      },
+      "score": 23.5
+    },
+    {
+      "id": "2134708448076128337",
+      "url": "https://x.com/Ajain112/status/2134708448076128337",
+      "text": "This whole AI / non AI video UGC is giving that silbatte ki chatni is better than mixcy chatni vibe. It’s hilarious.",
+      "createdAt": "Sun Dec 20 17:52:09 +0000 2026",
+      "author": "Akshay G Jain",
+      "handle": "Ajain112",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 3,
+        "reposts": 1,
+        "likes": 77
+      },
+      "score": 23.4
+    },
+    {
+      "id": "2133275308887593365",
+      "url": "https://x.com/DriftVPN/status/2133275308887593365",
+      "text": "每天免费 1 小时，每日自动恢复。\n无需注册，安装即用。\n\n👇 点击下载 DriftVPN",
+      "createdAt": "Wed Dec 16 18:57:22 +0000 2026",
+      "author": "DriftVPN",
+      "handle": "DriftVPN",
+      "feed": "following",
+      "metrics": {
+        "replies": 50,
+        "reposts": 52,
+        "likes": 1120
+      },
+      "score": 23.4
+    },
+    {
+      "id": "2133622723331198979",
+      "url": "https://x.com/Starlink/status/2133622723331198979",
+      "text": "€119,50 for the Mini X (previously €239). Experience fast, reliable internet on the go.\n\nOffer ends 31 December",
+      "createdAt": "Thu Dec 17 17:57:52 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 5,
+        "reposts": 3,
+        "likes": 64
+      },
+      "score": 23.2
+    },
+    {
+      "id": "2118564962230521884",
+      "url": "https://x.com/Starlink/status/2118564962230521884",
+      "text": "Starlink now works even with partial obstructions now that we have 11,000 satellites that can ensure a connection from many angles",
+      "createdAt": "Fri Nov 06 04:43:42 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "following",
+      "metrics": {
+        "replies": 4,
+        "reposts": 13,
+        "likes": 31
+      },
+      "score": 23
+    },
+    {
+      "id": "2134831222065168488",
+      "url": "https://x.com/tivollem/status/2134831222065168488",
+      "text": "28K views for a scratch ticket story with 3D stickmen 😭\n\nthat is 4x what this account gets\n\nvoice over, the full story in 60 sec, and the account says to copy this format with a skill\n\nI made you a breakdown with all the data to understand the video, why the format worked and remake it for your business in 5 minutes with AI https://t.co/Iqh7Sn7Y8V",
+      "createdAt": "Mon Dec 21 02:00:01 +0000 2026",
+      "author": "Tiv",
+      "handle": "tivollem",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "score": 23
+    },
+    {
+      "id": "2134826184823447865",
+      "url": "https://x.com/tivollem/status/2134826184823447865",
+      "text": "2.3M followers for a supplement brand with almost only AI videos 😭\n\nno influencers, no film crew, no editor\n\nthe format is a problem, a thing to eat and just one hook per video, with a word to drop in the comments to get the product in your DMs\n\nI made you a breakdown with all the data to understand the video, why the format worked and remake it for your business in 5 minutes with AI https://t.co/uOdeK6GTtW",
+      "createdAt": "Mon Dec 21 01:40:00 +0000 2026",
+      "author": "Tiv",
+      "handle": "tivollem",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "score": 23
+    },
+    {
+      "id": "2134801558156263898",
+      "url": "https://x.com/batsoupyum/status/2134801558156263898",
+      "text": "This seems totally fine. I wonder if they had “destroy humanity” on their wedding registry? 🤣",
+      "createdAt": "Mon Dec 21 00:02:08 +0000 2026",
+      "author": "batsoupyum",
+      "handle": "batsoupyum",
+      "feed": "following",
+      "metrics": {
+        "replies": 8,
+        "reposts": 2,
+        "likes": 52
+      },
+      "score": 22.8
+    },
+    {
+      "id": "2134838514437005577",
+      "url": "https://x.com/taylor_/status/2134838514437005577",
+      "text": "whos flying on an airplane in the next 5 days and can help me test an app? https://t.co/X9KiIMsJEg",
+      "createdAt": "Mon Dec 21 02:28:59 +0000 2026",
+      "author": "taylor",
+      "handle": "taylor_",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 21,
+        "reposts": 1,
+        "likes": 26
+      },
+      "score": 22.6
+    },
+    {
+      "id": "2134688694363893788",
+      "url": "https://x.com/Uniss309/status/2134688694363893788",
+      "text": "What is this runup 😭 https://t.co/DYgMjBz8hg",
+      "createdAt": "Sun Dec 20 16:33:39 +0000 2026",
+      "author": "Unique man",
+      "handle": "Uniss309",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 39,
+        "reposts": 21,
+        "likes": 920
+      },
+      "score": 22.3
+    },
+    {
+      "id": "2131499049098322428",
+      "url": "https://x.com/coderabbitai/status/2131499049098322428",
+      "text": "Your agents are writing more code. Your CTO is worried about what happens after it ships. Try CodeRabbit free.",
+      "createdAt": "Fri Dec 11 21:19:09 +0000 2026",
+      "author": "CodeRabbit",
+      "handle": "coderabbitai",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 5,
+        "reposts": 1,
+        "likes": 51
+      },
+      "score": 22.1
+    },
+    {
+      "id": "2134819469885063507",
+      "url": "https://x.com/emilylai/status/2134819469885063507",
+      "text": "My favorite nyc restaurants after a months of being back and religiously tracking: \n\n1. Taikun for omakase  \n2. Maison Sun\n3. Jua\n4. Aquavit \n5. Hutong for peking duck \n6. Saint Julivert \n7. Family Meal at Blue Hill\n8. Sunn’s \n9. COTE \n10. Eel Bar \n\nWouldn’t feel genuine if I didn’t mention Aoka for their 8 levels of matcha ice cream intensity (Chinatown location only, West Village gives you less for more) and the rice noodle cart on Rutgers and Broadway",
+      "createdAt": "Mon Dec 21 01:13:19 +0000 2026",
+      "author": "Emily Lai",
+      "handle": "emilylai",
+      "feed": "following",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 16
+      },
+      "score": 21.6
+    }
+  ]
+}
