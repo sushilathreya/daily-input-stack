@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-21",
+  "status": "published_and_emailed",
+  "delivery_status": "on_time",
+  "target_inbox_time_ist": "2026-12-21 10:00:00 IST",
+  "local_verified": true,
+  "git_commit": "4e721fdee5fd6b782d837a87afdf1567379459af",
+  "github_pages_run_id": "",
+  "live_verified": true,
+  "live_url": "https://sushilathreya.github.io/daily-input-stack/",
+  "live_checks": [
+    "Monday, 21 December 2026",
+    "Issue 141",
+    "Make the ending earn its final change."
+  ],
+  "email_recipient": "stickmansubscriptions@gmail.com",
+  "email_sent": true,
+  "email_subject": "Studying the Masters - 21 December 2026",
+  "gmail_message_id": "01a296d8-8b81-7ded-8acd-99d576808fcf",
+  "completed_at_ist": "2026-12-21 09:55:03 IST"
+}
