@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-22",
+  "status": "published_and_emailed",
+  "delivery_status": "on_time",
+  "target_inbox_time_ist": "2026-12-22 10:00:00 IST",
+  "local_verified": true,
+  "git_commit": "a217afde671730d51e9056e474804a3deae6264c",
+  "github_pages_run_id": "",
+  "live_verified": true,
+  "live_url": "https://sushilathreya.github.io/daily-input-stack/",
+  "live_checks": [
+    "Tuesday, 22 December 2026",
+    "Issue 142",
+    "Make the position specific enough to own."
+  ],
+  "email_recipient": "stickmansubscriptions@gmail.com",
+  "email_sent": true,
+  "email_subject": "Studying the Masters - 22 December 2026",
+  "gmail_message_id": "01a29bfe-e89f-7090-9a5b-21fb0316900c",
+  "completed_at_ist": "2026-12-22 09:55:04 IST"
+}
