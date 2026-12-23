@@ -1,0 +1,1213 @@
+{
+  "date": "2026-12-23",
+  "capturedAtIST": "2026-12-23 09:00:12",
+  "command": "bird-readonly home --json plus bird-readonly home --following --json",
+  "readonlyOnly": true,
+  "minimumSelectionRequired": 1,
+  "rawCounts": {
+    "for_you": 80,
+    "following": 80
+  },
+  "candidates": [
+    {
+      "id": "2127826544882319626",
+      "url": "https://x.com/grok/status/2127826544882319626",
+      "text": "Cursor is now Grok Build. The Cursor app becomes the Grok Build desktop app, with a companion terminal app. Your cloud agents, IDE, and model choice stay. Security, data, and pricing don't change. Try the new Grok Build.",
+      "createdAt": "Tue Dec 01 18:05:56 +0000 2026",
+      "author": "Grok",
+      "handle": "grok",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 225,
+        "reposts": 421,
+        "likes": 4255
+      },
+      "score": 57.8
+    },
+    {
+      "id": "2135405137740845233",
+      "url": "https://x.com/KB_WHU/status/2135405137740845233",
+      "text": "Someone called up the venue for the work Christmas party and cancelled the booking😭😭 I’m in tears https://t.co/fHwJH6d5r4",
+      "createdAt": "Tue Dec 22 16:00:33 +0000 2026",
+      "author": "Ki🫧⚒️",
+      "handle": "KB_WHU",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 536,
+        "reposts": 2722,
+        "likes": 78120
+      },
+      "score": 53.4
+    },
+    {
+      "id": "2135363327719084072",
+      "url": "https://x.com/_avdept/status/2135363327719084072",
+      "text": "you're in bubble, bro\n\ni dont want to maintain invoicing software I use to save $15/mo, I dont want to maintain my own ERP for other $20/mo, I dont want to maintain my task tracker for $10/mo, I dont wnt to maintain my email provider for $20/mo\n\nthe only thing I maintain - selfhosted music server. I only do that because I have fun with it. Its still costs me more than just having spotify or apple music sub(I subbed to both of em)\n\nno bro, in real word, when you have product or 9-5, you won't have time to maintain them",
+      "createdAt": "Tue Dec 22 13:14:25 +0000 2026",
+      "author": "Alex 🔔 | updatify.io",
+      "handle": "_avdept",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 126,
+        "reposts": 45,
+        "likes": 1538
+      },
+      "score": 52.8
+    },
+    {
+      "id": "2135539535027245313",
+      "url": "https://x.com/kyle/status/2135539535027245313",
+      "text": "RT @elonmusk: Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are…",
+      "createdAt": "Wed Dec 23 00:54:36 +0000 2026",
+      "author": "kyle",
+      "handle": "kyle",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 25003,
+        "likes": 0
+      },
+      "score": 52.8
+    },
+    {
+      "id": "2135311918005170259",
+      "url": "https://x.com/explee/status/2135311918005170259",
+      "text": "it's called Explee.\n\ngive it your website link. it finds the companies that need your product, emails them, and helps you book calls.\n\n$30 free 👇\n\nhttps://t.co/Ql998EJ8Be https://t.co/YYQNoaQkCV",
+      "createdAt": "Tue Dec 22 09:50:08 +0000 2026",
+      "author": "Explee",
+      "handle": "explee",
+      "feed": "following",
+      "metrics": {
+        "replies": 12,
+        "reposts": 66,
+        "likes": 893
+      },
+      "score": 50.5
+    },
+    {
+      "id": "2135330903866102122",
+      "url": "https://x.com/ReadsWithOliver/status/2135330903866102122",
+      "text": "b2b saas founders doing $10-50k mrr with no salesperson: this one is for you.\n\ngive Explee your website link. it finds the companies that need your product, emails them, books the calls.\n\n$30 free 👇\n\nhttps://t.co/NtLYVaOyzx https://t.co/GwuSkxaah3",
+      "createdAt": "Tue Dec 22 11:05:34 +0000 2026",
+      "author": "Reads With Oliver",
+      "handle": "ReadsWithOliver",
+      "feed": "following",
+      "metrics": {
+        "replies": 16,
+        "reposts": 59,
+        "likes": 905
+      },
+      "score": 50.5
+    },
+    {
+      "id": "2135327144498614586",
+      "url": "https://x.com/vovudebosh/status/2135327144498614586",
+      "text": "DON'T HIRE A SALESPERSON.\n\ngive Explee your website link. it finds the companies that need your product, emails them, and helps you book calls.\n\n$30 free 👇\n\nhttps://t.co/gs6VW40ho8 https://t.co/dQujDhA8bn",
+      "createdAt": "Tue Dec 22 10:50:38 +0000 2026",
+      "author": "Vladimir Bayandin",
+      "handle": "vovudebosh",
+      "feed": "following",
+      "metrics": {
+        "replies": 8,
+        "reposts": 36,
+        "likes": 493
+      },
+      "score": 47.9
+    },
+    {
+      "id": "2135468307855880604",
+      "url": "https://x.com/jaydhart/status/2135468307855880604",
+      "text": "Was just informed by my 17-year-old that his friends are planning to go to a 2h 38m movie tonight at 11 PM. He wants to join them. That means he doesn't get home until 2 AM.\n\nAnd honestly, I'd like to have a conversation with these other parents",
+      "createdAt": "Tue Dec 22 20:11:34 +0000 2026",
+      "author": "Jay Hart",
+      "handle": "jaydhart",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 1334,
+        "reposts": 48,
+        "likes": 6462
+      },
+      "score": 47.7
+    },
+    {
+      "id": "2135449500735176940",
+      "url": "https://x.com/VictorTaelin/status/2135449500735176940",
+      "text": "dude what the FUCK is going on with Anthropic\n\ncompletely harmless prompts about math and computer science are blocked\n\nI can't use Opus 5.6 at all. WTF is this fucking shit\n\nwhat the hell going on",
+      "createdAt": "Tue Dec 22 18:56:50 +0000 2026",
+      "author": "Taelin",
+      "handle": "VictorTaelin",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 310,
+        "reposts": 259,
+        "likes": 6010
+      },
+      "score": 46.7
+    },
+    {
+      "id": "2135320700793860324",
+      "url": "https://x.com/Malay4Product/status/2135320700793860324",
+      "text": "Another one bites the dust. 😔\n\nShoffr, the premium EV airport cab service in Bengaluru and Delhi, has reportedly stopped operations. \n\nThe company hasn't said anything officially yet but riders have been posting that the app won't book and the helpline doesn't answer.\n\nLast year it was BluSmart. Now Shoffr. Both were cab services people loved.\n\nSo why does this keep happening?\n\nLet me explain.\n\nUber doesn't own the cars. The driver buys the car, pays the EMI and takes the risk. Uber takes a cut of each ride.\n\nShoffr did the opposite. It owned its fleet. It started in 2022 with two cars. By May 2025, it had about 150 BYD e6 electric cars, mostly in Bengaluru.\n\nThat's why the rides were so good. 🤌\n\nSame car every time, trained drivers, clean cabins, no cancellations.\n\nBut, the math behind owning the cars is brutal.\n\nAssume a company buys one car for ₹25 lakh on a 5-year loan at 10%. The EMI is about ₹53,000 a month. \n\nIt has to be paid whether the car does 100 rides or 10.\n\nNow each airport ride leaves ₹900 after paying the driver and charging. The car needs about 59 rides a month just to cover its own EMI. \n\nThat's two airport runs every day before the company earns anything for rent, salaries, the app or marketing.\n\nNow multiply that by 150 cars.\n\nSince money goes out every month on fixed dates, but comes in one ride at a time, the gap widens incredibly fast if rides dip for a month or a fundraise gets delayed.\n\nShoffr got hit from three sides.\n\nFirst, funding. \n\nAn equity shareholder filed a dispute at the NCLT, the company law tribunal. \n\nThat froze the shareholding, so the company couldn't raise money by selling new shares. As of May 2025, Shoffr had raised only about $1 million, from angels and its own users. It never had a big VC cushion.\n\nSecond, tax. \n\nUntil March 2026, Karnataka charged no road tax on EVs. From 1 April 2026, it charges a one-time lifetime tax of 5% to 10% of the car's price. \n\nOn a ₹25 lakh car at 8%, that's ₹2 lakh extra per car. This made Shoffr's plan to buy about 70 cars from Hyderabad unviable.\n\nThird, expansion. \n\nThey launched in Hyderabad in June 2026. That city is no longer on its website.\n\nBluSmart's story was different. \n\nIt had more than 8,000 cars when it stopped bookings in April 2025. SEBI alleged that loans taken by Gensol, its promoters' listed company, to buy EVs were partly diverted for personal use. \n\nAnd one day the app stopped working. 🛑\n\nBoth ran their own fleets, so both carried big fixed bills every month. \n\nWhen the money stopped, the cars stopped.\n\nFounders building anything asset-heavy: raise more than you think you need. Keep several months of EMIs as a cash buffer. And don't open a new city until the first one becomes profitable.\n\nAlso, if our governments want more EV fleets, please don't change the tax rules overnight. \n\nShoffr had good cars, good drivers and riders who already miss it. \n\nBut it didn't have was enough cash to get through bad stretches. 😪",
+      "createdAt": "Tue Dec 22 10:25:02 +0000 2026",
+      "author": "Malay Krishna",
+      "handle": "Malay4Product",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 17,
+        "reposts": 24,
+        "likes": 325
+      },
+      "score": 46.4
+    },
+    {
+      "id": "2135409639298875665",
+      "url": "https://x.com/skyewayy/status/2135409639298875665",
+      "text": "How chopped do you have to be to consider 3km hike a day on the same level as anything here",
+      "createdAt": "Tue Dec 22 16:18:26 +0000 2026",
+      "author": "skye",
+      "handle": "skyewayy",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 119,
+        "reposts": 168,
+        "likes": 15518
+      },
+      "score": 46.1
+    },
+    {
+      "id": "2135413810454557002",
+      "url": "https://x.com/AgniVesa_07/status/2135413810454557002",
+      "text": "Racist pubity deleted their post after deliberately omitting out the fact that the doctor who performed transcontinental tele-robotic surgery on patient in Tiruchirappalli (Trichy), was an indian and not some white man.\n\nOUTRAGE WORKS, FELLAS! ✊🏻 https://t.co/5JlTmwGQfY",
+      "createdAt": "Tue Dec 22 16:35:01 +0000 2026",
+      "author": "Acyuta",
+      "handle": "AgniVesa_07",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 16,
+        "reposts": 359,
+        "likes": 4065
+      },
+      "score": 45.1
+    },
+    {
+      "id": "2135422342633316422",
+      "url": "https://x.com/ddorman/status/2135422342633316422",
+      "text": "we're hiring across marketing and growth @Modal \n\nwe care a *lot* about the brand, technical correctness, and taking big swings.\n\nreach out!",
+      "createdAt": "Tue Dec 22 17:08:55 +0000 2026",
+      "author": "David Dorman",
+      "handle": "ddorman",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 32,
+        "reposts": 6,
+        "likes": 233
+      },
+      "score": 45
+    },
+    {
+      "id": "2135412159844585611",
+      "url": "https://x.com/DaveShapi/status/2135412159844585611",
+      "text": "No joke Anthropic honestly thought they were gonna take over the world. \n\nIt's not just B2C cancelling. It's B2B and enterprise clients too.",
+      "createdAt": "Tue Dec 22 16:28:27 +0000 2026",
+      "author": "David Shapiro (L/0)",
+      "handle": "DaveShapi",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 27,
+        "reposts": 116,
+        "likes": 2533
+      },
+      "score": 42.7
+    },
+    {
+      "id": "2135427542530101439",
+      "url": "https://x.com/kittyriripie/status/2135427542530101439",
+      "text": "BRO IM ARAB NOT ARABIC. IM NOT A FUCKING LANGUAGE DUDE. R U SPANISH?!? PLEASE STOP.",
+      "createdAt": "Tue Dec 22 17:29:35 +0000 2026",
+      "author": "riri",
+      "handle": "kittyriripie",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 111,
+        "reposts": 112,
+        "likes": 6722
+      },
+      "score": 42.6
+    },
+    {
+      "id": "2135492252285767872",
+      "url": "https://x.com/itsnotovaaah/status/2135492252285767872",
+      "text": "ChrisMD could be a good cheap signing to get them out of the relegation zone if we’re being serious here",
+      "createdAt": "Tue Dec 22 21:46:43 +0000 2026",
+      "author": "SJ🏌🏽‍♂️",
+      "handle": "itsnotovaaah",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 10,
+        "reposts": 44,
+        "likes": 5674
+      },
+      "score": 41.7
+    },
+    {
+      "id": "2135391488649338941",
+      "url": "https://x.com/cainsmithMU/status/2135391488649338941",
+      "text": "“Because that will mean you step up, Amad will step up, Garnacho will step up, Rasmus will step up... if they start scoring goals, start doing assists, start running backwards and tackling, they will be the ones having attention and not me, and I will be the most happy person in the world.”\n\nBruno has spent the last few years begging for others to step up. He doesn’t want to be the best player on the team. Just mad how he is viewed because he steps up when everyone is struggling",
+      "createdAt": "Tue Dec 22 15:06:19 +0000 2026",
+      "author": "Cain Smith",
+      "handle": "cainsmithMU",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 7,
+        "reposts": 185,
+        "likes": 1041
+      },
+      "score": 40.1
+    },
+    {
+      "id": "2135503284211253624",
+      "url": "https://x.com/GigiTheParisian/status/2135503284211253624",
+      "text": "Haland posiblemente se convierta en el primer jugador de mayor trascendencia que no tiene cabida en ningun equipo top:\n\n-Barcelona: no se lo puede permitir económicamente \n-Real Madrid: dudo que el Dictador esté dispuesto a limitarse a jugar de extremo\n-PSG: no queremos jugadores tan limitados técnicamente, con 0 aporte defensivo y con un sueldo alto\n-Bayern: jamás podría aportar lo que aporta Harry Kane al equipo\n-Arsenal: Haland odia con todo su corazón al Arsenal \n-Liverpool: dudo que quiera gastar tanto dinero después de sus recientes compras\n-Atlético: Tendría que tener solo 1 neurona (como Julián) si contempla al Atlético como opción \n\nY si va al United y los saca del descenso? \n\nSi fuera un hombre de honor, se quedaría en el city después de las penalizaciones y lo haría ascender a primera nuevamente.",
+      "createdAt": "Tue Dec 22 22:30:33 +0000 2026",
+      "author": "Fan | PSGigi🇫🇷",
+      "handle": "GigiTheParisian",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 123,
+        "reposts": 28,
+        "likes": 1193
+      },
+      "score": 39.8
+    },
+    {
+      "id": "2135562315739390153",
+      "url": "https://x.com/tszzl/status/2135562315739390153",
+      "text": "RT @nitarshan: Three days after Earthrise, Apollo 8 likely photographed a Chinese thermonuclear weapons test. This may be the only public p…",
+      "createdAt": "Wed Dec 23 02:25:07 +0000 2026",
+      "author": "roon",
+      "handle": "tszzl",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 425,
+        "likes": 0
+      },
+      "score": 39.1
+    },
+    {
+      "id": "2111131821027336611",
+      "url": "https://x.com/attio/status/2111131821027336611",
+      "text": "Agents are breaking your software. The old architecture was never intended for them. GTM needs a new architecture.",
+      "createdAt": "Fri Oct 16 16:27:03 +0000 2026",
+      "author": "Attio",
+      "handle": "attio",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 617,
+        "reposts": 133,
+        "likes": 1495
+      },
+      "score": 39
+    },
+    {
+      "id": "2135433883021939139",
+      "url": "https://x.com/__apf__/status/2135433883021939139",
+      "text": "often when I go to the doctor I am asked to pay a copay. weeks later I get a bill in the mail asking me to pay a copay. I pay because I think I must have misremembered. well, I'm auditing these payments and this year multiple medical providers double billed me the copay!",
+      "createdAt": "Tue Dec 22 17:54:46 +0000 2026",
+      "author": "Adriana Porter Felt",
+      "handle": "__apf__",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 19,
+        "reposts": 20,
+        "likes": 1142
+      },
+      "score": 38.9
+    },
+    {
+      "id": "2135492189153112072",
+      "url": "https://x.com/im_roy_lee/status/2135492189153112072",
+      "text": "i’ve genuinely never thought about this form factor that’s pretty cool\n\ni bet this could run up to 8 figs in pre sale rev this month off the novelty alone",
+      "createdAt": "Tue Dec 22 21:46:28 +0000 2026",
+      "author": "Roy",
+      "handle": "im_roy_lee",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 38,
+        "reposts": 31,
+        "likes": 1024
+      },
+      "score": 38.8
+    },
+    {
+      "id": "2135564801699143728",
+      "url": "https://x.com/jasonlk/status/2135564801699143728",
+      "text": "An agentic CRM gets you customers\n\n@MonacoGTM got us a meeting with the right buyer at Anthropic ... the day we turned it on\n\n@owner gets 1000s of restaurants more business, automatically ... by doing the marketing for them \n\nA CRM that just tracks stuff is DOA",
+      "createdAt": "Wed Dec 23 02:35:00 +0000 2026",
+      "author": "Jason ✨👾SaaStr.Ai✨ Lemkin",
+      "handle": "jasonlk",
+      "feed": "following",
+      "metrics": {
+        "replies": 5,
+        "reposts": 4,
+        "likes": 21
+      },
+      "score": 36.4
+    },
+    {
+      "id": "2123202912310673703",
+      "url": "https://x.com/perpdotcom/status/2123202912310673703",
+      "text": "Prediction markets. Now with leverage.\n\nPerp lets you go long or short on real-world event probabilities, with no expiry.\n\nSame predictions, more firepower.",
+      "createdAt": "Wed Nov 18 23:53:16 +0000 2026",
+      "author": "Perp.com",
+      "handle": "perpdotcom",
+      "feed": "following",
+      "metrics": {
+        "replies": 55,
+        "reposts": 34,
+        "likes": 474
+      },
+      "score": 36.4
+    },
+    {
+      "id": "2051629865074364609",
+      "url": "https://x.com/RevenueCat/status/2051629865074364609",
+      "text": "Trial reminder notifications are one the best ways to improve your trial conversions. \n\nLearn how to implement them in this blog post by our developer advocate @plahteenlahti\n\n👇",
+      "createdAt": "Tue May 05 11:47:31 +0000 2026",
+      "author": "RevenueCat",
+      "handle": "RevenueCat",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 32,
+        "reposts": 25,
+        "likes": 439
+      },
+      "score": 35.6
+    },
+    {
+      "id": "2105942735005811092",
+      "url": "https://x.com/GOLDCOUNCIL/status/2105942735005811092",
+      "text": "There’s always a trend, a fashion, a fad, but gold has always been timeless. Visit https://t.co/xbb99hppMe",
+      "createdAt": "Fri Oct 02 08:47:29 +0000 2026",
+      "author": "World Gold Council",
+      "handle": "GOLDCOUNCIL",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 30,
+        "reposts": 54,
+        "likes": 1176
+      },
+      "score": 35.5
+    },
+    {
+      "id": "2135396005780533516",
+      "url": "https://x.com/Atum0x/status/2135396005780533516",
+      "text": "Set up a cloud session right now, give this information to your agent, tell them to search up what’s going on, and how to fix it in your individual case\n\nInaction is not recommended here",
+      "createdAt": "Tue Dec 22 15:24:16 +0000 2026",
+      "author": "Atum",
+      "handle": "Atum0x",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 5,
+        "reposts": 8,
+        "likes": 500
+      },
+      "score": 35.3
+    },
+    {
+      "id": "2100357044381597854",
+      "url": "https://x.com/coderabbitai/status/2100357044381597854",
+      "text": "Your agents opened more PRs. You still decide what ships. Introducing CodeRabbit Triage. Prioritize PRs by impact.",
+      "createdAt": "Wed Sep 16 22:51:56 +0000 2026",
+      "author": "CodeRabbit",
+      "handle": "coderabbitai",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 24,
+        "reposts": 47,
+        "likes": 1141
+      },
+      "score": 35.2
+    },
+    {
+      "id": "2135508823578177844",
+      "url": "https://x.com/F4F_B4B/status/2135508823578177844",
+      "text": "I remember when they used to shit on him for claiming he can take freekicks better than half the prem. anyone with a brain wouldve known this was a fact lol, cbs and some midfielders can’t wrap a ball like that. Same way Dan burn can’t recreate those dribbling through a cone vids",
+      "createdAt": "Tue Dec 22 22:52:34 +0000 2026",
+      "author": "LA313",
+      "handle": "F4F_B4B",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 5,
+        "reposts": 3,
+        "likes": 495
+      },
+      "score": 35.1
+    },
+    {
+      "id": "2135326286226612572",
+      "url": "https://x.com/EmiSmithShowe/status/2135326286226612572",
+      "text": "I'm confused. Salah isn't on this list cos he's not a current Premier League player. So why are Son, Watkins, and Bowen on the list?",
+      "createdAt": "Tue Dec 22 10:47:13 +0000 2026",
+      "author": "🇵🇸 Emi SmithShowe",
+      "handle": "EmiSmithShowe",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 14,
+        "reposts": 25,
+        "likes": 1173
+      },
+      "score": 35.1
+    },
+    {
+      "id": "2135385966726860877",
+      "url": "https://x.com/Toata_hoa_saaz/status/2135385966726860877",
+      "text": "Still the greatest moment in BBL history and the best thing that umpire has ever done in his life 🔥\nhttps://t.co/Jt3Adp9elZ",
+      "createdAt": "Tue Dec 22 14:44:22 +0000 2026",
+      "author": "Hassan",
+      "handle": "Toata_hoa_saaz",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 8,
+        "reposts": 35,
+        "likes": 1154
+      },
+      "score": 35.1
+    },
+    {
+      "id": "2135443494823227599",
+      "url": "https://x.com/JeromySonne/status/2135443494823227599",
+      "text": "And with the stroke of a pen 1000 AI CMO startups just cried out in horror and then went completely silent. https://t.co/cZ4fUaAJ8e",
+      "createdAt": "Tue Dec 22 18:32:58 +0000 2026",
+      "author": "Jeromy Sonne",
+      "handle": "JeromySonne",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 108,
+        "reposts": 62,
+        "likes": 739
+      },
+      "score": 34.6
+    },
+    {
+      "id": "2135553097422577975",
+      "url": "https://x.com/signulll/status/2135553097422577975",
+      "text": "silicon valley has invented a fascinating new profession where an ai lab employee works there for two years &amp; then spends the next forty years being interesting by association.",
+      "createdAt": "Wed Dec 23 01:48:29 +0000 2026",
+      "author": "signüll",
+      "handle": "signulll",
+      "feed": "following",
+      "metrics": {
+        "replies": 26,
+        "reposts": 7,
+        "likes": 385
+      },
+      "score": 34.6
+    },
+    {
+      "id": "2135435963283263790",
+      "url": "https://x.com/InvertTheWing/status/2135435963283263790",
+      "text": "People forget that City’s appeal ended yesterday.\n\nToday a player extended.",
+      "createdAt": "Tue Dec 22 18:03:02 +0000 2026",
+      "author": "B.",
+      "handle": "InvertTheWing",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 137,
+        "reposts": 501,
+        "likes": 15716
+      },
+      "score": 34.4
+    },
+    {
+      "id": "2135504357437161748",
+      "url": "https://x.com/_annieversary/status/2135504357437161748",
+      "text": "like im sorry i just cant believe this. it has to be ai or photoshop. there's no way this works like this in real life???? what the Fuck do you mean it's only 3gbp for a coffee",
+      "createdAt": "Tue Dec 22 22:34:49 +0000 2026",
+      "author": "annie 🧸",
+      "handle": "_annieversary",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 1,
+        "reposts": 3,
+        "likes": 365
+      },
+      "score": 33.8
+    },
+    {
+      "id": "2135473048195305682",
+      "url": "https://x.com/TheHateCentral2/status/2135473048195305682",
+      "text": "City really got away with it … https://t.co/9W9ARt0TQh",
+      "createdAt": "Tue Dec 22 20:30:24 +0000 2026",
+      "author": "Hater Central",
+      "handle": "TheHateCentral2",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 50,
+        "reposts": 317,
+        "likes": 13542
+      },
+      "score": 33.6
+    },
+    {
+      "id": "2135402164373594115",
+      "url": "https://x.com/KayvonJafar/status/2135402164373594115",
+      "text": "gained 500k+ on ig this year + posted everyday, some game:\n\n- most of my content is trends... the Sandcastles MCP finds them, Claude recreates the reference perfectly and builds a system around it so i can post before it dies\n\n- Claude Code + HyperFrames edit my reels, i drop in the raw talking head and it hands back a finished edit\n\n- Claude cut my b-roll into 10k+ clips and described each one, my favorites live in https://t.co/kXW9Tt7CU7 (all cloud, nothing local) and it pulls the exact shot it needs through the https://t.co/kXW9Tt7CU7 MCP\n\n- carousels get built by Claude straight from my camera roll\n\n- ManyChat has no MCP yet, so ChatGPT Work builds my comment-to-DM automations in there by hand\n\n- Claude runs the posting schedule, then hands the actual posting to ChatGPT Work because imo it clicks through the apps way faster than Claude Cowork\n\n- Notion holds all of it, including the voice rules Claude reads when it writes my captions\n\nhappy to go deeper on any of these",
+      "createdAt": "Tue Dec 22 15:48:44 +0000 2026",
+      "author": "Kayvon Jafarzadeh",
+      "handle": "KayvonJafar",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 18,
+        "reposts": 7,
+        "likes": 286
+      },
+      "score": 33.4
+    },
+    {
+      "id": "2135409542997680365",
+      "url": "https://x.com/_1617g/status/2135409542997680365",
+      "text": "Abhishek is now the 4th highest run scorer for India in T20Is. https://t.co/zhn5IgT3MY",
+      "createdAt": "Tue Dec 22 16:18:03 +0000 2026",
+      "author": "🧡",
+      "handle": "_1617g",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 11,
+        "reposts": 22,
+        "likes": 754
+      },
+      "score": 33.3
+    },
+    {
+      "id": "2135543211758080328",
+      "url": "https://x.com/ripe0x/status/2135543211758080328",
+      "text": "RT @clementrog: I made a font where every letter is the average of everyone who drew it.\n\nI expected 12 people. I got 160,000 drawings in 6…",
+      "createdAt": "Wed Dec 23 01:09:12 +0000 2026",
+      "author": "ripe",
+      "handle": "ripe0x",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 112,
+        "likes": 0
+      },
+      "score": 33.3
+    },
+    {
+      "id": "2097770998921826331",
+      "url": "https://x.com/Starlink/status/2097770998921826331",
+      "text": "Starlink offers fast, reliable internet in the most rural and remote locations. Portable and easy to set up, Starlink works wherever you are.\n\nOrder online in minutes.",
+      "createdAt": "Wed Sep 09 19:35:55 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "following",
+      "metrics": {
+        "replies": 64,
+        "reposts": 17,
+        "likes": 136
+      },
+      "score": 33
+    },
+    {
+      "id": "2135473551633518771",
+      "url": "https://x.com/kingbtc/status/2135473551633518771",
+      "text": "To people trying to dunk on Mayne for asking @circle to refund his error.\n\nHe mistakenly left off the final character of his intended Solana address.\n\nThat wallet can resolve to receive funds, but it is never able to be accessed by ANYONE as it exists off-curve.\n\n1/3",
+      "createdAt": "Tue Dec 22 20:32:24 +0000 2026",
+      "author": "Dr. Robert King",
+      "handle": "kingbtc",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 15,
+        "reposts": 7,
+        "likes": 208
+      },
+      "score": 32.1
+    },
+    {
+      "id": "2133293105931825213",
+      "url": "https://x.com/IBKR/status/2133293105931825213",
+      "text": "Your capital is at risk. Margin rates as low as USD 4.64% plus up to USD 3.64% interest on idle cash. Open your Interactive Brokers account today.",
+      "createdAt": "Wed Dec 16 20:08:05 +0000 2026",
+      "author": "Interactive Brokers",
+      "handle": "IBKR",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 2,
+        "reposts": 10,
+        "likes": 176
+      },
+      "score": 31.2
+    },
+    {
+      "id": "2135382001356280038",
+      "url": "https://x.com/gonparam0/status/2135382001356280038",
+      "text": "El pase es bastante malo, otra cosa es que Benzema haga una genialidad.",
+      "createdAt": "Tue Dec 22 14:28:37 +0000 2026",
+      "author": "Gonzalo",
+      "handle": "gonparam0",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 17,
+        "reposts": 232,
+        "likes": 7226
+      },
+      "score": 31
+    },
+    {
+      "id": "2135216305049325641",
+      "url": "https://x.com/LifeMathMoney/status/2135216305049325641",
+      "text": "An entitled woman is a parenting failure on the part of her father (who gave her whatever she wanted without any work and challenges she got to grow from).\n\nIf you marry such a woman, you are going to be saddled with her father’s mistakes. He made the mistakes but you bear the burdens of it for the rest of your life. It is a bad deal. Don’t do it.\n\nGive the entitled ungrateful woman the husband she deserves – NONE.",
+      "createdAt": "Tue Dec 22 03:30:12 +0000 2026",
+      "author": "LifeMathMoney",
+      "handle": "LifeMathMoney",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 2,
+        "reposts": 9,
+        "likes": 157
+      },
+      "score": 30.8
+    },
+    {
+      "id": "2135555740563808476",
+      "url": "https://x.com/johncoogan/status/2135555740563808476",
+      "text": "This episode is a snapshot of an ongoing conversation the three of us have been having for years now. So happy to have been featured in a David Senra podcast without needing to die and have a biography written about me.",
+      "createdAt": "Wed Dec 23 01:58:59 +0000 2026",
+      "author": "John Coogan",
+      "handle": "johncoogan",
+      "feed": "following",
+      "metrics": {
+        "replies": 6,
+        "reposts": 4,
+        "likes": 153
+      },
+      "score": 30.5
+    },
+    {
+      "id": "2135283399678140693",
+      "url": "https://x.com/_rajanyad/status/2135283399678140693",
+      "text": "that world cup semi final 100(33) also required more runs than the target itself. he's the goat at this hyper specific genre",
+      "createdAt": "Tue Dec 22 07:56:48 +0000 2026",
+      "author": ".",
+      "handle": "_rajanyad",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 1,
+        "reposts": 14,
+        "likes": 386
+      },
+      "score": 30.3
+    },
+    {
+      "id": "2135568222522925165",
+      "url": "https://x.com/taylor_/status/2135568222522925165",
+      "text": "RT @benjitaylor: Exceptional work is rarely the product of obligation alone",
+      "createdAt": "Wed Dec 23 02:48:35 +0000 2026",
+      "author": "taylor",
+      "handle": "taylor_",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 120,
+        "likes": 0
+      },
+      "score": 29.6
+    },
+    {
+      "id": "2135536386367238220",
+      "url": "https://x.com/openclaw/status/2135536386367238220",
+      "text": "We've reviewed ClawHub’s skills, packages, and logs and found no evidence we served malicious listings from this report.\n\nWe've paused https://t.co/fk4Kd8wPSl listings and blocked known campaign sources. Each listing will be audited before returning. 🔒\nhttps://t.co/oMPFjxMqTR",
+      "createdAt": "Wed Dec 23 00:42:05 +0000 2026",
+      "author": "OpenClaw🦞",
+      "handle": "openclaw",
+      "feed": "following",
+      "metrics": {
+        "replies": 7,
+        "reposts": 8,
+        "likes": 100
+      },
+      "score": 29.4
+    },
+    {
+      "id": "2135564694270484531",
+      "url": "https://x.com/signulll/status/2135564694270484531",
+      "text": "okay the sheer amount of hacking ppl are doing albeit quite cleverly to weave ai into their macs & iphones is astonishing at this point.\n\ngranting full disk access, repurposing accessibility features, spoofing bluetooth mice, hijacking native dictation, to making ai cases, etc.\n\nall to use ai as natively as possible.",
+      "createdAt": "Wed Dec 23 02:34:34 +0000 2026",
+      "author": "signüll",
+      "handle": "signulll",
+      "feed": "following",
+      "metrics": {
+        "replies": 14,
+        "reposts": 2,
+        "likes": 98
+      },
+      "score": 29.2
+    },
+    {
+      "id": "2135255036293005606",
+      "url": "https://x.com/kunksed/status/2135255036293005606",
+      "text": "I now get what Paris / Barcelona / London locals feel like. \n\nOpportunistic miscreants who are usually not natives (extending to other nationalities too) wrecking havoc playing short-term games.",
+      "createdAt": "Tue Dec 22 06:04:06 +0000 2026",
+      "author": "Raj Kunkolienkar",
+      "handle": "kunksed",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 8,
+        "reposts": 7,
+        "likes": 81
+      },
+      "score": 28.8
+    },
+    {
+      "id": "2135399363690349050",
+      "url": "https://x.com/_FITMAN_/status/2135399363690349050",
+      "text": "Forever, He just overshot earlier compared to his talent. He was always a mediocre who had few good years because of CSK.",
+      "createdAt": "Tue Dec 22 15:37:36 +0000 2026",
+      "author": "_fitman_",
+      "handle": "_FITMAN_",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 7,
+        "reposts": 8,
+        "likes": 248
+      },
+      "score": 28.6
+    },
+    {
+      "id": "2135397498143359404",
+      "url": "https://x.com/LifeMathMoney/status/2135397498143359404",
+      "text": "The average Joe thinks he knows everything about every industry. He knows how to run a business, he knows how to sell, he knows how to invest, he knows how to stay fit.\n\nYou’d actually do much better by avoiding any ‘advice’ given by someone who’s 30+ and making less than $200,000. These people failed – if you follow their advice, you will fail too.",
+      "createdAt": "Tue Dec 22 15:30:11 +0000 2026",
+      "author": "LifeMathMoney",
+      "handle": "LifeMathMoney",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 5,
+        "reposts": 6,
+        "likes": 86
+      },
+      "score": 28.6
+    },
+    {
+      "id": "2135571109437378862",
+      "url": "https://x.com/signulll/status/2135571109437378862",
+      "text": "again, i think ppl fundamentally misunderstand this.\n\nthe entire thesis doesn’t hinge on every individual or company vibe coding their own software. although many enterprises with it departments will certainly build & maintain a lot.\n\nit’s also that a single person could conceivably build, maintain, & continuously improve multiple saas products, account for security, regulatory compliance, customer support etc. & run an incredibly profitable business at a fraction of what incumbents charge today.\n\nnow imagine thousands of ppl doing this simultaneously. everyone will undercut everyone else.\n\nsaas as a delivery model can survive & the price of saas can still collapse like a mofo.",
+      "createdAt": "Wed Dec 23 03:00:04 +0000 2026",
+      "author": "signüll",
+      "handle": "signulll",
+      "feed": "following",
+      "metrics": {
+        "replies": 17,
+        "reposts": 2,
+        "likes": 75
+      },
+      "score": 28.6
+    },
+    {
+      "id": "2135567986010312881",
+      "url": "https://x.com/rohitdotmittal/status/2135567986010312881",
+      "text": "SaaS companies are guiding lower growth every quarter.\n\nIt's divided into 3 categories:\n- Vertical system of record\n- Usage, consumption, and seat-plus-usage platforms\n- SMB- and seat-heavy horizontals\n\nAcross all of these, usage driven companies are growing faster than the other categories.\n\nApplication layer without that's purely software, even if it's complicated software in SMB SaaS is seeing the biggest drop.\n\nChatGPT, Gemini, and Claude will be all-in-one SMB platforms. \n\nThey will not own the outcomes at their scale, so that's at least one area where you can expect retention, but clients have a higher bar for service.\n\nAs we evaluate startups for acquisition at Helium Ventures, we are going for deeper integrations over flashy SaaS companies.\n\nNo amount of marketing will convince an SMB to trust your startup over the LLMs.\n\nOwn and charge for outcomes, not just the software. You can also be the rails LLMs won't provide but that the business needs to run.\n\nStill lots of opportunities. They just look different.",
+      "createdAt": "Wed Dec 23 02:47:39 +0000 2026",
+      "author": "Rohit Mittal",
+      "handle": "rohitdotmittal",
+      "feed": "following",
+      "metrics": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 2
+      },
+      "score": 28.5
+    },
+    {
+      "id": "2135556796320559282",
+      "url": "https://x.com/openclaw/status/2135556796320559282",
+      "text": "OpenClaw v2026.12.18 🦞\n\n🧠 Claude Opus 5.6 &amp; Sonnet 5.6\n💬 Revamped /btw &amp; /side — look things up without interrupting your agent\n⚡ OpenClaw now suggests improvements to your automations\n\n2,221 PRs · 209 contributors ❤️\n\nAll this and more 👇\nhttps://t.co/YrsWvDp4nH",
+      "createdAt": "Wed Dec 23 02:03:11 +0000 2026",
+      "author": "OpenClaw🦞",
+      "handle": "openclaw",
+      "feed": "following",
+      "metrics": {
+        "replies": 15,
+        "reposts": 2,
+        "likes": 75
+      },
+      "score": 28.5
+    },
+    {
+      "id": "2135499326831174075",
+      "url": "https://x.com/taylor_/status/2135499326831174075",
+      "text": "just shipped: https://t.co/ZiRVEbDpVu\n\ni miss when finding a really good website made you immediately send it to a friend\n\nso i tried to make one of those w @Machiz @nicholascarpo @JackieYWilliams for lightspeed",
+      "createdAt": "Tue Dec 22 22:14:49 +0000 2026",
+      "author": "taylor",
+      "handle": "taylor_",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 15,
+        "reposts": 2,
+        "likes": 72
+      },
+      "score": 28.4
+    },
+    {
+      "id": "2135282287835316480",
+      "url": "https://x.com/ShepShepFi/status/2135282287835316480",
+      "text": "This is why @antigravity and all google AI products are so bad.\n\nThis is why @GoogleDeepMind is at the back of the pack for building products anyone wants to use.\n\nThis is why.",
+      "createdAt": "Tue Dec 22 07:52:23 +0000 2026",
+      "author": "Shep",
+      "handle": "ShepShepFi",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 18,
+        "reposts": 0,
+        "likes": 62
+      },
+      "score": 28
+    },
+    {
+      "id": "2135539407029743697",
+      "url": "https://x.com/orangebook/status/2135539407029743697",
+      "text": "In a few decades, you'll look back on your life and realize that what you spent many years working on can now be done in a few days; that's how things have always been, and why it's so important to work on something you care about; as long as you enjoy it, it's time well spent.",
+      "createdAt": "Wed Dec 23 00:54:05 +0000 2026",
+      "author": "Orange Book 🍊📖",
+      "handle": "orangebook",
+      "feed": "following",
+      "metrics": {
+        "replies": 2,
+        "reposts": 5,
+        "likes": 77
+      },
+      "score": 27.9
+    },
+    {
+      "id": "2135562742094278775",
+      "url": "https://x.com/jasonlk/status/2135562742094278775",
+      "text": "New!! 20VC x SaaStr: The 2026 Startup Awards\n\nKarp vs. Dario for founder of the year. Snowflake's comeback.\n\nAnd the best B2B agent we used is one we built.\n\nhttps://t.co/YOTbbrXPdG",
+      "createdAt": "Wed Dec 23 02:26:49 +0000 2026",
+      "author": "Jason ✨👾SaaStr.Ai✨ Lemkin",
+      "handle": "jasonlk",
+      "feed": "following",
+      "metrics": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 1
+      },
+      "score": 27.8
+    },
+    {
+      "id": "2135540894019498326",
+      "url": "https://x.com/tivollem/status/2135540894019498326",
+      "text": "who knew you could get 2.7 MILLION subscribers by comparing prices\n\nit starts with a $25M excavator and climbs all the way to $200M, so good luck leaving before you find out what costs that much\n\nnow picture your product somewhere on that ladder, you're 5 minutes and a little AI away from it https://t.co/LqU3UDpzr6",
+      "createdAt": "Wed Dec 23 01:00:00 +0000 2026",
+      "author": "Tiv",
+      "handle": "tivollem",
+      "feed": "following",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 3
+      },
+      "score": 27.8
+    },
+    {
+      "id": "2135404991817117991",
+      "url": "https://x.com/Nav0x1/status/2135404991817117991",
+      "text": "Its literally because of jokers like these that Indians get a bad rap. \n\nInstead of supporting a homegrown team thats truly trying to bring transparent on-chain trading to the Indian ecosystem (an ecosystem dominated by CEXs benefitting at the cost of traders), hes fudding because a \"KOL manager\" friend of his is salty about us not taking his shitty KOL deal lol. \n\nDo better.",
+      "createdAt": "Tue Dec 22 15:59:58 +0000 2026",
+      "author": "Arnav Jain",
+      "handle": "Nav0x1",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 12,
+        "reposts": 2,
+        "likes": 61
+      },
+      "score": 27.6
+    },
+    {
+      "id": "2135432097263235292",
+      "url": "https://x.com/V2_Romario/status/2135432097263235292",
+      "text": "LW: can’t farm G/A in Bundesliga\nST: never fit\nRW: not a RW\nLCM: no comment\nCDM: can’t run\nRCM: not reliable\nLB: overrated\nLCB: impossible to sign\nRCB: trash\nRB: should be a squad player\nGK: probably trash",
+      "createdAt": "Tue Dec 22 17:47:41 +0000 2026",
+      "author": "Romario",
+      "handle": "V2_Romario",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 10,
+        "reposts": 2,
+        "likes": 65
+      },
+      "score": 27.6
+    },
+    {
+      "id": "2135487484553502801",
+      "url": "https://x.com/starsaresinners/status/2135487484553502801",
+      "text": "what’s the girl equivalent to 6’0+ man making 6 figs",
+      "createdAt": "Tue Dec 22 21:27:46 +0000 2026",
+      "author": "sel",
+      "handle": "starsaresinners",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 303,
+        "reposts": 15,
+        "likes": 2632
+      },
+      "score": 27.2
+    },
+    {
+      "id": "2135575925748297735",
+      "url": "https://x.com/ArtButSports/status/2135575925748297735",
+      "text": "panicking because you procrastinated your Christmas gift or looking for a last-minute stocking stuffer? personal ABMIS commissions are still open, instructions below: https://t.co/6iQbGeA3Xl",
+      "createdAt": "Wed Dec 23 03:19:12 +0000 2026",
+      "author": "ArtButMakeItSports",
+      "handle": "ArtButSports",
+      "feed": "following",
+      "metrics": {
+        "replies": 1,
+        "reposts": 4,
+        "likes": 68
+      },
+      "score": 27.2
+    },
+    {
+      "id": "2135405984617251079",
+      "url": "https://x.com/abee_05gps/status/2135405984617251079",
+      "text": "Just imagine this playing 11 of India in t20i's\n\n1. Vaibhav \n2. Abhisek \n3. Ishan \n4. Urvil patel \n5. Rajat patidar \n6. Naman dhir\n7. Hardik pandya \n8. Axar patel\n9. Jasprit Bumrah \n10. Arshdeep Singh\n11. Varun Chakravarthy / any pacer",
+      "createdAt": "Tue Dec 22 16:03:55 +0000 2026",
+      "author": "abee",
+      "handle": "abee_05gps",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 7,
+        "reposts": 3,
+        "likes": 57
+      },
+      "score": 27.1
+    },
+    {
+      "id": "2117823680935850040",
+      "url": "https://x.com/Starlink/status/2117823680935850040",
+      "text": "Get reliable, high-speed internet for your home and office. Stream, study, or work with Starlink, even in rural and remote areas.\n\nOrder online in minutes.",
+      "createdAt": "Wed Nov 04 03:38:07 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "following",
+      "metrics": {
+        "replies": 2,
+        "reposts": 18,
+        "likes": 22
+      },
+      "score": 27.1
+    },
+    {
+      "id": "2135560569478689016",
+      "url": "https://x.com/UseFastlane/status/2135560569478689016",
+      "text": "Today we're introducing Claude for Ads.\n\nJust enter your website URL and Fastlane instantly creates thousands of winning ads promoting your product.\n\nThis is beyond insanity.",
+      "createdAt": "Wed Dec 23 02:18:11 +0000 2026",
+      "author": "Fastlane",
+      "handle": "UseFastlane",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 4
+      },
+      "score": 27
+    },
+    {
+      "id": "2135571095466188927",
+      "url": "https://x.com/tivollem/status/2135571095466188927",
+      "text": "YouTube is ALREADY paying this channel after 3 days\n\nit's tiny Minecraft characters walking into a new trap every video, 9 videos in and they're at 18.9 million views. nobody talks, so there's nothing to translate\n\nnow imagine your product as the bait, 5 minutes with AI and you've got your own https://t.co/dnJx3CLqc3",
+      "createdAt": "Wed Dec 23 03:00:00 +0000 2026",
+      "author": "Tiv",
+      "handle": "tivollem",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 4
+      },
+      "score": 27
+    },
+    {
+      "id": "2135445196787818949",
+      "url": "https://x.com/vivekkairi/status/2135445196787818949",
+      "text": "Hi @IndiGo6E\n\nI mistakenly booked BLR-ISK ticket instead of ISK-BLR for 21st Feb 20 mins ago. \n\nCould your please help modify this booking? Two options \n1. Change this booking to 13th Feb\n2. Process refund and I will rebook ISK-BLR for 21st Feb\n\nSharing PNR in DM",
+      "createdAt": "Tue Dec 22 18:39:44 +0000 2026",
+      "author": "Vivek Kairi",
+      "handle": "vivekkairi",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 7,
+        "reposts": 1,
+        "likes": 55
+      },
+      "score": 26.6
+    },
+    {
+      "id": "2135555999872229405",
+      "url": "https://x.com/tivollem/status/2135555999872229405",
+      "text": "the best marketing teacher right now is a cartoon WOLF\n\n64 videos in and he's at 1.4M followers, with a guide in his bio that you get in exchange for your email, so he's building a list the whole time\n\nwhat animal would your brand be? pick one and AI can get you a first video in 5 minutes https://t.co/IvsXhbwrWb",
+      "createdAt": "Wed Dec 23 02:00:01 +0000 2026",
+      "author": "Tiv",
+      "handle": "tivollem",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 3
+      },
+      "score": 26
+    },
+    {
+      "id": "2135273178914304001",
+      "url": "https://x.com/satishs/status/2135273178914304001",
+      "text": "Am a fan of Aramse (the videos & their coffee), but Veena Stores and VB wouldn't have been my picks as exemplars of good filter coffee in Bengaluru. Seemed like the clichéd tourist trail for the gora.\n\nBut I really like the point Hoffmann makes about coffee being shaped by the contours of where it comes from and how it is consumed:  \"....over decades, what this drink is, and its place, is a mixture of history, materials, culture, economy, food, place....\"\nIn this context, given how integral 'food' (tiffin/thindi) is to the filter coffee experience here, the places he was taken to make sense, maybe.\n\nAlso, essential viewing for those who sit on their high horses with their iced pourovers and look down on filter coffee.\nhttps://t.co/3I6ouUcZxD",
+      "createdAt": "Tue Dec 22 07:16:11 +0000 2026",
+      "author": "Satish",
+      "handle": "satishs",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 5,
+        "reposts": 1,
+        "likes": 41
+      },
+      "score": 25.4
+    },
+    {
+      "id": "2135524207668949057",
+      "url": "https://x.com/eminimnim/status/2135524207668949057",
+      "text": "I’ve basically spent the last 2.5 years as a founder ignoring PG’s advice, coming up with excuses for why it doesn’t apply to us, and constantly being reminded that he’s right\n\nthe @paulg bitter lesson is real",
+      "createdAt": "Tue Dec 22 23:53:41 +0000 2026",
+      "author": "nim",
+      "handle": "eminimnim",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 47
+      },
+      "score": 25.2
+    },
+    {
+      "id": "2125983905102881190",
+      "url": "https://x.com/finalbossjacobo/status/2125983905102881190",
+      "text": "Full store built with Sugar theme\n\nTook me 20 mins",
+      "createdAt": "Thu Nov 26 16:03:56 +0000 2026",
+      "author": "Jacobo Uribe",
+      "handle": "finalbossjacobo",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 43,
+        "reposts": 48,
+        "likes": 1768
+      },
+      "score": 25
+    },
+    {
+      "id": "2135565888774676943",
+      "url": "https://x.com/andrew__reed/status/2135565888774676943",
+      "text": "RT @jimbelosic: Key stats for my US manufacturing company: 2026 edition https://t.co/ugxNSrGIPF",
+      "createdAt": "Wed Dec 23 02:39:19 +0000 2026",
+      "author": "Andrew Reed",
+      "handle": "andrew__reed",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 41,
+        "likes": 0
+      },
+      "score": 24.9
+    },
+    {
+      "id": "2133622723331198979",
+      "url": "https://x.com/Starlink/status/2133622723331198979",
+      "text": "€119,50 for the Mini X (previously €239). Experience fast, reliable internet on the go.\n\nOffer ends 31 December",
+      "createdAt": "Thu Dec 17 17:57:52 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 5,
+        "reposts": 3,
+        "likes": 92
+      },
+      "score": 24.5
+    },
+    {
+      "id": "2135537593253249437",
+      "url": "https://x.com/jasonlk/status/2135537593253249437",
+      "text": "Our @salesforce usage was very different in the last 6 months of 2026! Cc @Benioff\n\nAgentic + Headless (API / OAuth): 149,239 sessions (99.6%)\n\n• 10K (our AI VP Revenue): 106,948, or 71.4% of all sessions • Claude + Replit agents: 2,235 (1.5%) • The rest: Salesforce platform, Marketo (retired Sep 17), Slack, Zapier and more\n\nHuman browser logins: 575 (0.4%):\n\n• Amelia: 331 (~1.8/day) • David: 210 (~1.2/day) • Consultants + admin: 34 • Jason: 0",
+      "createdAt": "Wed Dec 23 00:46:53 +0000 2026",
+      "author": "Jason ✨👾SaaStr.Ai✨ Lemkin",
+      "handle": "jasonlk",
+      "feed": "following",
+      "metrics": {
+        "replies": 5,
+        "reposts": 2,
+        "likes": 24
+      },
+      "score": 24.1
+    },
+    {
+      "id": "2135434267366924721",
+      "url": "https://x.com/manan_0308/status/2135434267366924721",
+      "text": "Krillion is no longer fun to play as soon as you figure out that giving niche Indian references is the way through",
+      "createdAt": "Tue Dec 22 17:56:18 +0000 2026",
+      "author": "Manan Agarwal",
+      "handle": "manan_0308",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 8,
+        "reposts": 2,
+        "likes": 75
+      },
+      "score": 23.9
+    },
+    {
+      "id": "2135500154216054891",
+      "url": "https://x.com/FrancescoRenziA/status/2135500154216054891",
+      "text": "So Arc shut down today. \n\nI really loved Arc. Sad but whatever. \n\nBut I didn't expect they'd literally *brick* the app. \nLike, how do u even remotely brick a browser? \n\nHow do I get it back? I don't care if it's not safe, just want to use it a little longer",
+      "createdAt": "Tue Dec 22 22:18:07 +0000 2026",
+      "author": "0xFran 📍SF",
+      "handle": "FrancescoRenziA",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 7,
+        "reposts": 0,
+        "likes": 24
+      },
+      "score": 23.9
+    },
+    {
+      "id": "2135552476657147964",
+      "url": "https://x.com/TodayinHistory/status/2135552476657147964",
+      "text": "Clint Eastwood has sadly passed away at the age of 96. https://t.co/0iDn7GkhRd",
+      "createdAt": "Wed Dec 23 01:46:01 +0000 2026",
+      "author": "Today in History",
+      "handle": "TodayinHistory",
+      "feed": "following",
+      "metrics": {
+        "replies": 26,
+        "reposts": 155,
+        "likes": 1017
+      },
+      "score": 23.9
+    },
+    {
+      "id": "2135409995797713155",
+      "url": "https://x.com/digitalfire84/status/2135409995797713155",
+      "text": "Made this one by hand. Am I an artist now? https://t.co/FaLbJ9VHOn",
+      "createdAt": "Tue Dec 22 16:19:51 +0000 2026",
+      "author": "Feathered Orbs",
+      "handle": "digitalfire84",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 162,
+        "reposts": 29,
+        "likes": 1117
+      },
+      "score": 23.8
+    }
+  ]
+}
