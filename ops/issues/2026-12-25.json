@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-25",
+  "displayDate": "Friday, 25 December 2026",
+  "issueNumber": 145,
+  "title": "Make the disruptive path fit the market that needs it.",
+  "eyebrow": "The Apprentice's Desk",
+  "dek": "In Chapter 11 of <em>The Innovator's Dilemma</em>, Clayton Christensen summarizes why disruptive innovation defeats otherwise excellent management and what organizations must do to give emerging markets room to grow.",
+  "meta": {
+    "canon": "Clayton M. Christensen, <em>The Innovator's Dilemma</em>",
+    "study": "25-35 min",
+    "practice": "one disruption-readiness audit"
+  },
+  "marginNote": {
+    "label": "Apprenticeship Note",
+    "body": "A disruptive opportunity needs its own market logic. The resources, processes, and values that make the core business excellent can make the new path impossible to see or support."
+  },
+  "canon": {
+    "author": "Clayton M. Christensen",
+    "work": "The Innovator's Dilemma",
+    "chapter": "The Dilemmas of Innovation: A Summary",
+    "chapterLabel": "Chapter 11, \"The Dilemmas of Innovation: A Summary\" (complete chapter)",
+    "heading": "Give disruptive work the conditions it needs to grow.",
+    "field": "technology strategy / disruptive innovation / organizational design",
+    "pageRange": "PDF pages 288-293 in the local edition; begin at Chapter 11, \"The Dilemmas of Innovation: A Summary,\" on PDF page 288 and stop before the Book Group Guide begins on PDF page 294.",
+    "pageCount": 6,
+    "stopPoint": "Stop at the end of PDF page 293. Do not continue into the Book Group Guide, which begins on PDF page 294.",
+    "allowRepeat": false,
+    "source": {
+      "kind": "local_pdf",
+      "localPath": "/Users/sushil/Documents/Operation Alpine Thunder/Books/The Innovator’s Dilemma - Clayton Christensen.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1X5-ZodswFwiIg2uFtgLMZNHzmJqCtu8w/view?usp=drivesdk",
+      "booksFolderUrl": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "parserPreflight": {
+        "status": "manual_verified",
+        "classification": "rendered_page_ocr_with_contents_and_boundary_verification",
+        "tool": "local PDF embedded-page-image extraction and rendered-page OCR",
+        "nativeTextPages": "The VPS PDF contents identifies Chapter 11 as The Dilemmas of Innovation: A Summary. Rendered-page OCR places the Chapter 11 opener on PDF page 288 and the Book Group Guide opener on PDF page 294, yielding the complete six-page chapter on PDF pages 288-293.",
+        "tableOfContentsVerified": true,
+        "notes": "The VPS copy at /home/sushil/studying-the-masters/Books/The Innovator’s Dilemma - Clayton Christensen.pdf was inspected directly. Canon history records Chapter 10, The Dilemmas of Disruptive Technology, but not this Chapter 11 summary."
+      }
+    },
+    "sourceLinks": {
+      "readOnPhone": "https://drive.google.com/file/d/1X5-ZodswFwiIg2uFtgLMZNHzmJqCtu8w/view?usp=drivesdk",
+      "booksFolder": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "copyOpenCommand": "open \"/Users/sushil/Documents/Operation Alpine Thunder/Books/The Innovator’s Dilemma - Clayton Christensen.pdf\""
+    },
+    "standfirst": "Read Chapter 11, \"The Dilemmas of Innovation: A Summary,\" from Clayton M. Christensen's <em>The Innovator's Dilemma</em> on PDF pages 288-293. Study the principles that explain why established firms struggle with disruptive paths, then stop before the Book Group Guide.",
+    "readerIntro": "Read this as Christensen's compact operating summary. Mark the principles that make disruptive work unattractive to a successful core business, the organizational conditions that let a new market be discovered, and the point where a sustaining-innovation playbook stops working. Then audit one current initiative: name its market, customer, performance measure, and organizational home. Stop at PDF page 293.",
+    "blocks": [
+      {
+        "label": "01 / Name the mismatch",
+        "paragraphs": [
+          "Mark where the pace of technological improvement exceeds what the current market can absorb.",
+          "Identify the customer, margin, or performance logic that makes the disruptive opportunity look unattractive to the established business."
+        ]
+      },
+      {
+        "label": "02 / Find the new market",
+        "paragraphs": [
+          "Notice why disruptive products must first serve customers or applications outside the mainstream market.",
+          "Separate a market that can be discovered through learning from a plan that assumes the right customer and use from the start."
+        ]
+      },
+      {
+        "label": "03 / Give the work a home",
+        "paragraphs": [
+          "Mark the organizational conditions that make a small, uncertain opportunity important enough to receive sustained attention.",
+          "Ask which resources, processes, and values need to be different from those of the established business."
+        ]
+      },
+      {
+        "label": "04 / Run one disruption-readiness audit",
+        "paragraphs": [
+          "Choose one initiative and write its first market, the customer who needs its current performance, and the learning it still requires.",
+          "Name the organizational home and decision rules that would let it grow without being judged only by the core business's standards."
+        ]
+      }
+    ],
+    "passageAnchors": [
+      "The Dilemmas of Innovation: A Summary",
+      "disruptive technologies",
+      "small markets",
+      "resources, processes, and values",
+      "learning"
+    ],
+    "closeReading": [
+      "Which management practices that create success in the core business become liabilities for a disruptive opportunity?",
+      "Why must the first market for a disruptive product usually be outside the mainstream market?",
+      "What does the chapter say organizations must learn through experimentation rather than decide in advance?",
+      "Which resources, processes, or values would need a separate home for the initiative to survive?",
+      "What current initiative could you audit by naming its first market, customer, performance measure, and organizational home?"
+    ]
+  },
+  "principle": {
+    "heading": "Match the organization to the opportunity.",
+    "body": "Disruptive innovation is not mainly a test of effort or intelligence. It is a test of fit: the opportunity needs customers, measures, processes, and an organizational home that can value what the established business must rationally reject.",
+    "exampleLabel": "One example",
+    "example": "A mature software company should not force an early, low-margin product for overlooked users through the same roadmap and sales targets as its enterprise suite. A small team with a learning goal, a distinct customer, and permission to iterate can discover the market before the core business knows how to value it.",
+    "practiceLabel": "Deliberate practice - 15 minutes",
+    "practice": "Choose one emerging initiative. Write its first customer, the job that customer needs done, the performance measure that matters first, and the organizational home that can support learning. List one core-business rule that should not govern it yet."
+  },
+  "output": {
+    "heading": "Build the conditions for the next market.",
+    "body": "The disruptive path becomes visible when an organization stops asking whether the core business wants it and starts building the conditions in which a new customer can make it valuable."
+  },
+  "signals": {
+    "status": "morning_signals_added",
+    "fieldNotesHeading": "Signals to carry into the work",
+    "fieldNotes": [
+      {
+        "title": "Holiday shoppers are engaged, but selective",
+        "source": "Retail Dive",
+        "url": "https://www.retaildive.com/news/retail-holiday-shoppers-christmas-outsized-role-spending/886413/",
+        "sourceDate": "2026-12-23",
+        "collectedAt": "2026-12-25",
+        "whatHappened": "Circana data reported by Retail Dive says retail dollars rose 1.7% year over year in the four peak weeks ending Nov. 28 while units fell 0.8%. Fifty-six percent of shoppers said they would not finish holiday shopping until December, making the final week unusually important.",
+        "whyItMatters": "The market is not simply refusing to spend; it is choosing more carefully. That creates room for offers that make a new value legible instead of competing only through more promotion.",
+        "watch": "Watch which products give selective shoppers a clear reason to switch, and whether that reason is strong enough to survive a crowded discount environment."
+      },
+      {
+        "title": "Brands are using human craft as a counter-position to AI sameness",
+        "source": "Marketing Dive",
+        "url": "https://www.marketingdive.com/news/brands-turn-to-handmade-craft-handfuls-of-creators-for-holiday-season/875335/",
+        "sourceDate": "2026-12-22",
+        "collectedAt": "2026-12-25",
+        "whatHappened": "Marketing Dive reports that Coca-Cola, Walmart and Levi's are among holiday marketers emphasizing handmade craft and creators as consumers grow weary of AI-generated advertising. It also notes holiday ad volume in September rose 11% year over year.",
+        "whyItMatters": "When a production technology becomes easy and abundant, distinctiveness can move to the scarce input. Human making is being treated as a market signal, not merely as a production preference.",
+        "watch": "Watch whether brands can make the human element specific and credible, rather than turning 'handmade' into another interchangeable campaign label."
+      },
+      {
+        "title": "OpenAI is putting its frontier capability behind a narrower market door",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/voyager/",
+        "sourceDate": "2026-12-21",
+        "collectedAt": "2026-12-25",
+        "whatHappened": "OpenAI's Voyager announcement offers selected companies and research organizations access to emerging capabilities while the systems are still being developed, including work on chip design, software, robotics and science.",
+        "whyItMatters": "This is a current example of matching an emerging capability to a bounded learning environment. The first market is not everyone; it is a set of partners able to supply demanding problems, feedback and safeguards.",
+        "watch": "Watch which partner problems become the real proving ground for frontier models, and whether the learning transfers into a broader product without losing the conditions that made experimentation possible."
+      },
+      {
+        "title": "OpenAI is calling for public guardrails as capability accelerates",
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/3d10f19c663c16ac63dac554bcf4830f",
+        "sourceDate": "2026-12-24",
+        "collectedAt": "2026-12-25",
+        "whatHappened": "The Associated Press reports that OpenAI CEO Sam Altman called for stronger federal oversight, saying AI has reached a turning point and that the company has substantially slowed capability improvement to focus on safety and security. The report also notes unresolved questions about measuring safety and whether safeguards work reliably.",
+        "whyItMatters": "A disruptive capability does not fit the market by speed alone. It also needs institutions, evaluation methods and operating constraints that let customers trust the new path enough to adopt it.",
+        "watch": "Watch whether safety cases, common limits and independent evaluation become part of the market's buying criteria, rather than a separate promise made after capability has already shipped."
+      }
+    ],
+    "tweets": [
+      {
+        "collectedAt": "2026-12-25",
+        "sourceDate": "2026-12-25",
+        "feed": "for_you",
+        "author": "rohit",
+        "handle": "rohit3a",
+        "title": "A product fragment on turning capability into behavior",
+        "summary": "This fragment is useful because it names the behavioral question behind a new capability. The important test is not whether the feature is impressive, but whether it changes a repeated workflow enough for the user to adopt it.",
+        "text": "if you do everything theo says in this thread, you will have\n\n> 6 months of agent history saved\n> agents that hog less cpu/ram\n> faster agent tools, way less time spent waiting on tool calls\n> a faster codebase achieved by gaslighting your agents\n> evals built from the mistakes your agents keep repeating\n> a codebase with all the old ai slop scrubbed out\n> lower server bills and a much snappier app\n> a clean repo, with junk PRs and issues closed\n> a test suite with the slow, flaky, useless tests gone\n> CI that's 2-4x faster and cheaper\n\nholy fuck",
+        "url": "https://x.com/rohit3a/status/2136220365051646289"
+      }
+    ],
+    "tweetHeading": "One fragment from the timeline worth carrying into the work."
+  }
+}
