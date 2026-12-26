@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-26",
+  "displayDate": "Saturday, 26 December 2026",
+  "issueNumber": 146,
+  "title": "Make growth a system that learns.",
+  "eyebrow": "The Apprentice's Desk",
+  "dek": "In the Introduction to <em>Hacking Growth</em>, Sean Ellis and Morgan Brown define growth hacking as a cross-functional, data-driven learning system that compounds small experiments into durable growth.",
+  "meta": {
+    "canon": "Sean Ellis and Morgan Brown, <em>Hacking Growth</em>",
+    "study": "25-35 min",
+    "practice": "one growth-loop diagnosis"
+  },
+  "marginNote": {
+    "label": "Apprenticeship Note",
+    "body": "Growth is not a clever campaign. It is an operating system for learning: bring product, marketing, engineering, and data into one loop that can notice, test, and compound what customers actually do."
+  },
+  "canon": {
+    "author": "Sean Ellis and Morgan Brown",
+    "work": "Hacking Growth",
+    "chapter": "Hacking Growth",
+    "chapterLabel": "Introduction, \"Hacking Growth\" (complete introduction)",
+    "heading": "Build the loop that turns learning into growth.",
+    "field": "growth strategy / product / experimentation / marketing",
+    "pageRange": "EPUB print pages 1-26 in the local edition; begin at the Introduction on page 1 and stop before Part I and Chapter One begin on page 28.",
+    "pageCount": 26,
+    "stopPoint": "Stop at the end of EPUB print page 26. Do not continue through the Part I divider or Chapter One, which begins on page 28.",
+    "allowRepeat": false,
+    "source": {
+      "kind": "local_epub",
+      "localPath": "/Users/sushil/Documents/Operation Alpine Thunder/Books/Hacking Growth.epub",
+      "driveUrl": "https://drive.google.com/file/d/1wtU-SZ-6s0zCpw7s_M1XVrGJaLE6m8Mk/view?usp=drivesdk",
+      "booksFolderUrl": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "parserPreflight": {
+        "status": "manual_verified",
+        "classification": "native_text_epub_with_toc_and_pagebreak_boundary_verification",
+        "tool": "local EPUB spine, navigation table of contents, XHTML text, and embedded pagebreak inspection",
+        "nativeTextPages": "The EPUB navigation and contents identify the Introduction as a distinct section before Part I and Chapter One. The Introduction XHTML contains print pagebreaks page 1 through page 26; Chapter One starts at page 28, after the Part I divider, confirming the complete Introduction on EPUB print pages 1-26.",
+        "tableOfContentsVerified": true,
+        "notes": "The VPS copy at /home/sushil/studying-the-masters/Books/Hacking Growth.epub was inspected directly. Canon history records Chapter One and later sections but not the Introduction."
+      }
+    },
+    "sourceLinks": {
+      "readOnPhone": "https://drive.google.com/file/d/1wtU-SZ-6s0zCpw7s_M1XVrGJaLE6m8Mk/view?usp=drivesdk",
+      "booksFolder": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "copyOpenCommand": "open \"/Users/sushil/Documents/Operation Alpine Thunder/Books/Hacking Growth.epub\""
+    },
+    "standfirst": "Read the complete Introduction, \"Hacking Growth,\" from Sean Ellis and Morgan Brown's <em>Hacking Growth</em> on EPUB print pages 1-26. Study the method's definition, team logic, and learning loop, then stop before Part I and Chapter One.",
+    "readerIntro": "Read this as the book's operating premise. Mark where growth hacking differs from a one-off marketing hack, how cross-functional teams turn customer data into experiments, and why acquisition is only one part of growth. Then diagnose one product's current loop: acquisition, activation, retention, monetization, and the missing learning connection. Stop at print page 26.",
+    "blocks": [
+      {
+        "label": "01 / Define the method",
+        "paragraphs": [
+          "Mark the distinction between a single clever hack and a repeatable process that compounds small wins.",
+          "Name the elements the authors treat as essential: collaboration, data, experimentation, and speed."
+        ]
+      },
+      {
+        "label": "02 / Break the silos",
+        "paragraphs": [
+          "Notice where product, marketing, engineering, and analytics are separated from the customer problem.",
+          "Mark the examples where cross-functional work turns an observation into a measurable product or revenue improvement."
+        ]
+      },
+      {
+        "label": "03 / Map the whole loop",
+        "paragraphs": [
+          "Track the authors' broader definition of growth across acquisition, activation, retention, and monetization.",
+          "Identify why optimizing only the top of the funnel can waste attention, money, and learning."
+        ]
+      },
+      {
+        "label": "04 / Diagnose one growth loop",
+        "paragraphs": [
+          "Choose one product and write its current acquisition, activation, retention, and monetization loop.",
+          "Name the customer evidence, experiment cadence, and cross-functional connection most likely to unlock the next learning cycle."
+        ]
+      }
+    ],
+    "passageAnchors": [
+      "Hacking Growth",
+      "growth teams",
+      "cross-functional collaboration",
+      "experimentation",
+      "acquisition, activation, retention, and monetization"
+    ],
+    "closeReading": [
+      "How do the authors distinguish growth hacking from a one-time silver bullet?",
+      "Why do product, marketing, engineering, and data need to work in one growth system?",
+      "What is lost when a company treats growth as acquisition only?",
+      "Which customer evidence turns an idea into a test rather than a hunch?",
+      "Where is one current product's growth loop weakest, and what experiment would make the next learning cycle visible?"
+    ]
+  },
+  "principle": {
+    "heading": "Make learning part of the product system.",
+    "body": "Sustainable growth comes from a repeatable loop: observe customer behavior, generate a cross-functional idea, test it quickly, learn from the result, and compound the wins across acquisition, activation, retention, and monetization.",
+    "exampleLabel": "One example",
+    "example": "A product team that sees users abandon onboarding should not hand the problem to marketing alone. Product, engineering, analytics, and marketing can form a hypothesis, change one step, measure activation, and use the result to choose the next test.",
+    "practiceLabel": "Deliberate practice - 15 minutes",
+    "practice": "Choose one product. Map its acquisition, activation, retention, and monetization stages. Circle the weakest evidence loop, name the team members who need to collaborate, and write one small test with a measurable outcome."
+  },
+  "output": {
+    "heading": "Turn growth from a hope into a learning loop.",
+    "body": "The growth advantage belongs to the team that can learn faster, connect the evidence across functions, and turn each small win into the next test."
+  },
+  "signals": {
+    "status": "morning_signals_added",
+    "fieldNotesHeading": "Signals to carry into the work",
+    "fieldNotes": [
+      {
+        "title": "Holiday shoppers are engaged, but selective",
+        "source": "Retail Dive",
+        "url": "https://www.retaildive.com/news/retail-holiday-shoppers-christmas-outsized-role-spending/886413/",
+        "sourceDate": "2026-12-23",
+        "collectedAt": "2026-12-26",
+        "whatHappened": "Circana data reported by Retail Dive says retail dollars rose 1.7% year over year in the four peak weeks ending Nov. 28 while units fell 0.8%. Fifty-six percent of shoppers said they would not finish holiday shopping until December, making the final week unusually important.",
+        "whyItMatters": "The market is not simply refusing to spend; it is choosing more carefully. Growth work should test which value signal earns a place in a selective basket, not assume that more reach will solve the problem.",
+        "watch": "Watch which products give selective shoppers a clear reason to switch, and whether that reason is strong enough to survive a crowded discount environment."
+      },
+      {
+        "title": "Brands are using human craft as a counter-position to AI sameness",
+        "source": "Marketing Dive",
+        "url": "https://www.marketingdive.com/news/brands-turn-to-handmade-craft-handfuls-of-creators-for-holiday-season/875335/",
+        "sourceDate": "2026-12-22",
+        "collectedAt": "2026-12-26",
+        "whatHappened": "Marketing Dive reports that Coca-Cola, Walmart and Levi's are among holiday marketers emphasizing handmade craft and creators as consumers grow weary of AI-generated advertising. It also notes holiday ad volume in September rose 11% year over year.",
+        "whyItMatters": "When a production technology becomes easy and abundant, distinctiveness can move to the scarce input. Human making is being treated as a market signal, but the claim still needs testing against attention, trust, and conversion.",
+        "watch": "Watch whether brands can make the human element specific and credible, rather than turning 'handmade' into another interchangeable campaign label."
+      },
+      {
+        "title": "OpenAI is putting frontier capability behind a bounded partner loop",
+        "source": "OpenAI",
+        "url": "https://openai.com/news/product-releases/",
+        "sourceDate": "2026-12-21",
+        "collectedAt": "2026-12-26",
+        "whatHappened": "OpenAI's Voyager announcement offers selected companies and research organizations access to emerging capabilities while the systems are still being developed, including work on chip design, software, robotics and science.",
+        "whyItMatters": "This is a current example of matching an emerging capability to a bounded learning environment. The first market is not everyone; it is a set of partners able to supply demanding problems, feedback and safeguards.",
+        "watch": "Watch which partner problems become the real proving ground for frontier models, and whether the learning transfers into a broader product without losing the conditions that made experimentation possible."
+      },
+      {
+        "title": "OpenAI is packaging financial work around a narrower customer job",
+        "source": "OpenAI",
+        "url": "https://openai.com/news/product-releases/",
+        "sourceDate": "2026-12-22",
+        "collectedAt": "2026-12-26",
+        "whatHappened": "OpenAI's product newsroom lists ChatGPT for Financial Services as a release built around financial reasoning, search, company screening, and expanded financial data for a defined professional workflow.",
+        "whyItMatters": "A general capability becomes easier to adopt when it is attached to a concrete job, trusted data, and a measurable workflow. The learning loop should begin with the customer's decision, not with the model's novelty.",
+        "watch": "Watch whether specialized workflows improve repeat use and decision quality, and which customer safeguards become prerequisites for expansion."
+      }
+    ],
+    "tweets": [
+      {
+        "collectedAt": "2026-12-26",
+        "sourceDate": "2026-12-25",
+        "feed": "for_you",
+        "author": "Shaan Puri",
+        "handle": "ShaanVP",
+        "title": "A fragment on relationship quality as a growth input",
+        "summary": "The useful growth question is whether high-value partnerships are being treated as a repeatable operating loop. Priority access and fast problem resolution can be part of the product's retention system when they are earned through meaningful usage.",
+        "text": "Omg, key partners CALL each other if there’s a problem?\n\nAnd get PRIOIRITY SERVICE? For spending $25,000,000,000 per year??\n\nI’m so glad NY Times got such a BIG SCOOP",
+        "url": "https://x.com/ShaanVP/status/2136589143006498863"
+      }
+    ],
+    "tweetHeading": "One fragment from the timeline worth carrying into the work."
+  }
+}
