@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-26",
+  "status": "published_and_emailed",
+  "delivery_status": "on_time",
+  "target_inbox_time_ist": "2026-12-26 10:00:00 IST",
+  "local_verified": true,
+  "git_commit": "4356960d924f4be7564fefeb6b4f8a325bd0ba23",
+  "github_pages_run_id": "",
+  "live_verified": true,
+  "live_url": "https://sushilathreya.github.io/daily-input-stack/",
+  "live_checks": [
+    "Saturday, 26 December 2026",
+    "Issue 146",
+    "Make growth a system that learns."
+  ],
+  "email_recipient": "stickmansubscriptions@gmail.com",
+  "email_sent": true,
+  "email_subject": "Studying the Masters - 26 December 2026",
+  "gmail_message_id": "01a2b098-58c1-72a0-8b48-44bd07db9528",
+  "completed_at_ist": "2026-12-26 09:55:04 IST"
+}
