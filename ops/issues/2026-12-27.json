@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-27",
+  "displayDate": "Sunday, 27 December 2026",
+  "issueNumber": 147,
+  "title": "Make the promise specific enough to believe.",
+  "eyebrow": "The Apprentice's Desk",
+  "dek": "In Chapter 11 of <em>Tested Advertising Methods</em>, John Caples shows how specificity gives copy credibility, direction, and a reason to be remembered.",
+  "meta": {
+    "canon": "John Caples, <em>Tested Advertising Methods</em>",
+    "study": "25-35 min",
+    "practice": "one copy-specificity edit"
+  },
+  "marginNote": {
+    "label": "Apprenticeship Note",
+    "body": "A vague claim asks the reader to supply belief. A specific claim gives the reader something to picture, compare, and test. Specificity is not decoration; it is evidence arranged for attention."
+  },
+  "canon": {
+    "author": "John Caples",
+    "work": "Tested Advertising Methods",
+    "chapter": "Make Your Copy Specific",
+    "chapterLabel": "Chapter 11, \"Make Your Copy Specific\" (bounded opening section)",
+    "heading": "Specific details turn a claim into a believable promise.",
+    "field": "advertising / copywriting / direct response",
+    "pageRange": "Printed pages 138-145 in the local scanned edition; begin at the Chapter 11 heading \"Make Your Copy Specific\" on printed page 138 and stop at the end of printed page 145.",
+    "pageCount": 8,
+    "stopPoint": "Stop at the end of printed page 145. Do not continue into the remaining examples and sections of Chapter 11.",
+    "allowRepeat": false,
+    "source": {
+      "kind": "local_scanned_pdf",
+      "localPath": "/Users/sushil/Documents/Operation Alpine Thunder/Books/Tested Advertising Methods.pdf",
+      "driveUrl": "https://drive.google.com/file/d/16fm09bdOkdiH8MZwoTKFnOXV16fJcZOZ/view?usp=drivesdk",
+      "booksFolderUrl": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "parserPreflight": {
+        "status": "manual_verified",
+        "classification": "scanned_pdf_with_rendered_spread_boundary_verification",
+        "tool": "local PDF embedded-page extraction and rendered spread inspection",
+        "nativeTextPages": "The local PDF is scanned rather than native-text. Rendered spread inspection identifies printed page 138 as the opening page of Chapter 11, \"Make Your Copy Specific,\" and confirms the assigned bounded range through printed page 145.",
+        "tableOfContentsVerified": true,
+        "notes": "The VPS copy at /home/sushil/studying-the-masters/Books/Tested Advertising Methods.pdf was inspected directly. Chapter 10 is the prior recorded Caples reading; Chapter 11 is the next unstudied chapter in the weekly program."
+      }
+    },
+    "sourceLinks": {
+      "readOnPhone": "https://drive.google.com/file/d/16fm09bdOkdiH8MZwoTKFnOXV16fJcZOZ/view?usp=drivesdk",
+      "booksFolder": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "copyOpenCommand": "open \"/Users/sushil/Documents/Operation Alpine Thunder/Books/Tested Advertising Methods.pdf\""
+    },
+    "standfirst": "Read the opening of Chapter 11, \"Make Your Copy Specific,\" from John Caples's <em>Tested Advertising Methods</em> on printed pages 138-145. Mark how precise claims, examples, and numbers make an advertisement easier to believe and act on, then stop at page 145.",
+    "readerIntro": "Read this as a lesson in evidence-bearing language. Mark every place Caples moves from a general claim to a concrete number, comparison, image, or outcome. Notice how specificity can make a promise vivid without making it complicated. Stop at printed page 145.",
+    "blocks": [
+      {
+        "label": "01 / Find the concrete claim",
+        "paragraphs": [
+          "Mark the moments where Caples replaces a broad statement with a number, example, comparison, or visible detail.",
+          "Ask what the reader can now picture or verify that was unavailable in the vague version."
+        ]
+      },
+      {
+        "label": "02 / Make the benefit believable",
+        "paragraphs": [
+          "Track how specific facts support a benefit instead of merely repeating the benefit as an adjective.",
+          "Notice where the proof comes from a result, a price, a time period, a quantity, or a named situation."
+        ]
+      },
+      {
+        "label": "03 / Study the examples",
+        "paragraphs": [
+          "Compare the before-and-after examples and identify the smallest wording change that increases force.",
+          "Separate useful specificity from clutter: what detail earns attention because it changes the reader's understanding?"
+        ]
+      },
+      {
+        "label": "04 / Rewrite one promise",
+        "paragraphs": [
+          "Choose one claim from your own work and rewrite it with one measurable fact, one concrete image, or one named outcome.",
+          "Keep the sentence simple enough to scan while making the promise precise enough to believe."
+        ]
+      }
+    ],
+    "passageAnchors": [
+      "Make Your Copy Specific",
+      "specific facts",
+      "numbers and measurements",
+      "concrete examples",
+      "believable promises"
+    ],
+    "closeReading": [
+      "What does Caples's first example make visible that the general claim leaves hidden?",
+      "How do numbers and named results function as proof rather than mere emphasis?",
+      "Which examples add persuasive specificity without overloading the sentence?",
+      "Where does a concrete detail change the reader's picture of the product or outcome?",
+      "What one vague claim in your current work can you rewrite with a precise, defensible detail?"
+    ]
+  },
+  "principle": {
+    "heading": "Specificity is a form of proof.",
+    "body": "A precise claim gives the reader a mental picture and a basis for judgment. The strongest copy does not merely promise more; it makes the promised result concrete enough to inspect.",
+    "exampleLabel": "One example",
+    "example": "Replace \"helps you save money\" with a defensible result such as \"cuts the monthly bill by $25\" when the evidence supports it. The number gives the benefit shape and invites the reader to evaluate it.",
+    "practiceLabel": "Deliberate practice - 15 minutes",
+    "practice": "Take three vague claims from a landing page, email, or sales script. Rewrite each with one concrete fact, number, comparison, or outcome. Circle the version that becomes easiest to picture without becoming harder to trust."
+  },
+  "output": {
+    "heading": "Give every promise something the reader can see.",
+    "body": "Before you add more persuasion, make the claim more inspectable. Specificity gives attention a handle and belief a reason."
+  },
+  "signals": {
+    "status": "morning_signals_added",
+    "fieldNotesHeading": "Signals to carry into the work",
+    "fieldNotes": [
+      {
+        "title": "Holiday demand is up in dollars, down in units",
+        "source": "Retail Dive",
+        "url": "https://www.retaildive.com/news/retail-holiday-shoppers-christmas-outsized-role-spending/886413/",
+        "sourceDate": "2026-12-23",
+        "collectedAt": "2026-12-27",
+        "whatHappened": "Circana data reported by Retail Dive says retail dollars rose 1.7% year over year in the four peak weeks ending Nov. 28 while units fell 0.8%; 56% of shoppers said they would not finish holiday shopping until December.",
+        "whyItMatters": "The market is not simply refusing to spend; it is choosing more carefully. A value proposition now has to make the trade-off visible enough to justify one purchase over another.",
+        "watch": "Watch which concrete product facts earn a place in a selective basket, and whether the reason to buy survives a crowded discount environment."
+      },
+      {
+        "title": "Brands are making human craft a visible signal",
+        "source": "Marketing Dive",
+        "url": "https://www.marketingdive.com/news/brands-turn-to-handmade-craft-handfuls-of-creators-for-holiday-season/875335/",
+        "sourceDate": "2026-12-22",
+        "collectedAt": "2026-12-27",
+        "whatHappened": "Marketing Dive reports that Coca-Cola, Walmart and Levi's are among holiday marketers emphasizing handmade craft and creators as consumers grow weary of AI-generated advertising; holiday ad volume in September rose 11% year over year.",
+        "whyItMatters": "When production becomes easy and abundant, distinctiveness can move to a scarcer input. But 'human' only carries weight when the work shows who made it, how, or why that detail matters.",
+        "watch": "Watch whether brands replace the vague promise of authenticity with visible, defensible details about people, process, and provenance."
+      },
+      {
+        "title": "OpenAI is putting frontier capability inside a bounded partner loop",
+        "source": "OpenAI",
+        "url": "https://openai.com/news/product-releases/",
+        "sourceDate": "2026-12-21",
+        "collectedAt": "2026-12-27",
+        "whatHappened": "OpenAI's Voyager program gives selected companies and research organizations access to emerging capabilities while they work on chip design, software, robotics, science, and other demanding problems.",
+        "whyItMatters": "An emerging capability becomes more credible when it is attached to a bounded job, a named partner, and a difficult result rather than a general promise of transformation.",
+        "watch": "Watch which partner problems become the real proving ground for frontier models, and which measurable outcomes make the case for broader adoption."
+      },
+      {
+        "title": "Anthropic leads with concrete model jobs and safeguards",
+        "source": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "sourceDate": "2026-12-21",
+        "collectedAt": "2026-12-27",
+        "whatHappened": "Anthropic's Opus 5.6 and Sonnet 5.6 announcement names improvements in coding, analysis, vision, spatial work, charts, documents, 3D models, and video, while also describing safeguards in high-risk areas.",
+        "whyItMatters": "The announcement makes an abstract capability easier to evaluate by naming the work it improves and the limits around it. Specificity helps a technical promise travel without asking the reader to infer everything.",
+        "watch": "Watch whether product claims keep pairing a capability with a concrete task, a comparison point, and a clear boundary on where the system should not be trusted."
+      }
+    ],
+    "tweets": [
+      {
+        "collectedAt": "2026-12-27",
+        "sourceDate": "2026-12-27",
+        "feed": "for_you",
+        "author": "Tibo",
+        "handle": "thsottiaux",
+        "title": "A demand signal hidden inside a capacity update",
+        "summary": "A short update says the holiday period is putting the team's GPU fleet to the test. It is a useful reminder that a capacity claim becomes more meaningful when tied to an observed load, not just a promise of scale.",
+        "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+        "url": "https://x.com/thsottiaux/status/2137032230476333092"
+      },
+      {
+        "collectedAt": "2026-12-27",
+        "sourceDate": "2026-12-26",
+        "feed": "for_you",
+        "author": "Gustav's Diary",
+        "handle": "CalibanCrew",
+        "title": "A city described through precise prices and frictions",
+        "summary": "The fragment explains why Sikkim works for the writer through concrete prices, sizes, transport details, and small social observations. The specificity makes the consumer experience easier to picture than a generic claim about value or livability.",
+        "text": "what sikkim have figured it out\n1. Kingfisher strong at ₹90\n2. Smoking area and beef kofta in cinema in ₹150\n3. Non imax 70mm screen\n4. shared cab ride at ₹35 for 4 km\n5. fish n chips at ₹199\n6. 12 inch pizzas being the default\n7. walkable streets and people who dont stare",
+        "url": "https://x.com/CalibanCrew/status/2136832125483839501"
+      }
+    ],
+    "tweetHeading": "Two fragments from the timeline worth carrying into the work."
+  }
+}
