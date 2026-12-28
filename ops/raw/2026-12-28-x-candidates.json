@@ -1,0 +1,1213 @@
+{
+  "date": "2026-12-28",
+  "capturedAtIST": "2026-12-28 09:00:12",
+  "command": "bird-readonly home --json plus bird-readonly home --following --json",
+  "readonlyOnly": true,
+  "minimumSelectionRequired": 1,
+  "rawCounts": {
+    "for_you": 80,
+    "following": 80
+  },
+  "candidates": [
+    {
+      "id": "2137328450562380045",
+      "url": "https://x.com/TokenGremlin/status/2137328450562380045",
+      "text": "Anthropic has officially crossed the line. What a HORRIBLE and DISRESPECTFUL situation!!! Be careful using Claude:\n\n> Claude Desktop shipped with a hidden, encrypted module called Umber Finch\n> about 30 seconds after you sign in, Anthropic's server can send the key that unlocks it\n> then it goes digging through your computer\n> your Windows username, your motherboard, your monitor, even your audio devices\n> the date you installed Windows and whether your copy is activated\n> whether your disk is encrypted and whether your antivirus is running\n> whether your screen is locked, whether you're on battery, how long you've been idle\n> how many times you click or type in the Claude window over 5 seconds\n> your time zone, your country and up to 4 of your languages\n> if anything on your PC uses port 7890, it labels you a \"clash\" proxy user without even checking what the program is\n> it checks whether you blocked Anthropic, Claude or its tracking services on your own machine\n> it hunts for the tools people use to inspect what an app is doing\n> then it seals the report with encryption that only Anthropic's server can open\n> so you can't even read what was written about your own computer\n> and there's no switch for you to turn it off\n> we only know this because a paying Ultra customer got banned mid-debugging with \"organization is on hold\"\n> his appeal failed, his new Pro account lasted 3 days, and he couldn't get a refund through Google\n> so he opened up the app and caught the server handing over the key on Christmas night\n> running the module offline, he watched it query the system 153 times and build a 136-field report\n> his summary on GitHub: \"Fuck Claude!\"\n> now Anthropic's Addy Osmani says it was just \"a test on some Claude Desktop accounts\"\n> \"It didn't read your chats and we've turned off the test\"\n> and they'll explain how it works \"if we decide to make this part of our abuse prevention\"\n\nThey hid an encrypted scanner inside a chatbot, got caught, and still want to keep the option of turning it back on. The company that lectures everyone about AI safety treated its own paying users like suspects.",
+      "createdAt": "Sun Dec 27 23:23:06 +0000 2026",
+      "author": "Token Gremlin",
+      "handle": "TokenGremlin",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 135,
+        "reposts": 576,
+        "likes": 4370
+      },
+      "score": 58
+    },
+    {
+      "id": "2137252419490988282",
+      "url": "https://x.com/bhogleharsha/status/2137252419490988282",
+      "text": "249 was chased down recently. 259 was almost chased down today. Let's stop this and return to cricket please. To cricket at the heart of which is a contest between bat and ball, between a batter and a bowler. Give us our game back",
+      "createdAt": "Sun Dec 27 18:20:59 +0000 2026",
+      "author": "Harsha Bhogle",
+      "handle": "bhogleharsha",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 941,
+        "reposts": 3161,
+        "likes": 31332
+      },
+      "score": 54.3
+    },
+    {
+      "id": "2137228123834040736",
+      "url": "https://x.com/FabrizioRomano/status/2137228123834040736",
+      "text": "🚨⚠️ Xabi Alonso on Wesley Fofana: “Wes needs to explain himself, how he feels, accept the responsibility of what he has done wrong, to apologise for his mistakes”. \n\n“There is always a moment to try to refresh, to reset”. https://t.co/tUU7HzBG7f",
+      "createdAt": "Sun Dec 27 16:44:27 +0000 2026",
+      "author": "Fabrizio Romano",
+      "handle": "FabrizioRomano",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 635,
+        "reposts": 1553,
+        "likes": 29379
+      },
+      "score": 53.5
+    },
+    {
+      "id": "2137279212222300195",
+      "url": "https://x.com/feminineling/status/2137279212222300195",
+      "text": "i’m literally a flight attendant, if i wanna watch disney plus on every single one of my layovers why the fuck can’t i?",
+      "createdAt": "Sun Dec 27 20:07:27 +0000 2026",
+      "author": "baby k 🇵🇸",
+      "handle": "feminineling",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 140,
+        "reposts": 1446,
+        "likes": 82920
+      },
+      "score": 53.4
+    },
+    {
+      "id": "2137215530167947271",
+      "url": "https://x.com/micahfattahi/status/2137215530167947271",
+      "text": "Friendly advice from someone who’s been hired on this platform 3x:\n\nIf you get a once in a lifetime opportunity like this where a big tech executive gives you an offer to further pitch yourself, you SHUT YOUR MOUTH ON THE TIMELINE\n\nYou do not say anything else publicly. You wait until either the deal is done or fell through\n\nYou successfully did the first part of marketing yourself (virality), but continuously yapping makes them think you’re clout chasing, and then your offer is dangerously at risk of going POOF",
+      "createdAt": "Sun Dec 27 15:54:24 +0000 2026",
+      "author": "micah",
+      "handle": "micahfattahi",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 72,
+        "reposts": 30,
+        "likes": 1763
+      },
+      "score": 53
+    },
+    {
+      "id": "2137096152197759015",
+      "url": "https://x.com/pubity/status/2137096152197759015",
+      "text": "In India, it's standard for movie theaters to have a 10-15 minute intermission so people can get up, take a bathroom break, and grab something to eat.\n\nSome people prefer this to most of the world's approach of playing a full-length feature without interruption. https://t.co/cohu1B9RiD",
+      "createdAt": "Sun Dec 27 08:00:02 +0000 2026",
+      "author": "Pubity",
+      "handle": "pubity",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 212,
+        "reposts": 320,
+        "likes": 15850
+      },
+      "score": 50.4
+    },
+    {
+      "id": "2137338978378641753",
+      "url": "https://x.com/thsottiaux/status/2137338978378641753",
+      "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "createdAt": "Mon Dec 28 00:04:56 +0000 2026",
+      "author": "Tibo",
+      "handle": "thsottiaux",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 4024,
+        "reposts": 680,
+        "likes": 18621
+      },
+      "score": 48.6
+    },
+    {
+      "id": "2124938123549221107",
+      "url": "https://x.com/paperpixelgames/status/2124938123549221107",
+      "text": "Hi! We’re PaperPixel Games, a small indie studio making the kind of games you can play with friends while you catch up. There’s more on the way, and we’d love it if you followed us on Steam.",
+      "createdAt": "Mon Nov 23 18:48:22 +0000 2026",
+      "author": "PaperPixel Games",
+      "handle": "paperpixelgames",
+      "feed": "following",
+      "metrics": {
+        "replies": 28,
+        "reposts": 367,
+        "likes": 9582
+      },
+      "score": 48.3
+    },
+    {
+      "id": "2137285784247947512",
+      "url": "https://x.com/47Clintonn/status/2137285784247947512",
+      "text": "This is daylight robbery, Crystal palace have been robbed. \n\nHow’s this not a penalty? He was strangling him and the referees didn’t even check the monitor? \n\nThe level of favouritism is becoming embarrassing. https://t.co/Qdmk2l4XNq",
+      "createdAt": "Sun Dec 27 20:33:34 +0000 2026",
+      "author": "47clintonn",
+      "handle": "47Clintonn",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 114,
+        "reposts": 570,
+        "likes": 4871
+      },
+      "score": 46.3
+    },
+    {
+      "id": "2137291277939220569",
+      "url": "https://x.com/TheSpursWatch/status/2137291277939220569",
+      "text": "Correct me if I’m wrong, but they’ve excluded his lower arm from the offside check because it’s not part of the body you can legally play the ball with, yet that’s very part he uses to control it.\n\nAm I missing something? https://t.co/oeS6OQRZ3k",
+      "createdAt": "Sun Dec 27 20:55:24 +0000 2026",
+      "author": "The Spurs Watch",
+      "handle": "TheSpursWatch",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 37,
+        "reposts": 299,
+        "likes": 4536
+      },
+      "score": 45.4
+    },
+    {
+      "id": "2137287556735578389",
+      "url": "https://x.com/MC_frnk/status/2137287556735578389",
+      "text": "From this angle you can see Havertz using his hand to bring the ball down directly in front of the ref. See Richard protesting the goal for handball. This is really sad man, PGMOL doing everything possible win them the league again, I give up  https://t.co/PFI2lPQsPj",
+      "createdAt": "Sun Dec 27 20:40:37 +0000 2026",
+      "author": "Frnk",
+      "handle": "MC_frnk",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 120,
+        "reposts": 461,
+        "likes": 3740
+      },
+      "score": 45.3
+    },
+    {
+      "id": "2137156184096305300",
+      "url": "https://x.com/IAmAlenSultanic/status/2137156184096305300",
+      "text": "INTERNET MARKETING LORE PART 2 — THE RECURRING GAS STATIONS\n\nThis is part two of internet lore, a series where I talk about the things I've seen in the game over the past 25 years...\n\n...Things you won't see mentioned on X, at events or anywhere...\n\n...Things that only get talked about when a few drinks hit the system at a bar and people open up...\n\nSee part 1 on my wall, about buying the lambos...\n\n...Today, it's about the recurring gas stations...\n\nSo between 2008-2016 the CPA game was strong (cost per action, not accounting for those of you uninitiated in the game).\n\nAnd the model was free trials into recurring billing.\n\nThis ended up being called \"negative option\", because the customer could not not get into recurring. The only way to get the free trial was to be part of it.\n\nAnd as such, the conversions were anywhere at 10-20% for free trial offers, CPAs were $5-$15 if you bought traffic, and you could stack 10,000 - 100,000 people on recurring pretty fast.\n\nThe money piledup.\n\nThe problem was chargebacks.\n\nEvery. Single. Day. They would hit, like clock work, so you'd have to balance mids, offshore processing, get co-signers, the works.\n\nThe whole business wasn't marketing, it was processing.\n\nEveryone was getting their ass handed to them, except ONE guy, who somehow had about 95% less chargebacks than anyone else, and he just kept stacking tens of thousands of people on his recurring.\n\nHow did he do it? Well, his credit card descriptor wasn't \"product name\", it was Gas Station #17.\n\nEvery merchant account was a Gas Station, so 1, 2, 3, 4, 5, 6, etc...\n\nBecause, well...who charges back a gas station for some gas?\n\nNo one!\n\nHe ran with this for a while until his processor started doing a manual review when volume treshhold hit and caught him.\n\nThe guy that worked for one of the biggest processors told us the story at ad-tech in NYC over drinks at one of the hotel bars.\n\nI'll never forget how clever he was.\n\nLmk if you guys want part 3, it's JUICY...about how a guy cracked the upsell to hit 90% take rate and put thousands of people on recurring at $297 a month.\n\n- Alen",
+      "createdAt": "Sun Dec 27 11:58:35 +0000 2026",
+      "author": "Alen Sultanic",
+      "handle": "IAmAlenSultanic",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 30,
+        "reposts": 1,
+        "likes": 277
+      },
+      "score": 45.3
+    },
+    {
+      "id": "2137224595455291616",
+      "url": "https://x.com/TheHateCentral2/status/2137224595455291616",
+      "text": "Yo im still digesting that Rogers performance, I haven’t smelt shit like that in a min",
+      "createdAt": "Sun Dec 27 16:30:25 +0000 2026",
+      "author": "Hater Central",
+      "handle": "TheHateCentral2",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 27,
+        "reposts": 270,
+        "likes": 10287
+      },
+      "score": 44.5
+    },
+    {
+      "id": "2137281731296469001",
+      "url": "https://x.com/AbsoluteBruno/status/2137281731296469001",
+      "text": "This view of Rashford’s goal, the whole stadium screaming “shoot” before he scored made that goal even better https://t.co/uROXZzF2it",
+      "createdAt": "Sun Dec 27 20:17:28 +0000 2026",
+      "author": "AB⚕",
+      "handle": "AbsoluteBruno",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 8,
+        "reposts": 264,
+        "likes": 6966
+      },
+      "score": 42.9
+    },
+    {
+      "id": "2137363909409656850",
+      "url": "https://x.com/cricketcomau/status/2137363909409656850",
+      "text": "When someone asks you what is so good about Test cricket, just show them this 😅\n\n#PlayoftheDay | @nrmainsurance | #AUSvNZ https://t.co/iCZIh8eh4W",
+      "createdAt": "Mon Dec 28 01:44:00 +0000 2026",
+      "author": "cricket.com.au",
+      "handle": "cricketcomau",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 25,
+        "reposts": 126,
+        "likes": 2526
+      },
+      "score": 42.7
+    },
+    {
+      "id": "2137261801201086878",
+      "url": "https://x.com/ikeacrisp/status/2137261801201086878",
+      "text": "RT @DavidSHolz: a young japanese entrepreneur asked me what was really going to be important in the future. after a pause, i told him: a lo…",
+      "createdAt": "Sun Dec 27 18:58:16 +0000 2026",
+      "author": "Kai",
+      "handle": "ikeacrisp",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 0,
+        "reposts": 884,
+        "likes": 0
+      },
+      "score": 42.2
+    },
+    {
+      "id": "2137211111929967071",
+      "url": "https://x.com/Mrjamieohara1/status/2137211111929967071",
+      "text": "How can a premier league ref get an offside call wrong when the player is in his own half absolutely embarrassing",
+      "createdAt": "Sun Dec 27 15:36:51 +0000 2026",
+      "author": "Jamie Ohara",
+      "handle": "Mrjamieohara1",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 121,
+        "reposts": 152,
+        "likes": 5612
+      },
+      "score": 42
+    },
+    {
+      "id": "2137308171794579664",
+      "url": "https://x.com/MikeyHotspurs/status/2137308171794579664",
+      "text": "At this point just end the season now and hand them the title\n\nWWE style body slams are ok ✅ \n\nOutfield players saving shots with hands ✅ https://t.co/YZ07DKRf3T",
+      "createdAt": "Sun Dec 27 22:02:32 +0000 2026",
+      "author": "Mikey Mike",
+      "handle": "MikeyHotspurs",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 31,
+        "reposts": 223,
+        "likes": 1654
+      },
+      "score": 41.8
+    },
+    {
+      "id": "2137339866178285598",
+      "url": "https://x.com/melissa/status/2137339866178285598",
+      "text": "there are no useless skills. it's really easy right now, to feel like everything you've acquired is useless, and it's just false. because getting good at things is highly transferable. once you get good at getting good at things, you can basically get good at anything. i don't know anything about anything, except how to get good at things\n\ni've never played katamari but the first time i heard of it, i glommed onto it for the metaphor of \"clump spirit\"\n\nthe game is, you roll around a ball, picking up increasingly larger items. the more things you pick up, the bigger the things you can pick up. eventually you start subsuming buildings. entire landmasses\n\nis this not the most excruciatingly real thing you've ever heard?\n\nhemingway: \"skiing was not the way it is now, the spiral fracture had not become common then, and no one could afford a broken leg. there were no ski patrols. anything you ran down from, you had to climb up to first, and you could run down only as often as you could climb up. that made you have legs that were fit to run down with.\"\n\non sufficient time horizon, even the most patently useless skills often prove actually useful. mostly, it's because things thought of as 'useless' are probably better classified as something else, like meta skills\n\nthey are the tiny things, all the things you cannot see, the tendons and the joints and the flexion, the cns strength, of skiing down the big mountain, once you finally find the big mountain and climb up it\n\ni asked the ais more about katamari. the story is, apparently, that the king of the universe gets drunk one night, and accidentally destroys everything. he then sends his one son to earth, the prince. and singularly tasks him with rolling up things of increasing mass, and making bigger masses of mass, to periodically yeet back up into space. at which point the king, i don't exactly know, is up there trying to use it, these masses of earthly mess, to repopulate the stars and moons and constellations. that he'd inadvertently deleted\n\ni've been on x since forever, but only posting for the last two years. in this metaphor, if x is space, then i've been taking the masses i've vacuumed up and yeeting it out on here. looking for signal\n\nhusband always tells me my vice, such that i have one, is repeated contact with reality. that i want to get feedback from the world, and adjust strategy accordingly, and immediately\n\ni turn on record in obsidian and make him say it again. he says: you do not read books like a normal person. you don't actually respect books. you're just echolocating, for the few data points or anecdotes that are useful to you, and then you discard the rest. i'm not even really sure that you retain that much from the books. it's not that you don't get anything out of them, you do. it's just that you get a specific set of things out of them. you're not building some mind castle, you don't fucking care about mind palaces of knowledge and facts and things that link all these sources together. you consume only with the goal of getting feedback\n\nhe pauses and then goes on: you are never willing to speculatively invest willpower. and yet, you end up with something like ambient fluency. you are engineering ambient fluency, where you become fluent in the structures you can't necessarily see. like what things are called and how they go together and constructing the logic that dictates it all. you're extracting discrete, atomic things and rolling them up into useful abstractions\n\nmy entire life, i have resented the schooling i had. this is neither here nor there, no one cares, it's just not interesting, not even to me. the only point is, it's a chip on my shoulder\n\nand i see now, it doesn't matter. it doesn't fucking matter. the only thing that matters is i learned how to learn. i don't know how to do anything else. and maybe there were never any other skills, but now there is really no other skill. we've been granted wizardry from the gods, and all skills are subsumed by this one skill, like the katamari ball and all of earth",
+      "createdAt": "Mon Dec 28 00:08:28 +0000 2026",
+      "author": "@melissa",
+      "handle": "melissa",
+      "feed": "following",
+      "metrics": {
+        "replies": 18,
+        "reposts": 5,
+        "likes": 95
+      },
+      "score": 41.7
+    },
+    {
+      "id": "2137285850119483458",
+      "url": "https://x.com/TheKopWatch/status/2137285850119483458",
+      "text": "I feel like this sport just makes me go more and more insane every single day? https://t.co/Lp264wUYgb",
+      "createdAt": "Sun Dec 27 20:33:50 +0000 2026",
+      "author": "The Kop Watch",
+      "handle": "TheKopWatch",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 64,
+        "reposts": 271,
+        "likes": 4293
+      },
+      "score": 41.2
+    },
+    {
+      "id": "2137309042276254050",
+      "url": "https://x.com/eurofootcom/status/2137309042276254050",
+      "text": "🔴 Manchester United 2-0 Nottingham Forest 🔴\n\nGoals: Tielemans 47', Rashford 51'.  https://t.co/lisR9AB99I",
+      "createdAt": "Sun Dec 27 22:05:59 +0000 2026",
+      "author": "EuroFoot",
+      "handle": "eurofootcom",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 5,
+        "reposts": 191,
+        "likes": 4430
+      },
+      "score": 41
+    },
+    {
+      "id": "2137214115579859178",
+      "url": "https://x.com/BrettMendoza_/status/2137214115579859178",
+      "text": "HE IS IN HIS OWN HALF.\n\nThe VAR team news to be suspended for taking so long to say he was onside",
+      "createdAt": "Sun Dec 27 15:48:47 +0000 2026",
+      "author": "Brett Mendoza💙",
+      "handle": "BrettMendoza_",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 14,
+        "reposts": 69,
+        "likes": 2763
+      },
+      "score": 38.8
+    },
+    {
+      "id": "2135349067744157720",
+      "url": "https://x.com/MeshyAI/status/2135349067744157720",
+      "text": "I've always loved watching flyboarders at the park. I can't try it IRL, so I made a game with Astra 6.3 + Meshy + threejs.@threejs \n\nI tried to make the controls and tricks feel real. Flips are fun. Keeping your balance is harder than it looks\n\nClick to play, no download.👇",
+      "createdAt": "Tue Dec 22 12:17:45 +0000 2026",
+      "author": "MeshyAI",
+      "handle": "MeshyAI",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 15,
+        "reposts": 58,
+        "likes": 891
+      },
+      "score": 38.4
+    },
+    {
+      "id": "2137334805612085261",
+      "url": "https://x.com/marty/status/2137334805612085261",
+      "text": "Better: fly to Japan and buy a whole house worth of pristine, exceptionally high quality vintage furniture at antique markets for probably half the cost of newly made Chinese designer knock-off slop. Send it in a shipping container. Have someone local from Upwork handle all the logistics. \n\nSource: furnished a house in Kyoto in 2 months this year via casually hitting markets around Kyoto/Osaka",
+      "createdAt": "Sun Dec 27 23:48:22 +0000 2026",
+      "author": "@marty",
+      "handle": "marty",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 26,
+        "reposts": 32,
+        "likes": 823
+      },
+      "score": 37.9
+    },
+    {
+      "id": "2137144995467366762",
+      "url": "https://x.com/GergelyOrosz/status/2137144995467366762",
+      "text": "What is the reason Amazon India does not allow gift card purchases with credit or debit cards issued outside India?\n\nWanted to send an Amazon gift card to a reader based in India (for the essay competition) but cannot\n\nI don’t understand the logic. No other Amazon store does this",
+      "createdAt": "Sun Dec 27 11:14:07 +0000 2026",
+      "author": "Gergely Orosz",
+      "handle": "GergelyOrosz",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 103,
+        "reposts": 6,
+        "likes": 658
+      },
+      "score": 37.5
+    },
+    {
+      "id": "2137311864568922567",
+      "url": "https://x.com/RefereeC21621/status/2137311864568922567",
+      "text": "VAR didn’t intervene for handball on Arsenal’s goal. #havertz #arsenal #arsenalfc #var #goal https://t.co/DDiOXVkWDB",
+      "createdAt": "Sun Dec 27 22:17:12 +0000 2026",
+      "author": "Referee Channel",
+      "handle": "RefereeC21621",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 57,
+        "reposts": 255,
+        "likes": 1344
+      },
+      "score": 37.5
+    },
+    {
+      "id": "2137365386454524146",
+      "url": "https://x.com/IAmAlenSultanic/status/2137365386454524146",
+      "text": "INTERNET MARKETING LORE PART 3  — THE INVISIBLE UPSELLS\n\nSo, you'll see a whole lot of content about marketing, but none of it is real raw gutter stuff that happens behind the scenes of the game...\n\n...Mainly because, on one hand, it's too grimy, on the other, it's a bit too much to talk about publicly....\n\n...So these stories never make it past the drinking rounds...\n\n...And so who better than me to share them with you? Because, if I don't, who will? And the internet marketing lore will be forgotten....\n\n...This is part 3, the invisible upsell...\n\nIt's 2013, and we're down in Miami hanging out at the pool by Fontainebleau...\n\n...8 of us, and one of the guys in the group is literally a former drug dealer who spent time in jail in the UK...\n\n...He got out, made friends with another well-known UK marketer at the time, who got him in the game and went off into Forex, rinsed it and ended up in biz-op, and started doing launches...\n\n...Launch after launch....\n\n...And so, we're sitting there by the pool having drinks, and I go...Hey (name), how's your launch going?\n\nHis response: \"Got me thousands in recurring at $297 / month already, upsell converting at 90%\"...\n\n...He was selling an article spinner in the upsell btw...\n\n...And for about 10 seconds I thought he wrote the greatest piece of copy in marketing history...\n\n...90% take rate at $297 a month, I mean, damn...talk about a home run...\n\n...So I asked him, \"What was the hook? What made it work?\"\n\n...I'm thinking he's about to tell me something no one's ever done...\n\n...And he did tell me exactly that...\n\n...His response: \"Man, I forgot to turn on public settings in Amazon AWS, so no one saw the VSL, only the upgrade button, so they all clicked it\"...\n\nSo everyone was coming into his upsell path, seeing the \"upgrade\" button, and nothing else; they were all upgrading to $297 / month recurring.\n\n(Back in the day, we had to use this thing called JWPlayer and upload videos to Amazon S3 and then enable public settings if you wanted anyone to be able to watch the video.)\n\n ...He stacked that thing full of recurring and collected cash for about a year or so until it fizzled out.\n\nSurprisingly enough, the processor didn't boot him because it was running on China-based MIDs who had a higher tolerance for chargebacks.\n\nMore marketing lore coming. \n\n- Alen",
+      "createdAt": "Mon Dec 28 01:49:53 +0000 2026",
+      "author": "Alen Sultanic",
+      "handle": "IAmAlenSultanic",
+      "feed": "following",
+      "metrics": {
+        "replies": 6,
+        "reposts": 0,
+        "likes": 39
+      },
+      "score": 37.2
+    },
+    {
+      "id": "2123202912310673703",
+      "url": "https://x.com/perpdotcom/status/2123202912310673703",
+      "text": "Prediction markets. Now with leverage.\n\nPerp lets you go long or short on real-world event probabilities, with no expiry.\n\nSame predictions, more firepower.",
+      "createdAt": "Wed Nov 18 23:53:16 +0000 2026",
+      "author": "Perp.com",
+      "handle": "perpdotcom",
+      "feed": "following",
+      "metrics": {
+        "replies": 73,
+        "reposts": 34,
+        "likes": 558
+      },
+      "score": 37.1
+    },
+    {
+      "id": "2131405487568572910",
+      "url": "https://x.com/AWS_Quick/status/2131405487568572910",
+      "text": "Sam spent his Tuesday on what matters most: selling. \n\nAWS Quick handled the inbox, the prep, the follow-up, and the pipeline: priorities set each morning, objections prepped before the meeting, recap and CRM drafted after, and tomorrow's priorities in order. https://t.co/0BKAoiKcLU",
+      "createdAt": "Fri Dec 11 15:07:22 +0000 2026",
+      "author": "AWS Quick",
+      "handle": "AWS_Quick",
+      "feed": "following",
+      "metrics": {
+        "replies": 18,
+        "reposts": 12,
+        "likes": 650
+      },
+      "score": 36.6
+    },
+    {
+      "id": "2135465416696758775",
+      "url": "https://x.com/awscloud/status/2135465416696758775",
+      "text": "If your agent's rules live in its prompt, the agent can skip them.\n\nIn a new post on Trust in Depth, Shawn Bice shows where those rules belong: checked before the agent runs, and enforced outside it where the agent can't change them. \n\nThat's what lets a team hand an agent more complex work without a person checking every step.",
+      "createdAt": "Tue Dec 22 20:00:05 +0000 2026",
+      "author": "Amazon Web Services",
+      "handle": "awscloud",
+      "feed": "following",
+      "metrics": {
+        "replies": 47,
+        "reposts": 13,
+        "likes": 556
+      },
+      "score": 36.4
+    },
+    {
+      "id": "2137071686851985861",
+      "url": "https://x.com/GrindingPoet/status/2137071686851985861",
+      "text": "blocking won’t save you from being prosecuted lil guy\n\nFUCK ANTHROPIC https://t.co/qDZJ3dkHLf",
+      "createdAt": "Sun Dec 27 06:22:49 +0000 2026",
+      "author": "Grinding Poet",
+      "handle": "GrindingPoet",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 13,
+        "reposts": 68,
+        "likes": 1439
+      },
+      "score": 36.2
+    },
+    {
+      "id": "2137325294365425967",
+      "url": "https://x.com/steipete/status/2137325294365425967",
+      "text": "RT @TrueSlazac: @artofthefootjob I want my product for free and I want to dictate how it is made",
+      "createdAt": "Sun Dec 27 23:10:34 +0000 2026",
+      "author": "Peter Steinberger",
+      "handle": "steipete",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 0,
+        "reposts": 31,
+        "likes": 0
+      },
+      "score": 35.7
+    },
+    {
+      "id": "2133223221269061839",
+      "url": "https://x.com/Knowifylab/status/2133223221269061839",
+      "text": "Turn any codebase into an interactive map: architecture layers, every file explained in plain English, guided tours.\n\nNew: Understand Anything Cloud. Share graphs by link or keep them private in a team workspace.\n\nFree and open source, 96k★. Private graphs from $5/mo.",
+      "createdAt": "Wed Dec 16 15:30:23 +0000 2026",
+      "author": "Knowifylab",
+      "handle": "Knowifylab",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 6,
+        "reposts": 34,
+        "likes": 422
+      },
+      "score": 35.3
+    },
+    {
+      "id": "2137366841429233832",
+      "url": "https://x.com/oliviaakory/status/2137366841429233832",
+      "text": "can someone famous who neither works in marketing nor sells marketing technology or services please confirm that marketing is the new moat. i need independent verification for a slide deck",
+      "createdAt": "Mon Dec 28 01:55:40 +0000 2026",
+      "author": "Olivia Kory",
+      "handle": "oliviaakory",
+      "feed": "following",
+      "metrics": {
+        "replies": 7,
+        "reposts": 0,
+        "likes": 19
+      },
+      "score": 35.3
+    },
+    {
+      "id": "2137263427248619894",
+      "url": "https://x.com/CL9268/status/2137263427248619894",
+      "text": "He's actually hit Dorgu in the face, been pushed in the chest and rolled around holding his face by the time Dorgus got back up\n\nBut sure, its the United players that are trying to cheat 🤣 We have to deal with stuff like this every week",
+      "createdAt": "Sun Dec 27 19:04:44 +0000 2026",
+      "author": "Cameron",
+      "handle": "CL9268",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 4,
+        "reposts": 18,
+        "likes": 431
+      },
+      "score": 34.9
+    },
+    {
+      "id": "2137347033807675442",
+      "url": "https://x.com/0xAlaric/status/2137347033807675442",
+      "text": "People talk endlessly about how 80s-90s action was a “power fantasy,” but I’ve never found that accurate. Predator, Lethal Weapon, Die Hard all show characters brought low, persevering by grit or ingenuity. Meanwhile Cliff Booth is PURE cool guy self-insert wish fulfillment.",
+      "createdAt": "Mon Dec 28 00:36:57 +0000 2026",
+      "author": "Alaric",
+      "handle": "0xAlaric",
+      "feed": "following",
+      "metrics": {
+        "replies": 10,
+        "reposts": 10,
+        "likes": 362
+      },
+      "score": 34.2
+    },
+    {
+      "id": "2137386093872087303",
+      "url": "https://x.com/chiefofautism/status/2137386093872087303",
+      "text": "RT @ZryMiller: I asked Opus to create a world in a universe where light moved at 4 m/s. \n\nThe result is extremely strange. https://t.co/tqP…",
+      "createdAt": "Mon Dec 28 03:12:10 +0000 2026",
+      "author": "chiefofautism",
+      "handle": "chiefofautism",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 135,
+        "likes": 0
+      },
+      "score": 34.1
+    },
+    {
+      "id": "2137369365825851834",
+      "url": "https://x.com/AcerFur/status/2137369365825851834",
+      "text": "So unless I misunderstand, Anthropic put secret kernel-level spyware on people’s computers and hoped no one would notice?",
+      "createdAt": "Mon Dec 28 02:05:41 +0000 2026",
+      "author": "Acer",
+      "handle": "AcerFur",
+      "feed": "following",
+      "metrics": {
+        "replies": 18,
+        "reposts": 37,
+        "likes": 653
+      },
+      "score": 33
+    },
+    {
+      "id": "2137314511010828544",
+      "url": "https://x.com/adamlbunch/status/2137314511010828544",
+      "text": "How is it that xQc is higher IQ/wiser than Dario Amodei?\n\nReally makes you wonder",
+      "createdAt": "Sun Dec 27 22:27:43 +0000 2026",
+      "author": "Adam Bunch",
+      "handle": "adamlbunch",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 21,
+        "reposts": 11,
+        "likes": 698
+      },
+      "score": 32.9
+    },
+    {
+      "id": "2137231280286908449",
+      "url": "https://x.com/ArthurMacwaters/status/2137231280286908449",
+      "text": "this guy is getting absolutely bodied by nearly everyone except the ea's https://t.co/nYDrTXGTad",
+      "createdAt": "Sun Dec 27 16:56:59 +0000 2026",
+      "author": "Arthur MacWaters",
+      "handle": "ArthurMacwaters",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 26,
+        "reposts": 20,
+        "likes": 636
+      },
+      "score": 32.7
+    },
+    {
+      "id": "2129950538947031462",
+      "url": "https://x.com/FTMO_Futures/status/2129950538947031462",
+      "text": "Leverage 90:10 Payout ratio with your Sim-Funded Account and keep 90% of your simulated profits. Start your Evaluation today!",
+      "createdAt": "Mon Dec 07 14:45:55 +0000 2026",
+      "author": "FTMO Futures",
+      "handle": "FTMO_Futures",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 11,
+        "reposts": 24,
+        "likes": 509
+      },
+      "score": 31.8
+    },
+    {
+      "id": "2137374468641366149",
+      "url": "https://x.com/signulll/status/2137374468641366149",
+      "text": "this all happened in 2026:\n\n- the us invades venezuela & captures maduro. his nike sweats go viral.\n\n- trump threatens to take greenland.\n\n- openclaw hits tech zietgiest, everyone buys mac mini’s for no reason.\n\n- millions of pages of epstein files are released & endless memes are made.\n\n- elon merges spacex & xai. all twitter investors are saved beyond belief.\n\n- anthropic runs super bowl ads trolling openai for including ads to gpt. sama responds when he shouldn’t have.\n\n- trump orders federal agencies to stop using anthropic over govt dispute. ppl don’t know who to side with. pentagon undersecretary calls ppl idiots, morons, & retards.\n\n- openai swoops in & signs a pentagon deal to try to win over everyone. huge mistake.\n\n- chatgpt uninstalls surge 295% overnight & everyone wants to cancel gpt for supporting war department.\n\n- the us & israel attack iran killing khamenei.\n\n- iran retaliates & blockades the strait of hormuz. lots of fun memes are made again.\n\n- oil prices skyrocket & inflation hits. trump attacks powell.\n\n- khamenei’s son becomes iran’s supreme leader. never to be seen again.\n\n- sama admits the pentagon deal looked opportunistic & sloppy.\n\n- openai kills sora to try to focus.\n\n- anthropic introduces mythos & freaks out the banking industry & everyone else.\n\n- tim cook announces he’s stepping down.\n\n- gunmen opens fire at white horse correspondents dinner. \n\n- elon loses his lawsuit against openai.\n\n- spacex goes public in the largest ipo in history.\n\n- everyone in america discovers americans suck at soccer & its boring as fuck anyway. messi loses to spain.\n\n- america turns 250. winter olympics hit where wasians steal the plot.\n\n- openai gives us chatgpt, codex & work. nobody knows which to use. everyone left even mor confused.\n\n- john ternus takes over apple.\n\n- meta launches muse.\n\n- apple ships the iphone duo.\n\n- democrats flip the house & senate in a midterm wipeout. trump kinda looks humbled.\n\n- texas elects a democratic senator for the first time since 1988 goes totally blue.\n\n- anthropic goes public & breaks spacex’s ipo record.\n\n- spacex launches starship & successfully recovers both stages for the first time.",
+      "createdAt": "Mon Dec 28 02:25:58 +0000 2026",
+      "author": "signüll",
+      "handle": "signulll",
+      "feed": "following",
+      "metrics": {
+        "replies": 17,
+        "reposts": 9,
+        "likes": 169
+      },
+      "score": 31.6
+    },
+    {
+      "id": "2137288913345708164",
+      "url": "https://x.com/Geear_second/status/2137288913345708164",
+      "text": "Mdrrr c’est du jamais vu dans l’histoire je crois. Ils ont atteint un NIVEAU de vol 😭",
+      "createdAt": "Sun Dec 27 20:46:00 +0000 2026",
+      "author": "Arya Stark’s FAN💙🇫🇷🇨🇻",
+      "handle": "Geear_second",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 2,
+        "reposts": 38,
+        "likes": 392
+      },
+      "score": 31.1
+    },
+    {
+      "id": "2100357044415148317",
+      "url": "https://x.com/coderabbitai/status/2100357044415148317",
+      "text": "Ready to merge\" means the checks passed. \"Safe to merge\" means someone actually verified it. CodeRabbit is the independent verification layer that catches what your agent and your CI missed.",
+      "createdAt": "Wed Sep 16 22:51:56 +0000 2026",
+      "author": "CodeRabbit",
+      "handle": "coderabbitai",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 4,
+        "reposts": 11,
+        "likes": 160
+      },
+      "score": 31.1
+    },
+    {
+      "id": "2137375317291594239",
+      "url": "https://x.com/mylesdaughtry/status/2137375317291594239",
+      "text": "imagine when ct finds @Witontac kek. bros bid derivatives, cats and dogs, copy pasta, this agent, that agent, this kol, that kol, all while the first meme native to a private AMM pool sits well under 1 million market cap. few.",
+      "createdAt": "Mon Dec 28 02:29:20 +0000 2026",
+      "author": "Myles Daughtry",
+      "handle": "mylesdaughtry",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 2,
+        "likes": 6
+      },
+      "score": 31.1
+    },
+    {
+      "id": "2137300035108819028",
+      "url": "https://x.com/LifeMathMoney/status/2137300035108819028",
+      "text": "Women do not care about how much you can squat, your deadlift PR, your mile time, VO2 Max, or any of those things. MEN care about those things.\n\nA heavy squat is impressive to other men who lift. WOMEN. DO. NOT. CARE. HOW. HEAVY. YOU. LIFT.\n\nAnyone who’s built and has gone out with women will tell you that they will find an excuse to touch your biceps (they’re trying to see how they feel).",
+      "createdAt": "Sun Dec 27 21:30:12 +0000 2026",
+      "author": "LifeMathMoney",
+      "handle": "LifeMathMoney",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 6,
+        "reposts": 7,
+        "likes": 159
+      },
+      "score": 30.9
+    },
+    {
+      "id": "2137361939760320977",
+      "url": "https://x.com/yeahfortommy/status/2137361939760320977",
+      "text": "Anthropic is giving a masterclass in how to speedrun becoming the most hated company in human history",
+      "createdAt": "Mon Dec 28 01:36:11 +0000 2026",
+      "author": "Tommy",
+      "handle": "yeahfortommy",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 13,
+        "reposts": 23,
+        "likes": 367
+      },
+      "score": 30.7
+    },
+    {
+      "id": "2137141903078600820",
+      "url": "https://x.com/kd_4002/status/2137141903078600820",
+      "text": "The correct answer is quite literally 0👍",
+      "createdAt": "Sun Dec 27 11:01:50 +0000 2026",
+      "author": "Kieran",
+      "handle": "kd_4002",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 77,
+        "reposts": 51,
+        "likes": 6936
+      },
+      "score": 30.6
+    },
+    {
+      "id": "2137284858720223378",
+      "url": "https://x.com/CPFC/status/2137284858720223378",
+      "text": "VAR checks the goal for both handball and offside, but it stands.",
+      "createdAt": "Sun Dec 27 20:29:53 +0000 2026",
+      "author": "Crystal Palace F.C.",
+      "handle": "CPFC",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 188,
+        "reposts": 285,
+        "likes": 5851
+      },
+      "score": 30.5
+    },
+    {
+      "id": "2115874278235357199",
+      "url": "https://x.com/Starlink/status/2115874278235357199",
+      "text": "Powered by the world's most advanced satellite constellation, Starlink delivers high-speed internet to places where it was previously too expensive, too unreliable, or completely out of reach. \nStream, video call, and work with reliable connectivity, wherever you are.",
+      "createdAt": "Thu Oct 29 18:31:53 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 8,
+        "reposts": 38,
+        "likes": 42
+      },
+      "score": 30.4
+    },
+    {
+      "id": "2137380161352061368",
+      "url": "https://x.com/steipete/status/2137380161352061368",
+      "text": "RT @Dan_Jeffries1: In Dune, the banning of thinking machines leads the Universe into a dark era of scarcity, violence and brutal, filthy fe…",
+      "createdAt": "Mon Dec 28 02:48:35 +0000 2026",
+      "author": "Peter Steinberger",
+      "handle": "steipete",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 52,
+        "likes": 0
+      },
+      "score": 30
+    },
+    {
+      "id": "2137294127847100859",
+      "url": "https://x.com/TheAnfieldTalk/status/2137294127847100859",
+      "text": "Wait the goal was still given?????? https://t.co/QSG9dFe82e",
+      "createdAt": "Sun Dec 27 21:06:43 +0000 2026",
+      "author": "The Anfield Talk",
+      "handle": "TheAnfieldTalk",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 109,
+        "reposts": 327,
+        "likes": 4607
+      },
+      "score": 29.6
+    },
+    {
+      "id": "2135729643814617139",
+      "url": "https://x.com/marketecturetv/status/2135729643814617139",
+      "text": "@ericfranchi and @aripap end the year by reviewing and rating their predictions from last year and making some new ones for 2027. \n\nWhat will happen with The Trade Desk?\nWill agentic media buying take off?\nWhere will the hot areas in M&A be?\nIs there hope for the \"open web\"?\n\nhttps://t.co/iqf7JJfG82",
+      "createdAt": "Wed Dec 23 13:30:01 +0000 2026",
+      "author": "Marketecture",
+      "handle": "marketecturetv",
+      "feed": "following",
+      "metrics": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 3
+      },
+      "score": 29
+    },
+    {
+      "id": "2137150492580929838",
+      "url": "https://x.com/kaushikmuraliux/status/2137150492580929838",
+      "text": "At some point, being a designer started feeling more like being part of a cleanup crew\n\nThere is a fundamental difference between adding elements with intention and retrospectively trying to find intention in what has already been built\n\nThe latter often takes considerably more effort than designing from scratch!",
+      "createdAt": "Sun Dec 27 11:35:58 +0000 2026",
+      "author": "Kaushik",
+      "handle": "kaushikmuraliux",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 7,
+        "reposts": 7,
+        "likes": 83
+      },
+      "score": 28.8
+    },
+    {
+      "id": "2137279023436988575",
+      "url": "https://x.com/R_o_M/status/2137279023436988575",
+      "text": "Don’t mind me. Just watching this on repeat 😂 https://t.co/IpW0l8NkQo",
+      "createdAt": "Sun Dec 27 20:06:42 +0000 2026",
+      "author": "Scott Patterson",
+      "handle": "R_o_M",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 25,
+        "reposts": 220,
+        "likes": 3734
+      },
+      "score": 28.5
+    },
+    {
+      "id": "2137250768906535193",
+      "url": "https://x.com/michaelmiraflor/status/2137250768906535193",
+      "text": "I think this new Frenzy app has cracked initial distribution. The mechanism is effective, if not annoying.",
+      "createdAt": "Sun Dec 27 18:14:26 +0000 2026",
+      "author": "Michael J. Miraflor",
+      "handle": "michaelmiraflor",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 10
+      },
+      "score": 28.3
+    },
+    {
+      "id": "2137202602601496863",
+      "url": "https://x.com/whoisaryan_/status/2137202602601496863",
+      "text": "Dhoni 🤝Rohit 🤝 Kohli https://t.co/4Wr3QQYHz5",
+      "createdAt": "Sun Dec 27 15:03:02 +0000 2026",
+      "author": "Aryan",
+      "handle": "whoisaryan_",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 12,
+        "reposts": 77,
+        "likes": 3973
+      },
+      "score": 28.3
+    },
+    {
+      "id": "2137155596604371427",
+      "url": "https://x.com/inverthis/status/2137155596604371427",
+      "text": "IMO this is what sports analytics should be about. \n\nNot set piece tactics",
+      "createdAt": "Sun Dec 27 11:56:15 +0000 2026",
+      "author": "inverthis",
+      "handle": "inverthis",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 15,
+        "reposts": 77,
+        "likes": 3615
+      },
+      "score": 27.9
+    },
+    {
+      "id": "2137367662829387862",
+      "url": "https://x.com/chiefofautism/status/2137367662829387862",
+      "text": "RT @ns123abc: Ignore the calming PR disclaimers (\"no immediate widespread threat\") and connect the dots on what happened in the past 25 day…",
+      "createdAt": "Mon Dec 28 01:58:55 +0000 2026",
+      "author": "chiefofautism",
+      "handle": "chiefofautism",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 31,
+        "likes": 0
+      },
+      "score": 27.7
+    },
+    {
+      "id": "2133622723331198979",
+      "url": "https://x.com/Starlink/status/2133622723331198979",
+      "text": "€119,50 for the Mini X (previously €239). Experience fast, reliable internet on the go.\n\nOffer ends 31 December",
+      "createdAt": "Thu Dec 17 17:57:52 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 13,
+        "reposts": 6,
+        "likes": 177
+      },
+      "score": 27.5
+    },
+    {
+      "id": "2137368149653889145",
+      "url": "https://x.com/orangebook/status/2137368149653889145",
+      "text": "The problem is rarely that people don't respect you; it's that you haven't been respecting yourself for too long already. As long as you treat your attention, your time, your energy as if they aren't worth much, don't act surprised when others mirror the self-neglect they see.",
+      "createdAt": "Mon Dec 28 02:00:51 +0000 2026",
+      "author": "Orange Book 🍊📖",
+      "handle": "orangebook",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 10,
+        "likes": 58
+      },
+      "score": 27.5
+    },
+    {
+      "id": "2137363246625824786",
+      "url": "https://x.com/orangebook/status/2137363246625824786",
+      "text": "You are not anxious because the world is changing and because there is uncertainty; these are the constant in life; you are anxious because you stopped growing and expected the world to stop changing to accommodate your feelings and your inability to take action.",
+      "createdAt": "Mon Dec 28 01:41:22 +0000 2026",
+      "author": "Orange Book 🍊📖",
+      "handle": "orangebook",
+      "feed": "following",
+      "metrics": {
+        "replies": 2,
+        "reposts": 6,
+        "likes": 65
+      },
+      "score": 27.4
+    },
+    {
+      "id": "2137144816534483285",
+      "url": "https://x.com/lightroastguy/status/2137144816534483285",
+      "text": "I can't stop thinking about this specialty coffee place in Ho Chi Minh called \"Manki Specialty Coffee.\" Owner run cafe, no staff, no food; he serves hot or cold pour-over or latte for milk beverages. He will give you a selection of beans from Kenyan to. S - tier experience. https://t.co/y7RW8ezgCZ",
+      "createdAt": "Sun Dec 27 11:13:25 +0000 2026",
+      "author": "Vardhman Jain",
+      "handle": "lightroastguy",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 9,
+        "reposts": 1,
+        "likes": 58
+      },
+      "score": 27
+    },
+    {
+      "id": "2117823689601519825",
+      "url": "https://x.com/Starlink/status/2117823689601519825",
+      "text": "Get reliable, high-speed internet for your home and office. Stream, study, or work with Starlink, even in rural and remote areas.\n\nOrder online in minutes.",
+      "createdAt": "Wed Nov 04 03:38:09 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "following",
+      "metrics": {
+        "replies": 5,
+        "reposts": 14,
+        "likes": 24
+      },
+      "score": 26.9
+    },
+    {
+      "id": "2137368340758966309",
+      "url": "https://x.com/steipete/status/2137368340758966309",
+      "text": "RT @BlackHC: It's curious that the NSA can force all major frontier labs to broadly block all cryptography questions without any laws or re…",
+      "createdAt": "Mon Dec 28 02:01:37 +0000 2026",
+      "author": "Peter Steinberger",
+      "handle": "steipete",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 25,
+        "likes": 0
+      },
+      "score": 26.8
+    },
+    {
+      "id": "2137179200511783133",
+      "url": "https://x.com/ankitkr0/status/2137179200511783133",
+      "text": "substack is brainrot for aesthetically depressed yearner ex tumblr wattpad types",
+      "createdAt": "Sun Dec 27 13:30:02 +0000 2026",
+      "author": "Ankit",
+      "handle": "ankitkr0",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 7,
+        "reposts": 12,
+        "likes": 129
+      },
+      "score": 26.6
+    },
+    {
+      "id": "2137288990646517882",
+      "url": "https://x.com/JNSports1/status/2137288990646517882",
+      "text": "Why is it accepted for keepers to bat for 200 deliveries with the tail (e.g Blundell) then keep for 90 overs but players can’t possibly do it the other way around? \n\nIt’s why I say it’s the biggest myth in cricket, there’s little logic in it for me.\n\nDo people just place more importance on batting over the keeper role?",
+      "createdAt": "Sun Dec 27 20:46:18 +0000 2026",
+      "author": "JN Sport",
+      "handle": "JNSports1",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 9,
+        "reposts": 1,
+        "likes": 44
+      },
+      "score": 26.2
+    },
+    {
+      "id": "2137359793757249692",
+      "url": "https://x.com/orangebook/status/2137359793757249692",
+      "text": "You can spend your whole life blaming the people around you for the life you don't have or the goals you didn't achieve, or you can grow some accountability, be unapologetic about guarding the environment you know you need to get things done, and finally prove to yourself that you can actually follow through.",
+      "createdAt": "Mon Dec 28 01:27:39 +0000 2026",
+      "author": "Orange Book 🍊📖",
+      "handle": "orangebook",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 6,
+        "likes": 45
+      },
+      "score": 26.1
+    },
+    {
+      "id": "2137373073716502574",
+      "url": "https://x.com/orangebook/status/2137373073716502574",
+      "text": "Given the same level of talent, there is a world of difference between being surrounded by thoughtful people who support your dreams and insecure people who doubt them. If you are serious about your goals, the first step is to filter your relationships.",
+      "createdAt": "Mon Dec 28 02:20:25 +0000 2026",
+      "author": "Orange Book 🍊📖",
+      "handle": "orangebook",
+      "feed": "following",
+      "metrics": {
+        "replies": 1,
+        "reposts": 3,
+        "likes": 43
+      },
+      "score": 25.4
+    },
+    {
+      "id": "2137160428409221426",
+      "url": "https://x.com/gem_ste/status/2137160428409221426",
+      "text": "This has to be one of the goals in the season in any league",
+      "createdAt": "Sun Dec 27 12:15:27 +0000 2026",
+      "author": "Mr Demos of Pnyx",
+      "handle": "gem_ste",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 14,
+        "reposts": 33,
+        "likes": 2019
+      },
+      "score": 25.3
+    },
+    {
+      "id": "2137235047862145493",
+      "url": "https://x.com/andruyeung/status/2137235047862145493",
+      "text": "I was once invited to a dinner in nyc hosted by a prominent influencer (30m+ followers)\n\nTo start, they asked everyone to share how much income they brought in that year.\n\nThey didn’t ask for other details either, like what we did or how we did it. Just how much we made.",
+      "createdAt": "Sun Dec 27 17:11:57 +0000 2026",
+      "author": "Andrew Yeung",
+      "handle": "andruyeung",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 9,
+        "reposts": 2,
+        "likes": 27
+      },
+      "score": 25.2
+    },
+    {
+      "id": "2137363375579419035",
+      "url": "https://x.com/blakeir/status/2137363375579419035",
+      "text": "japanese game design twitter is absolute peak",
+      "createdAt": "Mon Dec 28 01:41:53 +0000 2026",
+      "author": "Blake Robbins",
+      "handle": "blakeir",
+      "feed": "following",
+      "metrics": {
+        "replies": 2,
+        "reposts": 3,
+        "likes": 117
+      },
+      "score": 25.2
+    },
+    {
+      "id": "2137383054968492390",
+      "url": "https://x.com/tivollem/status/2137383054968492390",
+      "text": "the best ad for your product already exists, it's just selling something else\n\nthis tool has 30,000 formats that already worked, pick one and you get the version for your shop or your app in 5 minutes https://t.co/0Tti589C5K https://t.co/Mg29Y2nVDv",
+      "createdAt": "Mon Dec 28 03:00:05 +0000 2026",
+      "author": "Tiv",
+      "handle": "tivollem",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2
+      },
+      "score": 24.8
+    },
+    {
+      "id": "2137360004139389275",
+      "url": "https://x.com/aripap/status/2137360004139389275",
+      "text": "@AaronGoldman @oliviaakory @marketecturetv @ericfranchi That would be the fourth or fifth time that acronym was used in advertising",
+      "createdAt": "Mon Dec 28 01:28:29 +0000 2026",
+      "author": "Ari Paparo",
+      "handle": "aripap",
+      "feed": "following",
+      "metrics": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 1
+      },
+      "score": 23.8
+    },
+    {
+      "id": "2132424803005202741",
+      "url": "https://x.com/U4N_com/status/2132424803005202741",
+      "text": "Explore PoE 2 items, trading options, and game resources on U4N. Available in 15 localized languages with 24/7 customer support.",
+      "createdAt": "Mon Dec 14 10:37:46 +0000 2026",
+      "author": "U4N",
+      "handle": "U4N_com",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 1,
+        "reposts": 4,
+        "likes": 74
+      },
+      "score": 23.5
+    },
+    {
+      "id": "2137367938609066329",
+      "url": "https://x.com/tivollem/status/2137367938609066329",
+      "text": "I got way too invested in her revenge and it's an AD\n\nnow I want one where your product saves the day\n\ngive this tool any video that already worked and it rebuilds it around your business, down to the lines they say, it's the one I use https://t.co/JHdmrwiSoL https://t.co/NkOKefLg6C",
+      "createdAt": "Mon Dec 28 02:00:01 +0000 2026",
+      "author": "Tiv",
+      "handle": "tivollem",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "score": 23
+    },
+    {
+      "id": "2137355067971850600",
+      "url": "https://x.com/dirtcheapbanks/status/2137355067971850600",
+      "text": "There’s something beautiful about small-town America.\n\nHomemade apple pie cooling on a windowsill, pretty blonde women walking down Main Street, old men drinking black coffee at the diner, and a little community bank on the corner that’s been quietly making money since 1907.\n\nGive me the two-lane highways, the Friday night football games, the neon tavern signs, and the dusty annual reports of some forgotten bank trading at half its tangible book value.\n\nThere’s a whole world of wealth tucked away in these little towns, far from the skyscrapers and the fast-talking men on Wall Street.\n\nApple pie, blonde women, and dirt-cheap community banks. The perfect ingredients of the American dream.",
+      "createdAt": "Mon Dec 28 01:08:52 +0000 2026",
+      "author": "Dirt Cheap Banks",
+      "handle": "dirtcheapbanks",
+      "feed": "following",
+      "metrics": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 19
+      },
+      "score": 21.8
+    },
+    {
+      "id": "2137353199568970186",
+      "url": "https://x.com/mylesdaughtry/status/2137353199568970186",
+      "text": "more on this next week. Archv will be an experiment. tokens will dissolve. idea will benefit $WIT and fulfill the concept which was contract/community dependent and connected to the archive NFTs launched on Tacit risks pre wit token. \n\necosystem loop: \n\nhttps://t.co/xS5mkXfgj3",
+      "createdAt": "Mon Dec 28 01:01:27 +0000 2026",
+      "author": "Myles Daughtry",
+      "handle": "mylesdaughtry",
+      "feed": "following",
+      "metrics": {
+        "replies": 1,
+        "reposts": 3,
+        "likes": 10
+      },
+      "score": 21.4
+    },
+    {
+      "id": "2137282845731328422",
+      "url": "https://x.com/RaylsLabs/status/2137282845731328422",
+      "text": "Santa's Nice List is officially open 🎅\n\nTag one person, builder, or community member who should earn a spot on the Nice List this year 👇",
+      "createdAt": "Sun Dec 27 20:21:53 +0000 2026",
+      "author": "Rayls",
+      "handle": "RaylsLabs",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 7,
+        "reposts": 2,
+        "likes": 32
+      },
+      "score": 21.2
+    },
+    {
+      "id": "2137374634345459891",
+      "url": "https://x.com/jasonlk/status/2137374634345459891",
+      "text": "New!! Jason's Takes on This Week's 20VC: Nobody Rose to the Occasion on AI Unless They Had To\n\nNobody rose to AI unless they had to. Snowflake had to, and growth went 29% to 45%.\n\nStarting early beats being smartest.\n\nhttps://t.co/ywRKd6zmVe",
+      "createdAt": "Mon Dec 28 02:26:37 +0000 2026",
+      "author": "Jason ✨👾SaaStr.Ai✨ Lemkin",
+      "handle": "jasonlk",
+      "feed": "following",
+      "metrics": {
+        "replies": 7,
+        "reposts": 0,
+        "likes": 5
+      },
+      "score": 21
+    }
+  ]
+}

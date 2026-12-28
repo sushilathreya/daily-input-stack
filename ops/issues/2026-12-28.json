@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-28",
+  "displayDate": "Monday, 28 December 2026",
+  "issueNumber": 148,
+  "title": "Direct attention before you ask for action.",
+  "eyebrow": "The Apprentice's Desk",
+  "dek": "In the Introduction to <em>Influence: The Psychology of Persuasion</em>, Robert B. Cialdini frames influence as a system of attention, meaning, and predictable response before the formal principles begin.",
+  "meta": {
+    "canon": "Robert B. Cialdini, <em>Influence: The Psychology of Persuasion</em>",
+    "study": "20-30 min",
+    "practice": "one attention-first rewrite"
+  },
+  "marginNote": {
+    "label": "Apprenticeship Note",
+    "body": "A request does not begin when it is spoken. It begins with what the other person notices, what that cue means to them, and which response the situation makes easy to retrieve."
+  },
+  "canon": {
+    "author": "Robert B. Cialdini",
+    "work": "Influence: The Psychology of Persuasion",
+    "chapter": "Introduction",
+    "chapterLabel": "Introduction, \"Introduction\" (complete bounded introduction)",
+    "heading": "Attention is the first condition of influence.",
+    "field": "persuasion / psychology / marketing",
+    "pageRange": "PDF pages 5-10 in the local edition; begin at the Introduction and stop before Chapter 1, \"Weapons of Influence,\" on PDF page 11.",
+    "pageCount": 6,
+    "stopPoint": "Stop at the end of PDF page 10. Do not continue into Chapter 1, which begins on PDF page 11.",
+    "allowRepeat": false,
+    "source": {
+      "kind": "local_pdf",
+      "localPath": "/Users/sushil/Documents/Operation Alpine Thunder/Books/Influence - Robert Cialdini.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1sTpikK8Y7ebUBiSRRkiZoBcbNSh4Dk_Y/view?usp=drivesdk",
+      "booksFolderUrl": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "parserPreflight": {
+        "status": "manual_verified",
+        "classification": "native_text_pdf_with_outline_and_page_boundary_verification",
+        "tool": "local PDF outline inspection and established page-boundary verification",
+        "nativeTextPages": "The local PDF outline identifies an Introduction before Chapter 1. The established source boundary places Chapter 1, \"Weapons of Influence,\" on PDF page 11, confirming the bounded Introduction on PDF pages 5-10.",
+        "tableOfContentsVerified": true,
+        "notes": "The VPS copy at /home/sushil/studying-the-masters/Books/Influence - Robert Cialdini.pdf was inspected directly. Canon history records Chapters 1-7 and the Epilogue, but not the Introduction. The weekly 2026-12-28 Pre-Suasion assignment is unavailable locally and has no Drive link, so this is the next-best non-repeated source-available fallback."
+      }
+    },
+    "sourceLinks": {
+      "readOnPhone": "https://drive.google.com/file/d/1sTpikK8Y7ebUBiSRRkiZoBcbNSh4Dk_Y/view?usp=drivesdk",
+      "booksFolder": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "copyOpenCommand": "open \"/Users/sushil/Documents/Operation Alpine Thunder/Books/Influence - Robert Cialdini.pdf\""
+    },
+    "standfirst": "Read the complete bounded Introduction to Robert B. Cialdini's <em>Influence: The Psychology of Persuasion</em> on PDF pages 5-10. Study how attention and meaning prepare a later response, then stop before Chapter 1.",
+    "readerIntro": "Read this as the book's threshold argument. Mark what happens before a persuasive request: what captures attention, what interpretation follows, and how the situation makes one response easier than another. Then rewrite one message so its first sentence directs attention toward the meaning that makes the intended action natural. Stop at PDF page 10.",
+    "blocks": [
+      {
+        "label": "01 / Find the first cue",
+        "paragraphs": [
+          "Mark the moment where attention is directed before the formal request or principle appears.",
+          "Ask what the reader is now prepared to notice that would have remained background otherwise."
+        ]
+      },
+      {
+        "label": "02 / Separate cue from meaning",
+        "paragraphs": [
+          "Track the difference between what a person sees and what that cue means in the situation.",
+          "Notice how the meaning of the cue narrows the responses that feel relevant or available."
+        ]
+      },
+      {
+        "label": "03 / Study the sequence",
+        "paragraphs": [
+          "Map the sequence from attention to interpretation to action in one example.",
+          "Identify where a communicator could change the sequence before adding more argument or pressure."
+        ]
+      },
+      {
+        "label": "04 / Rewrite the opening",
+        "paragraphs": [
+          "Choose one message that asks for action too early and write a new first sentence that directs attention to the relevant possibility.",
+          "Keep the cue honest and useful: the goal is better preparation for judgment, not hidden coercion."
+        ]
+      }
+    ],
+    "passageAnchors": [
+      "Introduction",
+      "attention",
+      "meaning",
+      "influence",
+      "response"
+    ],
+    "closeReading": [
+      "What does Cialdini place before the formal request or influence principle?",
+      "How does a directed cue change what the reader treats as relevant?",
+      "Where does the introduction distinguish attention from the meaning assigned to it?",
+      "What sequence turns a noticed cue into a predictable response?",
+      "Which current message could become more effective by preparing attention before presenting its ask?"
+    ]
+  },
+  "principle": {
+    "heading": "Prepare the mind before presenting the choice.",
+    "body": "Influence is shaped by the frame that makes one interpretation salient before the decision arrives. A clear, truthful cue can help a reader understand why the choice matters before being asked to make it.",
+    "exampleLabel": "One example",
+    "example": "Instead of opening a project update with a request for approval, begin by naming the customer problem the decision will resolve. The request now follows a meaning the reader already has in view.",
+    "practiceLabel": "Deliberate practice - 15 minutes",
+    "practice": "Take one email, landing page, or meeting opener that asks for action. Write its current sequence in three steps: first cue, meaning, request. Rewrite only the first sentence so it directs attention to the relevant customer problem or possibility without overstating the case."
+  },
+  "output": {
+    "heading": "Give the choice the right beginning.",
+    "body": "Before strengthening the argument, check what the reader has been prepared to notice. The first cue often determines which meaning the later request inherits."
+  },
+  "signals": {
+    "status": "morning_signals_added",
+    "fieldNotesHeading": "Signals to carry into the work",
+    "fieldNotes": [
+      {
+        "title": "Voyager makes frontier capability legible through named jobs",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/voyager/",
+        "sourceDate": "2026-12-21",
+        "collectedAt": "2026-12-28",
+        "whatHappened": "OpenAI introduced Voyager as a partner program around GPT-Ada, showing work across chip design, software engineering, robotics, forecasting, animation, and physical engineering.",
+        "whyItMatters": "The announcement makes an abstract capability easier to evaluate by attaching it to named jobs, partners, and measurable outcomes rather than a general promise of transformation.",
+        "watch": "Watch which concrete tasks become the proving ground for frontier models, and which results make the case for broader adoption."
+      },
+      {
+        "title": "Things turns an AI assistant into a task-taking interface",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "sourceDate": "2026-12-24",
+        "collectedAt": "2026-12-28",
+        "whatHappened": "Things announced public-beta Model Context Protocol support, letting ChatGPT and Claude create to-dos, organize projects, and manage lists; its cloud server can write tasks but cannot read existing Things data.",
+        "whyItMatters": "The feature becomes legible through a specific behavior change: the assistant is not just answering questions, it is handing work into an existing system with a defined access boundary.",
+        "watch": "Watch whether integrations that cross from conversation into a user’s workflow earn repeat use, and whether their permission boundaries stay understandable."
+      },
+      {
+        "title": "Holiday shoppers are selective, not simply absent",
+        "source": "Retail Dive",
+        "url": "https://www.retaildive.com/news/retail-holiday-shoppers-christmas-outsized-role-spending/886413/",
+        "sourceDate": "2026-12-23",
+        "collectedAt": "2026-12-28",
+        "whatHappened": "Circana data reported by Retail Dive says retail dollars rose 1.7% year over year in the four peak weeks ending Nov. 28 while units fell 0.8%; 56% of shoppers said they would not finish holiday shopping until December.",
+        "whyItMatters": "The market is not simply refusing to spend; it is choosing more carefully. A value proposition now has to make the trade-off visible enough to justify one purchase over another.",
+        "watch": "Watch which concrete product facts earn a place in a selective basket, and whether the reason to buy survives a crowded discount environment."
+      },
+      {
+        "title": "Target changes the cue when the shopper’s moment changes",
+        "source": "Retail Dive",
+        "url": "https://www.retaildive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886328/",
+        "sourceDate": "2026-12-22",
+        "collectedAt": "2026-12-28",
+        "whatHappened": "Target extended its Academy of Giftology campaign with a last-minute guidance-counselor spot aimed at shoppers whose needs differ from those earlier in the season, using humor and a familiar world.",
+        "whyItMatters": "The same campaign platform can prepare attention differently when the audience’s situation changes. Relevance comes from matching the cue to the moment, not merely repeating the brand line.",
+        "watch": "Watch whether seasonal creative names the audience’s immediate problem before presenting the product, and whether the larger brand world makes that new cue easier to trust."
+      }
+    ],
+    "tweetHeading": "One fragment from the timeline worth carrying into the work.",
+    "tweets": [
+      {
+        "collectedAt": "2026-12-28",
+        "sourceDate": "2026-12-28",
+        "feed": "following",
+        "author": "Alen Sultanic",
+        "handle": "IAmAlenSultanic",
+        "title": "When the cue outruns the meaning, conversion becomes a trap",
+        "summary": "This fragment recounts a misleading upsell that converted because visitors saw an upgrade button while the explanatory video failed to load. It is a useful negative example: attention can move action, but without honest meaning the response is not durable persuasion.",
+        "text": "INTERNET MARKETING LORE PART 3 — THE INVISIBLE UPSELLS\n\nA marketer described an upsell converting at 90%. The apparent breakthrough was that the sales video was not public, so visitors saw only the upgrade button and clicked it. The story is a sharp warning about confusing a triggered response with informed persuasion.",
+        "url": "https://x.com/IAmAlenSultanic/status/2137365386454524146"
+      }
+    ]
+  }
+}
