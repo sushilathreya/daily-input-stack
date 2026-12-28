@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-27",
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-03",
+  "status": "planned",
+  "theme": "Make the message, meaning, and motion cohere: identity earns persuasion, structure makes stories land, position makes brands memorable, desire bends rational choice, strategy protects emerging markets, availability compounds growth, and specificity makes writing believable.",
+  "days": [
+    {
+      "date": "2026-12-28",
+      "master": "Robert B. Cialdini",
+      "work": "Pre-Suasion: A Revolutionary Way to Influence and Persuade",
+      "chapter_or_section": "Introduction, \"The Frontloading of Attention\"",
+      "fundamental": "Persuasion: influence begins before the request, by directing attention toward the meaning or possibility that makes the later choice feel natural.",
+      "local_source_available": false,
+      "source_path": "",
+      "drive_link": "",
+      "fallback_acquire_note": "Not in the local Books folder or known Drive manifest. Acquire a licensed edition and verify the Introduction heading before canon prep; do not substitute a previously studied Influence chapter."
+    },
+    {
+      "date": "2026-12-29",
+      "master": "Robert McKee",
+      "work": "Story: Substance, Structure, Style, and the Principles of Screenwriting",
+      "chapter_or_section": "Chapter 1, \"The Story Problem\"",
+      "fundamental": "Storytelling: a narrative earns attention by turning abstract meaning into an experience of change, conflict, choice, and consequence that the audience can feel.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Robert McKee - Story .pdf",
+      "drive_link": "https://drive.google.com/file/d/1B1FBVTR0Z2YvQYJ7zoEOgmEI-q8GHetu/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history does not record The Story Problem; canon prep must verify the scanned PDF heading and assign a bounded reading under 60 pages."
+    },
+    {
+      "date": "2026-12-30",
+      "master": "Byron Sharp",
+      "work": "How Brands Grow",
+      "chapter_or_section": "Chapter 13, next unstudied chapter after \"Mental and Physical Availability\"",
+      "fundamental": "Positioning/brand: a brand becomes easier to choose when its distinctive cues and category associations are available in memory across the buying situations that matter.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/How Brands Grow - Byron Sharp.pdf",
+      "drive_link": "https://drive.google.com/file/d/1v-1gh4_y8s4yauwnVTEpphSBhpEBbBJE/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history reaches the bounded opening of Chapter 12; canon prep must verify whether the local scanned PDF contains Chapter 13, confirm its exact heading, and assign only that bounded section under 60 pages."
+    },
+    {
+      "date": "2026-12-31",
+      "master": "Eugene Schwartz",
+      "work": "Breakthrough Advertising",
+      "chapter_or_section": "Part II, \"The Final Touches\" — bounded section after the recorded technique chapters",
+      "fundamental": "Human desire/psychology: desire becomes actionable when the message preserves the prospect's emotional charge while making the promised route feel concrete and credible.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Breakthrough Advertising Eugene Schwartz.pdf",
+      "drive_link": "https://drive.google.com/file/d/1HMVnMMmOMxmqrZz0Zcb6-dmbTdMZ0ezI/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history records through Camouflage but not The Final Touches; canon prep must verify the section boundary in the scanned PDF and keep the reading under 60 pages."
+    },
+    {
+      "date": "2027-01-01",
+      "master": "Clayton M. Christensen and Michael E. Raynor",
+      "work": "The Innovator's Solution",
+      "chapter_or_section": "Chapter 1, \"How Can Great Firms Succeed at Disruptive Innovation?\"",
+      "fundamental": "Tech/strategy: durable innovation comes from designing an organization and offer around the job customers need done, not from asking an established product to serve every market equally.",
+      "local_source_available": false,
+      "source_path": "",
+      "drive_link": "",
+      "fallback_acquire_note": "Not in the local Books folder or known Drive manifest. Acquire a licensed edition and verify the Chapter 1 heading before canon prep; do not repeat The Innovator's Dilemma summary."
+    },
+    {
+      "date": "2027-01-02",
+      "master": "Jonah Berger",
+      "work": "Contagious: Why Things Catch On",
+      "chapter_or_section": "Chapter 1, \"Social Currency\"",
+      "fundamental": "Distribution/growth: people pass along ideas that give them useful identity, status, or insider knowledge, so shareability is part of the message's value.",
+      "local_source_available": false,
+      "source_path": "",
+      "drive_link": "",
+      "fallback_acquire_note": "Not in the local Books folder or known Drive manifest. Acquire a licensed edition and verify the Chapter 1 boundary before canon prep; do not substitute a previously studied Hacking Growth chapter."
+    },
+    {
+      "date": "2027-01-03",
+      "master": "John Caples",
+      "work": "Tested Advertising Methods",
+      "chapter_or_section": "Chapter 12, next unstudied chapter after \"Make Your Copy Specific\"",
+      "fundamental": "Writing/taste: specificity turns a claim into something a reader can picture, test, and believe, while disciplined form keeps style subordinate to the selling idea.",
+      "local_source_available": true,
+      "source_path": "/home/sushil/studying-the-masters/Books/Tested Advertising Methods.pdf",
+      "drive_link": "https://drive.google.com/file/d/16fm09bdOkdiH8MZwoTKFnOXV16fJcZOZ/view?usp=drivesdk",
+      "fallback_acquire_note": "Available locally and in Drive. Canon history records through Chapter 11; canon prep must verify the scanned edition's exact Chapter 12 heading and assign a bounded reading under 60 pages."
+    }
+  ],
+  "created_at_ist": "2026-12-27T18:00:00+05:30",
+  "created_by": "weekly-program-agent"
+}
