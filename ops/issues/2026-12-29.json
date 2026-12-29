@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-29",
+  "displayDate": "Tuesday, 29 December 2026",
+  "issueNumber": 149,
+  "title": "Make meaning concrete through change.",
+  "eyebrow": "The Apprentice's Desk",
+  "dek": "In Chapter 1 of <em>Story</em>, Robert McKee frames story as the art of making meaning felt through change, conflict, choice, and consequence.",
+  "meta": {
+    "canon": "Robert McKee, <em>Story: Substance, Structure, Style, and the Principles of Screenwriting</em>",
+    "study": "35-45 min",
+    "practice": "one story-problem diagnosis"
+  },
+  "marginNote": {
+    "label": "Apprenticeship Note",
+    "body": "An idea becomes memorable when it is carried by a lived change: someone wants something, meets resistance, makes a choice, and pays a consequence."
+  },
+  "canon": {
+    "author": "Robert McKee",
+    "work": "Story: Substance, Structure, Style, and the Principles of Screenwriting",
+    "chapter": "The Story Problem",
+    "chapterLabel": "Chapter 1, \"The Story Problem\" (complete bounded chapter)",
+    "heading": "Make meaning concrete through change.",
+    "field": "storytelling / narrative design / meaning / conflict",
+    "pageRange": "PDF pages 2-29 in the local scanned edition (book pages 3-30); begin at Chapter 1, \"The Story Problem,\" and stop before Chapter 2 begins on PDF page 30.",
+    "pageCount": 28,
+    "stopPoint": "Stop at the end of PDF page 29/book page 30. Do not continue into Chapter 2, which begins on PDF page 30/book page 31.",
+    "allowRepeat": false,
+    "source": {
+      "kind": "local_scanned_pdf",
+      "localPath": "/Users/sushil/Documents/Operation Alpine Thunder/Books/Robert McKee - Story .pdf",
+      "driveUrl": "https://drive.google.com/file/d/1B1FBVTR0Z2YvQYJ7zoEOgmEI-q8GHetu/view?usp=drivesdk",
+      "booksFolderUrl": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "parserPreflight": {
+        "status": "manual_verified",
+        "classification": "scanned_pdf_with_page_tree_and_rendered_page_boundary_verification",
+        "tool": "local McKee PDF page-tree inspection and established rendered contents/page-boundary record",
+        "nativeTextPages": "The local McKee PDF is image-only. The established rendered contents mapping places Chapter 1, The Story Problem, at book page 3 and Chapter 2 at book page 31; with the source's one-page cover offset, the bounded chapter is PDF pages 2-29.",
+        "tableOfContentsVerified": true,
+        "notes": "The VPS copy was checked directly. Canon history contains later McKee chapters but does not record The Story Problem. The 2026-12-29 weekly program assigns this chapter; the verified 28-page range stops before Chapter 2."
+      }
+    },
+    "sourceLinks": {
+      "readOnPhone": "https://drive.google.com/file/d/1B1FBVTR0Z2YvQYJ7zoEOgmEI-q8GHetu/view?usp=drivesdk",
+      "booksFolder": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "copyOpenCommand": "open \"/Users/sushil/Documents/Operation Alpine Thunder/Books/Robert McKee - Story .pdf\""
+    },
+    "standfirst": "Read Chapter 1, \"The Story Problem,\" from Robert McKee's <em>Story</em> on PDF pages 2-29/book pages 3-30. Study how narrative turns abstract meaning into experienced change, then stop before Chapter 2.",
+    "readerIntro": "Read this as the book's first test of whether an idea can become an experience. Mark the desire, resistance, choice, and consequence that make meaning visible through change. Then diagnose one story, offer, or product narrative: name the change it promises and the conflict that would make that promise felt. Stop at PDF page 29.",
+    "blocks": [
+      {
+        "label": "01 / Find the change",
+        "paragraphs": [
+          "Mark the change that carries the chapter's central meaning rather than treating meaning as an abstract claim.",
+          "Ask what the audience experiences that makes the idea felt instead of merely stated."
+        ]
+      },
+      {
+        "label": "02 / Name the desire and resistance",
+        "paragraphs": [
+          "Locate what the central character wants and the forces that make getting it difficult.",
+          "Notice how resistance creates the pressure needed for choice and consequence to matter."
+        ]
+      },
+      {
+        "label": "03 / Follow choice into consequence",
+        "paragraphs": [
+          "Trace the decision that changes the situation rather than simply moving the plot forward.",
+          "Mark the consequence that reveals what the choice means."
+        ]
+      },
+      {
+        "label": "04 / Diagnose one live story",
+        "paragraphs": [
+          "Choose one story, offer, or product narrative and write its promised change, central resistance, decisive choice, and consequence.",
+          "If any element is missing, revise the narrative until the meaning is carried by an experience rather than a slogan."
+        ]
+      }
+    ],
+    "passageAnchors": [
+      "The Story Problem",
+      "story",
+      "meaning",
+      "change",
+      "conflict",
+      "choice",
+      "consequence"
+    ],
+    "closeReading": [
+      "How does McKee distinguish an abstract idea from meaning experienced through story?",
+      "What desire and resistance create the pressure for meaningful change?",
+      "Which choice turns a sequence of events into a story with consequence?",
+      "How does the result of a choice reveal the value or meaning at stake?",
+      "Which current story, offer, or product narrative needs a more concrete change for its promise to become believable?"
+    ]
+  },
+  "principle": {
+    "heading": "Make the idea happen to someone.",
+    "body": "A story earns attention by turning meaning into lived change: desire meets resistance, choice creates consequence, and the audience feels what the idea costs and proves.",
+    "exampleLabel": "One example",
+    "example": "A product narrative should not end with a claim that the customer will become more capable. It should show the customer facing a real constraint, choosing a new way to work, and experiencing the consequence that proves the change.",
+    "practiceLabel": "Deliberate practice - 15 minutes",
+    "practice": "Choose one narrative. Write the desired change, the resistance that blocks it, the decisive choice, and the consequence. Replace any abstract promise that lacks a visible change or cost."
+  },
+  "output": {
+    "heading": "Give the meaning a consequence.",
+    "body": "The strongest narratives make an idea tangible by letting us watch a choice meet resistance and alter the world that follows."
+  },
+  "signals": {
+    "status": "morning_signals_added",
+    "fieldNotesHeading": "Signals to carry into the work",
+    "fieldNotes": [
+      {
+        "title": "OpenAI makes model capability concrete through longer-running work",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "sourceDate": "2026-12-28",
+        "collectedAt": "2026-12-29",
+        "whatHappened": "OpenAI introduced GPT-6.3 Astra with stronger coding, visual design, engineering, audio and video understanding, plus persistent mode in Codex and the Responses API for work that can continue for hours or more than a day.",
+        "whyItMatters": "The announcement makes a frontier-model claim legible through a changed behavior: the system can stay with a problem, test approaches, revisit assumptions, and refine the result instead of only returning a one-shot answer.",
+        "watch": "Watch which products turn longer-running capability into a trusted workflow with visible checkpoints, rather than asking users to believe a benchmark or a promise."
+      },
+      {
+        "title": "AI startups are being forced to prove they are more than features",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "sourceDate": "2026-12-28",
+        "collectedAt": "2026-12-29",
+        "whatHappened": "A TechCrunch discussion with Webflow, Airbyte, and Radical Ventures framed defensibility for AI startups around domain expertise, complex workflow integration, governance and permissions, switching costs, and scale rather than a thin feature layer.",
+        "whyItMatters": "A product story becomes stronger when it names the durable change it creates for a customer, not merely the model capability it wraps. The resistance is the lab's ability to absorb a feature; the consequence is whether the product still matters after the model improves.",
+        "watch": "Watch whether AI companies can show a customer-facing outcome that compounds through workflow, trust, and context instead of disappearing into the next model release."
+      },
+      {
+        "title": "Holiday spending is resilient but increasingly selective",
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/92b5e74a89c5ac9f01c9c49f797cea67",
+        "sourceDate": "2026-12-23",
+        "collectedAt": "2026-12-29",
+        "whatHappened": "The Associated Press reported that U.S. consumers increased holiday spending in the first seven weeks, with lower gasoline prices and a solid job market supporting confidence; Visa, Mastercard SpendingPulse, and the National Retail Federation pointed to a resilient season.",
+        "whyItMatters": "The market is not a simple story of fear or abundance. A customer can keep spending while still requiring a concrete reason to choose one product, category, or deal over another.",
+        "watch": "Watch which offers turn economic resilience into a visible choice, and which rely on a broad claim about consumer confidence without proving why this purchase matters now."
+      },
+      {
+        "title": "Coach treats creator work as a relationship, not a one-off asset",
+        "source": "MediaPost",
+        "url": "https://www.mediapost.com/publications/article/420290/how-coachs-cmo-is-rethinking-the-influencer-playb.html",
+        "sourceDate": "2026-12-23",
+        "collectedAt": "2026-12-29",
+        "whatHappened": "Coach CMO Joon Silverstein described the '&Coach' platform as shared authorship with returning collaborators, reporting reach to 80 million people on Meta, double-digit lifts in consideration and purchase intent among Gen Z women, and nearly 50% higher return on ad spend.",
+        "whyItMatters": "The campaign's meaning is carried by a lived relationship: creators enter early, their perspective can change the brief, and the brand earns a place in a world that already belongs to the collaborator.",
+        "watch": "Watch whether brands define the boundary that makes co-creation coherent, then let the collaborator's actual point of view create the change rather than merely borrowing their reach."
+      },
+      {
+        "title": "Selective shoppers keep December central to the holiday result",
+        "source": "Retail Dive",
+        "url": "https://www.retaildive.com/news/retail-holiday-shoppers-christmas-outsized-role-spending/886413/",
+        "sourceDate": "2026-12-23",
+        "collectedAt": "2026-12-29",
+        "whatHappened": "Circana data reported by Retail Dive showed dollars up 1.7% year over year in the four peak weeks ending Nov. 28 while units fell 0.8%; 56% of shoppers said they would not finish holiday shopping until December, with e-commerce taking 54% of Cyber Monday spend.",
+        "whyItMatters": "When dollars rise while units fall, the story is about judgment under pressure: shoppers are spending, but the product has to make its value and difference felt strongly enough to win a selective basket.",
+        "watch": "Watch which product narratives survive discount noise by showing a specific consequence for the shopper, rather than only repeating urgency or price."
+      }
+    ],
+    "tweetHeading": "One fragment from the timeline worth carrying into the work.",
+    "tweets": [
+      {
+        "collectedAt": "2026-12-29",
+        "sourceDate": "2026-12-28",
+        "feed": "for_you",
+        "author": "Alen Sultanic",
+        "handle": "IAmAlenSultanic",
+        "title": "A product fragment on turning capability into behavior",
+        "summary": "This fragment is useful because it names the behavioral question behind a new capability. The important test is not whether the feature is impressive, but whether it changes a repeated workflow enough for the user to adopt it.",
+        "text": "@marcelokneese Just create great products, and you'll win. They all suck at product.\n\nHere's the rule of thumb:\n\nWhen experience exceeds expectation = brand is built.\n\nWhen expectation exceeds experience = brand is lost.\n\nUse this thought, and you'll win.",
+        "url": "https://x.com/IAmAlenSultanic/status/2137365204954382786"
+      }
+    ]
+  }
+}
