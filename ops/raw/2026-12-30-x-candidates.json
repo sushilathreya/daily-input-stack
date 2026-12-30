@@ -1,0 +1,1213 @@
+{
+  "date": "2026-12-30",
+  "capturedAtIST": "2026-12-30 09:00:11",
+  "command": "bird-readonly home --json plus bird-readonly home --following --json",
+  "readonlyOnly": true,
+  "minimumSelectionRequired": 1,
+  "rawCounts": {
+    "for_you": 80,
+    "following": 80
+  },
+  "candidates": [
+    {
+      "id": "2132665921437372736",
+      "url": "https://x.com/sangngqang/status/2132665921437372736",
+      "text": "HappyWan Reference to Video API from $0.0269 a second at 480p (official $0.05). Send pictures of your person or product, get a clip up to 45 seconds with sound. A video that fails costs nothing.",
+      "createdAt": "Tue Dec 15 02:35:53 +0000 2026",
+      "author": "Sang Nguyen 🧧",
+      "handle": "sangngqang",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 438,
+        "reposts": 1085,
+        "likes": 21238
+      },
+      "score": 64
+    },
+    {
+      "id": "2127841304394801195",
+      "url": "https://x.com/grok/status/2127841304394801195",
+      "text": "Cursor is now Grok Build. The Cursor app becomes the Grok Build desktop app, with a companion terminal app. Your cloud agents, IDE, and model choice stay. Security, data, and pricing don't change. Try the new Grok Build.",
+      "createdAt": "Tue Dec 01 19:04:35 +0000 2026",
+      "author": "Grok",
+      "handle": "grok",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 353,
+        "reposts": 682,
+        "likes": 7471
+      },
+      "score": 60.1
+    },
+    {
+      "id": "2135801538069021091",
+      "url": "https://x.com/deepstash/status/2135801538069021091",
+      "text": "Nietzsche believed a man with a reason can endure almost anything. ✈️\n\nThe guy who can't get up at 7 for work is up at 4, smiling, for a flight to see his girlfriend.\n\nIdeas like this, in 5 minutes a day on Deepstash.",
+      "createdAt": "Wed Dec 23 18:15:42 +0000 2026",
+      "author": "Deepstash",
+      "handle": "deepstash",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 147,
+        "reposts": 1232,
+        "likes": 16321
+      },
+      "score": 51.1
+    },
+    {
+      "id": "2138016761647640939",
+      "url": "https://x.com/YannickBuccella/status/2138016761647640939",
+      "text": "Nobody found \"the cure\" because there is no \"the\". Cancer is more than 200 separate diseases, they have to be beaten one at a time. We have beaten some.\n\nChildhood leukaemia killed more than 90% of the children who got it. It’s now cured in about 90%. Testicular cancer was a death sentence for young men in the 1970s, it is curable now even once it has spread. Stage 4 melanoma gave you 6 months in 2011, with immunotherapy 50% of those patients are alive 10 years later. Breast cancer kills almost 50% fewer women than it did in 1989.\n\nAcross all of them the US death rate is down about a third since 1991. That is 5 million people who did not die.\n\nYou might wanna ask them if the money was well spent.",
+      "createdAt": "Tue Dec 29 20:58:13 +0000 2026",
+      "author": "Yannick Buccella MD",
+      "handle": "YannickBuccella",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 102,
+        "reposts": 1277,
+        "likes": 14665
+      },
+      "score": 50.7
+    },
+    {
+      "id": "2137949554876313742",
+      "url": "https://x.com/durov/status/2137949554876313742",
+      "text": "Telegram’s TinyASR is now the #1 model on Hugging Face across all categories.\n\nIt’s the best on-device speech-to-text model in 75 languages.\n\nWe trained it for our apps, but anyone can use it for free in their own projects. https://t.co/MAkfmWN4k3",
+      "createdAt": "Tue Dec 29 16:31:09 +0000 2026",
+      "author": "Pavel Durov",
+      "handle": "durov",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 567,
+        "reposts": 998,
+        "likes": 13416
+      },
+      "score": 50.4
+    },
+    {
+      "id": "2138000223259779373",
+      "url": "https://x.com/ZssBecker/status/2138000223259779373",
+      "text": "As you see all this mind-blowing AI animation everywhere, I want to remind you where the REAL opportunity is.\n\nLook at two of the most popular anime of all time... Attack on Titan and Death Note.\n\nDeath Note has next to no fights. AoT is 98% dialogue/ drama.\n\nThe point: 99% of people using AI are just going to have Claude make up fights and copy tropes/what they've seen 1,000x. They will make nothing.\n\nThe people who WILL BANK are the people who understand why L and Light were so interesting.\n\nThe people who will PRINT are the people who understand why Eren's journey from a young, altruistic boy soldier to a numb, genocidal monster tugged at you in all the right places.\n\nStory. Character. These are two things AI will never do well.\n\nMORE so the animators who understand what made brought these characters to life was not their pens, but the subtle camera angles, expressions and pacing of the moments. \n\nAnimators are as important as ever. IF they transfer that experience into AI they can work 1000x faster. \n\nMost AI, despite the amazing animation, will suck because the intricacy of communicating emotion and a character is just fancy line work. It deeply understand how to communicate with the viewer.\n\nNone of that is stored in data. Anywhere. It's all in the head of the creator. As indescribable as the reason why you get willies when a pretty girl looks at you and bites her lip. \n\nA small team of guys and gals in a garage who understand this can create the next billion-dollar IP on a minimum-wage budget.\n\nAI has armed the rebels. But few will be able to use it. Those who can will unlock the entire fecking universe.",
+      "createdAt": "Tue Dec 29 19:52:30 +0000 2026",
+      "author": "Alex Becker 🍊🏆🥇",
+      "handle": "ZssBecker",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 89,
+        "reposts": 58,
+        "likes": 684
+      },
+      "score": 50.2
+    },
+    {
+      "id": "2138041488231879045",
+      "url": "https://x.com/alexandr_wang/status/2138041488231879045",
+      "text": "Hey everyone, I apologize for language I used at a private event last summer. It was totally dumb and wrong and that's on me. I also understand people might see these statements as confirming all of their worst opinions of me and AI. I was specifically asked to explore provocative scenarios about the future of AI in a small private setting and challenge the group’s thinking. The NYTimes used excerpts that are clearly taken out of context. As Meta’s Chief AI Officer, I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated which is the work we're doing every day in our lab. I remain incredibly optimistic about what AI can unlock for people around the world, and have spoken extensively about the positive effects on personal empowerment that products like Muse can have. Our main focus at Meta is about empowering individuals and the people who use our products every day.",
+      "createdAt": "Tue Dec 29 22:36:28 +0000 2026",
+      "author": "Alexandr Wang",
+      "handle": "alexandr_wang",
+      "feed": "following",
+      "metrics": {
+        "replies": 3080,
+        "reposts": 398,
+        "likes": 8945
+      },
+      "score": 50.1
+    },
+    {
+      "id": "2137950602340819286",
+      "url": "https://x.com/Percival/status/2137950602340819286",
+      "text": "Oslo has been experiencing the wonderful and rare phenomenon called mother of pearl the last two sunsets. https://t.co/rdh3OsoPDE",
+      "createdAt": "Tue Dec 29 16:35:19 +0000 2026",
+      "author": "Sean Percival",
+      "handle": "Percival",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 146,
+        "reposts": 2855,
+        "likes": 28690
+      },
+      "score": 49.7
+    },
+    {
+      "id": "2137935926349201834",
+      "url": "https://x.com/Stanleysobest/status/2137935926349201834",
+      "text": "Can I ask a dumb question about the stock market?\n\nIf I buy $10,000 worth of Apple shares from you, I now own the shares and you have my $10,000.\n\nEvery buyer has a seller.\n\nSo when the financial media says that billions of dollars are “flowing into the stock market,” what exactly are they measuring?\n\nFor every dollar someone puts in, doesn't someone else take a dollar out?\n\nWhere is all this money supposedly flowing INTO?",
+      "createdAt": "Tue Dec 29 15:37:00 +0000 2026",
+      "author": "Stanley",
+      "handle": "Stanleysobest",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 209,
+        "reposts": 2,
+        "likes": 181
+      },
+      "score": 47.8
+    },
+    {
+      "id": "2138112023032705275",
+      "url": "https://x.com/kaavyya/status/2138112023032705275",
+      "text": "RT @jbillinson: Really enjoying how vapes have become the inverse of cigarettes in movies, as a powerful visual shorthand for someone being…",
+      "createdAt": "Wed Dec 30 03:16:45 +0000 2026",
+      "author": "kaav",
+      "handle": "kaavyya",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 3153,
+        "likes": 0
+      },
+      "score": 47.8
+    },
+    {
+      "id": "2138019181140320747",
+      "url": "https://x.com/javpixel_art/status/2138019181140320747",
+      "text": "I built my own drum kit out of my couch and a few cushions.\n\nI combined computer vision with audio transient detection to map stick and pedal hits across nine zones. Each hit triggers a metal drum sample based on its estimated velocity and intensity.\n\nGreat times ahead for max autism.  🫡",
+      "createdAt": "Tue Dec 29 21:07:49 +0000 2026",
+      "author": "Jav",
+      "handle": "javpixel_art",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 308,
+        "reposts": 677,
+        "likes": 6687
+      },
+      "score": 47.7
+    },
+    {
+      "id": "2138086935554113935",
+      "url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+      "createdAt": "Wed Dec 30 01:37:03 +0000 2026",
+      "author": "Tibo",
+      "handle": "thsottiaux",
+      "feed": "following",
+      "metrics": {
+        "replies": 3028,
+        "reposts": 613,
+        "likes": 12529
+      },
+      "score": 47.1
+    },
+    {
+      "id": "2138093715222884369",
+      "url": "https://x.com/chiefofautism/status/2138093715222884369",
+      "text": "RT @sk8ballin3: We’ve reached the level of Ai psychosis where people are pretending to miscarry Michael Jackson’s Baby https://t.co/EW6tTGI…",
+      "createdAt": "Wed Dec 30 02:04:00 +0000 2026",
+      "author": "chiefofautism",
+      "handle": "chiefofautism",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 2106,
+        "likes": 0
+      },
+      "score": 46
+    },
+    {
+      "id": "2137943046360592722",
+      "url": "https://x.com/finn_hulse/status/2137943046360592722",
+      "text": "when flirting, your goal is to give the other person the chance to indicate their interest\n\nwhen talking to friends, your goal is to give them the chance to say something funny\n\nwhen meeting strangers, your goal is to let them sound smart/important\n\ntrue charisma/class reduces to internalizing this naturally. but it may be helpful to consciously understand these goalposts if you struggle with any of these. life is all about alley-oops",
+      "createdAt": "Tue Dec 29 16:05:17 +0000 2026",
+      "author": "Finn Hulse",
+      "handle": "finn_hulse",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 24,
+        "reposts": 231,
+        "likes": 5428
+      },
+      "score": 45.9
+    },
+    {
+      "id": "2137976972588601561",
+      "url": "https://x.com/nonzeroexitcode/status/2137976972588601561",
+      "text": "imo this is how an agent-friendly design system should be built today\n\nset up a proper base, then give your agent the same context you'd rely on as a designer/frontend person when contributing to the ui https://t.co/XgCWa2DQOe",
+      "createdAt": "Tue Dec 29 18:20:06 +0000 2026",
+      "author": "daniel petho",
+      "handle": "nonzeroexitcode",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 8,
+        "reposts": 5,
+        "likes": 262
+      },
+      "score": 44.7
+    },
+    {
+      "id": "2135692380867354853",
+      "url": "https://x.com/MeshyAI/status/2135692380867354853",
+      "text": "We asked GPT-6.3 Astra and Meshy Agent to build a first-person downhill game.\n\nFour days of testing later, it runs right in your browser.\n\nNo game engine, just prompts.\n\nBest on a big screen with a controller. 🎮",
+      "createdAt": "Wed Dec 23 11:01:57 +0000 2026",
+      "author": "MeshyAI",
+      "handle": "MeshyAI",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 162,
+        "reposts": 212,
+        "likes": 3549
+      },
+      "score": 44.5
+    },
+    {
+      "id": "2137923855910044084",
+      "url": "https://x.com/hernameismmachi/status/2137923855910044084",
+      "text": "Your micro drama is dying in the first 3 seconds.\n\n“Daddy, is your other baby joining us at the park?”\n\nThat is how you open cold. No greeting, no setup, story already moving.\n\nI put the full breakdown in a free guide for AI micro drama creators.\n\nLink in first comment. https://t.co/mty6V0FCZE",
+      "createdAt": "Tue Dec 29 14:49:02 +0000 2026",
+      "author": "Laura Mmachi",
+      "handle": "hernameismmachi",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 6,
+        "reposts": 8,
+        "likes": 185
+      },
+      "score": 43.5
+    },
+    {
+      "id": "2138105589771493758",
+      "url": "https://x.com/PalmerLuckey/status/2138105589771493758",
+      "text": "RT @PalmerLuckey: @FRHoffmann1 Transparency is good, but your numbers are bad.\n\nFor example, a Skywalker X8 weighs much less than 2.2kg.  S…",
+      "createdAt": "Wed Dec 30 02:51:11 +0000 2026",
+      "author": "Palmer Luckey",
+      "handle": "PalmerLuckey",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 1072,
+        "likes": 0
+      },
+      "score": 43.1
+    },
+    {
+      "id": "2138023826835623977",
+      "url": "https://x.com/durov/status/2138023826835623977",
+      "text": "As I promised earlier this month, TinyASR can now be used by anyone in their projects for free (Apache 2.0 license).",
+      "createdAt": "Tue Dec 29 21:26:17 +0000 2026",
+      "author": "Pavel Durov",
+      "handle": "durov",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 272,
+        "reposts": 475,
+        "likes": 5785
+      },
+      "score": 42.9
+    },
+    {
+      "id": "2138075951250469156",
+      "url": "https://x.com/mikesmith187/status/2138075951250469156",
+      "text": "Love seeing the triangle company people finally getting their share of online flack. Never liked their attitude. Always acting high and mighty. Not even going to touch on the political stuff either.\n\nThey all pretend that they’re massimo out here “saving the design industry” and they just make a website hosting  product. But they want to lecture people about what’s good design. You can talk when your logo isn’t just a damn triangle. Y’all corny.",
+      "createdAt": "Wed Dec 30 00:53:24 +0000 2026",
+      "author": "Mike Smith",
+      "handle": "mikesmith187",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 14,
+        "reposts": 2,
+        "likes": 158
+      },
+      "score": 42.9
+    },
+    {
+      "id": "2137786138681307503",
+      "url": "https://x.com/TongfangSun/status/2137786138681307503",
+      "text": "Hi, I'm Tongfang Sun 👋\nDesigner @Google (8 yrs), HCI @UW, studying AI UX design @Stanford and building AI design prototypes. I am going to @CES in Vegas in upcoming Jan — Let's connect in X! https://t.co/j0rqIAPTbO",
+      "createdAt": "Tue Dec 29 05:41:48 +0000 2026",
+      "author": "Tongfang Sun",
+      "handle": "TongfangSun",
+      "feed": "following",
+      "metrics": {
+        "replies": 37,
+        "reposts": 1,
+        "likes": 56
+      },
+      "score": 41.3
+    },
+    {
+      "id": "2137996645539455426",
+      "url": "https://x.com/enbajafutbol/status/2137996645539455426",
+      "text": "MARMOUSH MARCA EN EL 4’ Y MIRAD SU CELEBRACIÓN DEDICADA A DE ZERBI 😭😭😭 https://t.co/CmxIt0StaK",
+      "createdAt": "Tue Dec 29 19:38:17 +0000 2026",
+      "author": "ENBAJA",
+      "handle": "enbajafutbol",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 20,
+        "reposts": 60,
+        "likes": 4675
+      },
+      "score": 40.9
+    },
+    {
+      "id": "2138026398866440253",
+      "url": "https://x.com/THFC_User/status/2138026398866440253",
+      "text": "A couple of goal scoring opportunities that spurs had today… #THFC  https://t.co/0I1nEU6CyR",
+      "createdAt": "Tue Dec 29 21:36:30 +0000 2026",
+      "author": "🧑🏾‍💻",
+      "handle": "THFC_User",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 17,
+        "reposts": 118,
+        "likes": 3982
+      },
+      "score": 40.4
+    },
+    {
+      "id": "2138007921112043748",
+      "url": "https://x.com/signulll/status/2138007921112043748",
+      "text": "okay holy shit. can someone help me understand what exactly does google mean by “code” stolen?\n\ni mean there is a massive diff between stealing the source code for two frontier models & stealing their actual weights.\n\nif it’s the latter (which i doubt but also am skeptical since the blog post was super vague) this may be one of the most significant cybersecurity incidents in human history. a potential american adversary running carbon w/o any guards? lord have mercy.",
+      "createdAt": "Tue Dec 29 20:23:05 +0000 2026",
+      "author": "signüll",
+      "handle": "signulll",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 95,
+        "reposts": 31,
+        "likes": 1424
+      },
+      "score": 40.3
+    },
+    {
+      "id": "2138077105707790820",
+      "url": "https://x.com/alexlesniewski/status/2138077105707790820",
+      "text": "the longest emoji name you can spell using letters featured in emojis is Ⓜ️ℹ️©️®️🅾️🅿️🏨🔛📧 (🎤)",
+      "createdAt": "Wed Dec 30 00:58:00 +0000 2026",
+      "author": "ælӛks",
+      "handle": "alexlesniewski",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 28,
+        "reposts": 123,
+        "likes": 3607
+      },
+      "score": 40.1
+    },
+    {
+      "id": "2137967542224470089",
+      "url": "https://x.com/mehrathonn/status/2137967542224470089",
+      "text": "Gullylabs hate on my TL says alot about the crab mentality\n\nHomegrown agar koi brand bol de apne aap ko toh uspe aise haq jamate hain log ki chache ki dukan ho\n\nFolks wouldn’t say shit about nike/adidas when they wear out but if its a homegrown brand, all hells break loose",
+      "createdAt": "Tue Dec 29 17:42:38 +0000 2026",
+      "author": "Aditya Mehra",
+      "handle": "mehrathonn",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 17,
+        "reposts": 1,
+        "likes": 58
+      },
+      "score": 39.8
+    },
+    {
+      "id": "2137915019925066044",
+      "url": "https://x.com/crackberrykevin/status/2137915019925066044",
+      "text": "We fixed phone calls. \n\nMeet Catch. 🤙\n\nWe've spent nearly 20 years making smartphones smarter. It's about damn time we made the Phone app smart.\n\nIntroducing @catchphoneapp for iPhone and Android.\n\nOur goal? To replace the Phone app on every smartphone. https://t.co/0nqkPlxrri",
+      "createdAt": "Tue Dec 29 14:13:55 +0000 2026",
+      "author": "CrackBerry Kevin",
+      "handle": "crackberrykevin",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 99,
+        "reposts": 58,
+        "likes": 892
+      },
+      "score": 39
+    },
+    {
+      "id": "2138085127897157728",
+      "url": "https://x.com/ArtButSports/status/2138085127897157728",
+      "text": "Child with Acrobat, by Sidney Goodman, 1995–96, 📸 via @ESPNCFB https://t.co/w3770sekFv",
+      "createdAt": "Wed Dec 30 01:29:52 +0000 2026",
+      "author": "ArtButMakeItSports",
+      "handle": "ArtButSports",
+      "feed": "following",
+      "metrics": {
+        "replies": 5,
+        "reposts": 139,
+        "likes": 2164
+      },
+      "score": 38.1
+    },
+    {
+      "id": "2138093296136200435",
+      "url": "https://x.com/SHL0MS/status/2138093296136200435",
+      "text": "To tackle Al I've had to learn, at one time or another, evolutionary psychology, evolutionary biology, population genetics, game theory, information theory, Bayesian probability theory, mathematical logic, functional neuroanatomy, computational neuroscience, anthropology. computing in single neurons, cognitive psychology, the cognitive psychology of categories, heuristics and biases, decision theory, visual neurology, linguistics, linear algebra, physics, category theory, and probably a dozen other fields I haven't thought of offhand. Sometimes, as with evolutionary psychology. I know the field in enough depth to write papers in it. Other times I know only the absolute barest embarassingly simple basics, as with category theory, which I picked up less than a month ago because I needed to read other papers written in the language of category theory. But the point is that in academia, where crossbreeding two or three fields is considered daring and interdisciplinary, and where people have to achieve supreme depth in a single field in order to publish in its journals, that kind of broad background is pretty rare.\n\nI'm a competent computer programmer with strong C++, Java, and Python, and I can read a dozen other programming languages.\n\nI accumulated all that (except category theory) before I was twenty-five years old, which is still young enough to have revolutionary ideas.",
+      "createdAt": "Wed Dec 30 02:02:20 +0000 2026",
+      "author": "𒐪",
+      "handle": "SHL0MS",
+      "feed": "following",
+      "metrics": {
+        "replies": 6,
+        "reposts": 2,
+        "likes": 42
+      },
+      "score": 37.9
+    },
+    {
+      "id": "2137990404830376258",
+      "url": "https://x.com/radbackwards/status/2137990404830376258",
+      "text": "RT @BerntBornich: We shipped.\n\nArtificial life will emerge, propagate, and scale far beyond what biology alone could ever achieve. Humanity…",
+      "createdAt": "Tue Dec 29 19:13:29 +0000 2026",
+      "author": "dar sleeper",
+      "handle": "radbackwards",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 0,
+        "reposts": 314,
+        "likes": 0
+      },
+      "score": 37.7
+    },
+    {
+      "id": "2138019426251485500",
+      "url": "https://x.com/Seanfrank/status/2138019426251485500",
+      "text": "Skydive is changing how I work.\n\nIt is 10x faster at computer use than me.\n\nSo I can just bark demands, throw context at it, and have it command all my agents/models \n\nBut:\nBecause it takes the full computer, I then can’t work.\n\nIt is like 10 minutes of set up and deep dives, then at least 30 minutes of it executing.\n\nIt saves me hours- because those 30 minutes are like 3 hours of me clicking \n\nBut now it has my work machine fully optimized.\n\nWhat do you guys do?\nScroll on your phone?\nTake a walk?\nSet up a second “human” computer?\n\nI’ve started just lifting weights and waiting.\n\nA second computer is tempting, but then I would want to set up skydive on it and just have two mega machines grinding",
+      "createdAt": "Tue Dec 29 21:08:48 +0000 2026",
+      "author": "Sean Frank",
+      "handle": "Seanfrank",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 110,
+        "reposts": 13,
+        "likes": 565
+      },
+      "score": 37.2
+    },
+    {
+      "id": "2137994051005587798",
+      "url": "https://x.com/PsychoAFC_0/status/2137994051005587798",
+      "text": "The last Arsenal striker who made goals feel inevitable. https://t.co/cTnKmTPeqV",
+      "createdAt": "Tue Dec 29 19:27:58 +0000 2026",
+      "author": "JUSTPSYCHO🕷",
+      "handle": "PsychoAFC_0",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 15,
+        "reposts": 104,
+        "likes": 1611
+      },
+      "score": 36.9
+    },
+    {
+      "id": "2137846175998894384",
+      "url": "https://x.com/GagandeepReehal/status/2137846175998894384",
+      "text": "TLDR; We are winding down Minus Zero\n\nFive years ago, my co-founder and I were two undergrads with an audacious belief: India could build its own autonomous driving technology from first principles.\n\nWith $3 million and a team of 20, we took on a problem that companies globally were spending hundreds of millions of dollars trying to solve.\n\nWe built our own foundational models, data infrastructure, autonomy stack and test vehicles. We went from demonstrating an autonomous shuttle in 2023 to testing autonomous driving on Indian public roads under supervision in 2025, alongside co-engineering partnerships with two major automakers.\n\nI'm incredibly proud of what we built.\n\nBut today, we're closing the chapter on Minus Zero.\n\nFive years of building taught us that technological feasibility, commercial viability and ecosystem readiness are three very different things. Solving the first doesn't guarantee the other two.\n\nWe underestimated the gap between the clock of the problem and the clock of the ecosystem. We should have validated commercial demand earlier and built with global markets in mind from day one.\n\nThat's the part we own.\n\nWe remain bullish on India's deep-tech ambitions. But building at the technological frontier demands more than patient capital. It requires early adopters, a strong domestic value chain and strategic corporates willing to back emerging innovation.\n\nTo our investors, partners and, most importantly, the incredible team that built Minus Zero with us — thank you for believing in something that had little precedent.\n\nWe're also working on open-sourcing parts of what we built, so the next team attempting this problem doesn't have to start from zero.\n\nAs for me, I'm not done with this problem. I'm moving closer to the frontier of physical AI to learn, build and prepare for the next mountain.\n\nI've written a more candid reflection on the journey, what we got right, what I got wrong, and what India's deep-tech ecosystem needs.\n\nhttps://t.co/CRn6WnDg5p\n\nThe ambition stays. The way I build changes.\n \n@tcmsundaram @ChirataeVC @gursimrankalra7 @teamminuszero",
+      "createdAt": "Tue Dec 29 09:40:22 +0000 2026",
+      "author": "Gagandeep Reehal",
+      "handle": "GagandeepReehal",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 80,
+        "reposts": 27,
+        "likes": 534
+      },
+      "score": 36.9
+    },
+    {
+      "id": "2138018264123093049",
+      "url": "https://x.com/CalebPeffer/status/2138018264123093049",
+      "text": "why the fuck is having jobs the thing we're trying to protect?\n\nJOBS SUCK for most humans\n\nwe need to pay people to play sports, make art and serve their communities. to do things they want to do, not have to do.\n\nwe need to give people a reason to care for their kids, their elders and the people living on their streets\n\nwe need to shift what makes us valuable as humans from the work we do to the values we live by\n\nthe dumbest fucking thing we could do with AI + robotics is figure out how to do all the work and then make everyone get a job anyway\n\nwe need UBI and wealth redistribution\n\nandrew you literally ran for president on this",
+      "createdAt": "Tue Dec 29 21:04:11 +0000 2026",
+      "author": "Caleb Peffer (Hiring!)",
+      "handle": "CalebPeffer",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 205,
+        "reposts": 23,
+        "likes": 243
+      },
+      "score": 36.6
+    },
+    {
+      "id": "2100357044381597854",
+      "url": "https://x.com/coderabbitai/status/2100357044381597854",
+      "text": "Your agents opened more PRs. You still decide what ships. Introducing CodeRabbit Triage. Prioritize PRs by impact.",
+      "createdAt": "Wed Sep 16 22:51:56 +0000 2026",
+      "author": "CodeRabbit",
+      "handle": "coderabbitai",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 26,
+        "reposts": 67,
+        "likes": 1500
+      },
+      "score": 36.4
+    },
+    {
+      "id": "2138093639771308174",
+      "url": "https://x.com/nicktheriot_/status/2138093639771308174",
+      "text": "alright y’all I'm gonna make it STUPID easy for you to become DANGEROUSLY good at creative strategy in 2027.\n\n(from someone whose agency managed close to $73M in ad spend this year)\n\nWINNING FORMATS RN\n\n- Real UGC with creators who have personality\n- Native ads (long text + organic-looking image)\n- AI drama ads\n- AI animation ads\n- Us vs them ads\n- News-style statics that look like an article\n- Simple statics to test new desires fast\n- Organic TikTok trends rebuilt as ads\n\nDESIRES THAT ALWAYS SCALE\n\n- Problems people wake up with every day\n- Things they're embarrassed to admit\n- Moments they already plan around (girls night, date night)\n- Results with a time frame attached\n- Ways to get the result without the thing they hate\n- A new way to fix an old problem\n- Anything with high urgency AND a huge market\n\nHOOKS THAT NEVER FAIL TO SCALE\n\n- The unaware: \"3 things most guys get wrong about staying warm in winter\"\n- The problem aware: \"Tired of freezing on the walk from your car to the office?\"\n- The solution aware: \"Stay warm all winter without looking like a marshmallow\"\n- The direct claim: \"Lose weight\"\n- The bigger claim: \"Lose 12 lbs in 30 days or your money back\"\n- The new mechanism: \"Viral new laser treatment vanishes acne in 30 minutes\" (spent almost $200K)\n- The better mechanism: \"Same result, without the strict diet\"\n- The identification: \"3 trending creative types to test in 2027\"\n- The moment: \"This is for my girlies who need a girls night soon\"\n- The offer: \"40% off the winter jacket\"\n\nTESTING CADENCE\n\n- 0–1K/day: test desires with statics first\n- 1 idea + 1 hypothesis per column in a Google Sheet\n- Iterations: change 1 thing (creator, face, location)\n- Variations: same message, new format\n- Every new test built off the last test's learnings\n\nRESEARCH SETUP\n\n- Your own reviews first\n- No reviews? Read competitors' and Amazon reviews\n- Search the desire on TikTok and check the view counts\n- Read the comments for real stories\n- Keep a running tally of what people repeat most\n\nTHE LEARNING LOOP\n\n- What went right?\n- What went wrong?\n- What can be improved?\n- Ask all 3 on every ad, winner or loser\n\nHOW TO STAND OUT\n\n- Every ad answers: why should I care, why this product, why should I believe you\n- Sell the desire, not the product\n- Keep a winning message alive in new formats\n- Pull ideas from completely different niches\n- Research 50% ads, 50% organic content\n\nTOOLS\n\n- TrendTrack: winning ads from other niches\n- TikTok: organic trends + market size\n- Claude / ChatGPT: fast static tests\n\nWHAT TO AVOID\n\n- Copying your competitors' ads\n- Low-urgency problems with tiny markets\n- Living in bottom-of-funnel ads\n- Fake doctors in native ads\n- Testing the same thing that keeps failing\n\nBookmark.",
+      "createdAt": "Wed Dec 30 02:03:42 +0000 2026",
+      "author": "Nick Theriot",
+      "handle": "nicktheriot_",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 35
+      },
+      "score": 36.1
+    },
+    {
+      "id": "2138082045033320828",
+      "url": "https://x.com/orenmeetsworld/status/2138082045033320828",
+      "text": "RT @orenmeetsworld: Fondue is a psyop... the story of how a Swiss cheese cartel created a tradition to move excess dairy 👇 https://t.co/Ouv…",
+      "createdAt": "Wed Dec 30 01:17:37 +0000 2026",
+      "author": "Oren John",
+      "handle": "orenmeetsworld",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 12,
+        "likes": 0
+      },
+      "score": 35.7
+    },
+    {
+      "id": "2137961005162643867",
+      "url": "https://x.com/JohnBennettBBC/status/2137961005162643867",
+      "text": "You’d score 0. In fact you probably wouldn’t get a touch. \n\nThe gap between us mere mortals and Pros is as big as it gets. \n\nI once played 5 a side football with a decent Championship right back and compared to us he was like Pele, scoring from every angle. It was a one man show.",
+      "createdAt": "Tue Dec 29 17:16:39 +0000 2026",
+      "author": "John Bennett",
+      "handle": "JohnBennettBBC",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 41,
+        "reposts": 15,
+        "likes": 439
+      },
+      "score": 35.5
+    },
+    {
+      "id": "2080097375755100257",
+      "url": "https://x.com/travalacom/status/2080097375755100257",
+      "text": "Book 2.2M+ hotels with 100+ crypto options on Travala!",
+      "createdAt": "Thu Jul 23 01:07:15 +0000 2026",
+      "author": "Travala",
+      "handle": "travalacom",
+      "feed": "following",
+      "metrics": {
+        "replies": 373,
+        "reposts": 883,
+        "likes": 16372
+      },
+      "score": 35
+    },
+    {
+      "id": "2137857024365035644",
+      "url": "https://x.com/a_shimanski/status/2137857024365035644",
+      "text": "easiest way to find an app people will pay for:\n\n1. go to https://t.co/uvlYnbRJpb\n2. paste this:\n\nis:issue is:open \"willing to pay\" sort:reactions-+1-desc\n\n7,100 open issues, most upvoted first\n\none person there wants to pay for a gantt chart. 894 people upvoted it",
+      "createdAt": "Tue Dec 29 10:23:28 +0000 2026",
+      "author": "Artyom Shimanski",
+      "handle": "a_shimanski",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 23,
+        "reposts": 11,
+        "likes": 400
+      },
+      "score": 34.8
+    },
+    {
+      "id": "2137970611372888449",
+      "url": "https://x.com/harnidhish/status/2137970611372888449",
+      "text": "My triglycerides have gone from 193 to 90. A 53% reduction. 🥹\n\nAfter years of dealing with PCOS, insulin resistance and weight fluctuations, seeing tangible improvements in my bloodwork feels so bloody good. 2027 is going to be the year my health finally is under my control lol.",
+      "createdAt": "Tue Dec 29 17:54:49 +0000 2026",
+      "author": "Harnidh Kaur",
+      "handle": "harnidhish",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 17,
+        "reposts": 6,
+        "likes": 422
+      },
+      "score": 34.8
+    },
+    {
+      "id": "2137991987634557091",
+      "url": "https://x.com/UtdChulo/status/2137991987634557091",
+      "text": "“The last time a premier league player scored a freekick was in 2023, by Micheal Olise” https://t.co/HHjfLYJq8p",
+      "createdAt": "Tue Dec 29 19:19:46 +0000 2026",
+      "author": "𝔭𝔞𝔭𝔦𝔠𝔥𝔲𝔩𝔬!",
+      "handle": "UtdChulo",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 6,
+        "reposts": 18,
+        "likes": 1074
+      },
+      "score": 34.6
+    },
+    {
+      "id": "2138007385952367048",
+      "url": "https://x.com/WarnerTeddy/status/2138007385952367048",
+      "text": "2026 wrapped: all the machines and other wacky things i built this year https://t.co/7qA0J8xToh",
+      "createdAt": "Tue Dec 29 20:20:57 +0000 2026",
+      "author": "Teddy",
+      "handle": "WarnerTeddy",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 30,
+        "reposts": 22,
+        "likes": 1003
+      },
+      "score": 34.5
+    },
+    {
+      "id": "2137795838030287013",
+      "url": "https://x.com/arpitatscale/status/2137795838030287013",
+      "text": "being a indian on X is great\n\nyou just need to post once and let the racists handle distribution https://t.co/wvAQC2FIT2",
+      "createdAt": "Tue Dec 29 06:20:20 +0000 2026",
+      "author": "Arpit",
+      "handle": "arpitatscale",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 14,
+        "reposts": 0,
+        "likes": 23
+      },
+      "score": 33.2
+    },
+    {
+      "id": "2137936776673292695",
+      "url": "https://x.com/GRITCULT/status/2137936776673292695",
+      "text": "some pics from my trip to lapland. \n\ndid not see the sun for an entire week, the air was the most fresh and crisp id ever experienced. coldest it reached was -17 Celsius. spent a lot of time in the sauna. never want to eat reindeer meat again. the isolation impacts you. https://t.co/YBF7nL4GDm",
+      "createdAt": "Tue Dec 29 15:40:23 +0000 2026",
+      "author": "GRITCULT",
+      "handle": "GRITCULT",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 29,
+        "reposts": 1,
+        "likes": 239
+      },
+      "score": 32.8
+    },
+    {
+      "id": "2138012752857940081",
+      "url": "https://x.com/KevinEspiritu/status/2138012752857940081",
+      "text": "Decided to run one of these meme YouTube thumbnails as a real video, it's already a 1 out of 10 with 45% more views than the second-best video of the last 10 lmao https://t.co/s6J14rP3oJ",
+      "createdAt": "Tue Dec 29 20:42:17 +0000 2026",
+      "author": "Kevin → Plant Daddy",
+      "handle": "KevinEspiritu",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 21,
+        "reposts": 1,
+        "likes": 242
+      },
+      "score": 32.6
+    },
+    {
+      "id": "2137798314607427917",
+      "url": "https://x.com/orangebook/status/2137798314607427917",
+      "text": "You are not in control of how much time left you have with people you love, but you are in control of how much time you choose to spend with them throughout the days, the months, and the years, \n\nand one day, you’re gonna look back on your life and realize that the things you thought were so important when you were young were not nearly as important, \n\nwhile the things you took for granted were actually the ones you should have appreciated so much more.",
+      "createdAt": "Tue Dec 29 06:30:11 +0000 2026",
+      "author": "Orange Book 🍊📖",
+      "handle": "orangebook",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 2,
+        "reposts": 21,
+        "likes": 220
+      },
+      "score": 32.6
+    },
+    {
+      "id": "2134057472474448268",
+      "url": "https://x.com/IBKR/status/2134057472474448268",
+      "text": "Your capital is at risk. Does your broker give you everything you need? Ask AI which broker lets you trade it all on one platform. See for yourself, then make the switch to Interactive Brokers.",
+      "createdAt": "Fri Dec 18 22:45:24 +0000 2026",
+      "author": "Interactive Brokers",
+      "handle": "IBKR",
+      "feed": "following",
+      "metrics": {
+        "replies": 4,
+        "reposts": 17,
+        "likes": 230
+      },
+      "score": 32.6
+    },
+    {
+      "id": "2138057700789395568",
+      "url": "https://x.com/jdan/status/2138057700789395568",
+      "text": "Brilliant analysis, I hadn’t considered this viewpoint before probably because it’s the dumbest fucking thing I’ve ever heard",
+      "createdAt": "Tue Dec 29 23:40:53 +0000 2026",
+      "author": "jdan",
+      "handle": "jdan",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 5,
+        "reposts": 22,
+        "likes": 604
+      },
+      "score": 32.3
+    },
+    {
+      "id": "2137991843820560418",
+      "url": "https://x.com/signulll/status/2137991843820560418",
+      "text": "nothing keeps my ego in check on here quite like discovering i’ve been preemptively blocked by a guy with 7 followers, is following 9367 ppl, has 184k tweets, but an otherwise extraordinary tolerance for bullshit.\n\nhow can i reconcile these feelings?",
+      "createdAt": "Tue Dec 29 19:19:12 +0000 2026",
+      "author": "signüll",
+      "handle": "signulll",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 25,
+        "reposts": 0,
+        "likes": 205
+      },
+      "score": 32.1
+    },
+    {
+      "id": "2138013084417745037",
+      "url": "https://x.com/HOLYFIRE_/status/2138013084417745037",
+      "text": "I don’t get it can someone please explain",
+      "createdAt": "Tue Dec 29 20:43:36 +0000 2026",
+      "author": "Alex",
+      "handle": "HOLYFIRE_",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 71,
+        "reposts": 30,
+        "likes": 9755
+      },
+      "score": 32
+    },
+    {
+      "id": "2138092710133191121",
+      "url": "https://x.com/jasonlk/status/2138092710133191121",
+      "text": "Solid upsell from Anthropic on the API\n\nSure, add +$197,000 a month to our API limit. JIC. \n\n(Beats the best human sales reps I've been pressured by, I must say) https://t.co/gMxSWOuNl7",
+      "createdAt": "Wed Dec 30 02:00:00 +0000 2026",
+      "author": "Jason ✨👾SaaStr.Ai✨ Lemkin",
+      "handle": "jasonlk",
+      "feed": "following",
+      "metrics": {
+        "replies": 3,
+        "reposts": 1,
+        "likes": 6
+      },
+      "score": 32
+    },
+    {
+      "id": "2137990566969573468",
+      "url": "https://x.com/umutgunbak/status/2137990566969573468",
+      "text": "Tag the most creative people you know, I'd love to gift some @fal credits and see what they create!",
+      "createdAt": "Tue Dec 29 19:14:07 +0000 2026",
+      "author": "Umut Gunbak",
+      "handle": "umutgunbak",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 174,
+        "reposts": 5,
+        "likes": 180
+      },
+      "score": 31.4
+    },
+    {
+      "id": "2137968872808738983",
+      "url": "https://x.com/sarthakcore/status/2137968872808738983",
+      "text": "The cheapest API I have found until now for video models has the following prices:\n\n1. Muse Video 2 : $0.0076/s\n2. HappyWan: $0.0202/s\n3. Seedance 2.5: $0.0874/s\n4. Kling 4.5 Preview: $0.0392/s\n\nInsane prices. Reliable API. Keep printing money. \n\nThey don't advertise this on twitter though, it's all gatekept.",
+      "createdAt": "Tue Dec 29 17:47:55 +0000 2026",
+      "author": "Sarthak Rawool",
+      "handle": "sarthakcore",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 6,
+        "reposts": 3,
+        "likes": 162
+      },
+      "score": 30.6
+    },
+    {
+      "id": "2137942861140439365",
+      "url": "https://x.com/onegoel/status/2137942861140439365",
+      "text": "The most technically superior players like Dravid, Tendulkar and Williamson also get out to the ball Jamie Smith faced btw\n\nIt's time people acknowledge KG as a great of the game",
+      "createdAt": "Tue Dec 29 16:04:33 +0000 2026",
+      "author": "Aryan Goel",
+      "handle": "onegoel",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 2,
+        "reposts": 4,
+        "likes": 137
+      },
+      "score": 29.9
+    },
+    {
+      "id": "2138068689656349004",
+      "url": "https://x.com/blakeir/status/2138068689656349004",
+      "text": "i have always loved games. feels like i have super powers now that i can just bring my ideas to life.\n\ni have made so many random 'vibe coded' games over the past few months, starting to think i should just throw them up on a side site for people to play.",
+      "createdAt": "Wed Dec 30 00:24:33 +0000 2026",
+      "author": "Blake Robbins",
+      "handle": "blakeir",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 23,
+        "reposts": 0,
+        "likes": 104
+      },
+      "score": 29.8
+    },
+    {
+      "id": "2138040811451261439",
+      "url": "https://x.com/0xtytn/status/2138040811451261439",
+      "text": "Hi @0xInk_ \n\nI would do anything, i mean anything \n\nto not only see your workflow but to also see each and every detail on how you created this masterpiece\n\ncoz, this shii is so peakkkkkk https://t.co/gvPY9emB6K",
+      "createdAt": "Tue Dec 29 22:33:46 +0000 2026",
+      "author": "𝚃𝚒𝚝𝚊𝚗",
+      "handle": "0xtytn",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 12,
+        "reposts": 7,
+        "likes": 102
+      },
+      "score": 29.7
+    },
+    {
+      "id": "2138097638734020784",
+      "url": "https://x.com/signulll/status/2138097638734020784",
+      "text": "it’s pretty clear to me now that privacy & security in the age of ai are insanely lossy concepts. for all practical purposes the world has no real secrets anymore. it's not just software that is open source, virtually everything is.\n\ni.e. any corporate secret, esp one stored digitally, will likely eventually become public sooner rather than later. even if the secret itself remains private, its existence probably won’t.\n\npersonal secrets are esp not safe either. everyone is walking around with recording devices on their wrists, pinned to their shirts, in their pockets, & increasingly on their faces. virtually everywhere you go, there’s a camera watching you anyway.\n\nyou can be at a private event, having a private conversation, explicitly off the record & none of those distinctions may ultimately matter. hell, you can be cancelled decades later based on someone’s latest recollection of an event that bears little resemblance to what actually transpired.\n\nwe’re entering a world where everything is public, just on a variable time delay.\n\nyou should probably operate under that assumption.\n\nmy only defense against all of this is that i’m human. i make mistakes like hell. i obviously contradict myself. i often change my mind. i’m deeply imperfect as are all humans.\n\ni’d hate to live in a world where any of that requires a defense.",
+      "createdAt": "Wed Dec 30 02:19:35 +0000 2026",
+      "author": "signüll",
+      "handle": "signulll",
+      "feed": "following",
+      "metrics": {
+        "replies": 16,
+        "reposts": 4,
+        "likes": 99
+      },
+      "score": 29.6
+    },
+    {
+      "id": "2138010737406882251",
+      "url": "https://x.com/eydrennaraujo/status/2138010737406882251",
+      "text": "Esse video demorou 10 minutos pra ser criado e renderizado do zero com o Opus 5.6 Low kkkkk https://t.co/wInZAc2MpK",
+      "createdAt": "Tue Dec 29 20:34:16 +0000 2026",
+      "author": "Endrey Araújo → vertracloud.app",
+      "handle": "eydrennaraujo",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 19,
+        "reposts": 8,
+        "likes": 281
+      },
+      "score": 29.4
+    },
+    {
+      "id": "2097772680485450103",
+      "url": "https://x.com/Starlink/status/2097772680485450103",
+      "text": "Starlink offers fast, reliable internet in the most rural and remote locations. Portable and easy to set up, Starlink works wherever you are.\n\nOrder online in minutes.",
+      "createdAt": "Wed Sep 09 19:42:36 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "following",
+      "metrics": {
+        "replies": 8,
+        "reposts": 18,
+        "likes": 59
+      },
+      "score": 29.1
+    },
+    {
+      "id": "2138049365151449567",
+      "url": "https://x.com/creatine_cycle/status/2138049365151449567",
+      "text": "a few of things:\n- the R word has been cringe since like 2024\n- clout chasing will continue to get worse\n- prominent AI figures should care more about their personal security going forward. guest lists should be heavily vetted",
+      "createdAt": "Tue Dec 29 23:07:46 +0000 2026",
+      "author": "atlas",
+      "handle": "creatine_cycle",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 10,
+        "reposts": 0,
+        "likes": 105
+      },
+      "score": 29
+    },
+    {
+      "id": "2092778537396916461",
+      "url": "https://x.com/Starlink/status/2092778537396916461",
+      "text": "Starlink offers fast, reliable internet in the most rural and remote locations. Portable and easy to set up, Starlink Mini works wherever you are.\n\nOrder online in minutes.",
+      "createdAt": "Thu Aug 27 00:57:39 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "following",
+      "metrics": {
+        "replies": 13,
+        "reposts": 12,
+        "likes": 59
+      },
+      "score": 28.9
+    },
+    {
+      "id": "2138090270067741079",
+      "url": "https://x.com/emilylai/status/2138090270067741079",
+      "text": "Everything we got:\n\nXiaomi mini desk vacuum: $41\nUgreen laptop stands: $12.50 \nZhitai 2TB SSD: $205\nZhitai 1TB SSD: $140\nXiaomi water flosser: $20\nXiaomi electric toothbrush: $46\nAnker nano power bank: $51\n18.5” portable monitor: $130\nMagnetic ring phone stand: $10\nFidget spinner phone stand: $7\nXiaomi aluminum frame luggage to carry it all: $100\n\nOther interesting things: \nportable neck coolers\nspy cameras disguised as pens and car keys \nGAN charger galore (but they have different plugs here)\nfull laifen blow dryer lineup- some nicer than others\nmassive $20k led tv that fits a wall\nfake iphones in strange sizes lol",
+      "createdAt": "Wed Dec 30 01:50:18 +0000 2026",
+      "author": "Emily Lai",
+      "handle": "emilylai",
+      "feed": "following",
+      "metrics": {
+        "replies": 10,
+        "reposts": 1,
+        "likes": 82
+      },
+      "score": 28.3
+    },
+    {
+      "id": "2133622723331198979",
+      "url": "https://x.com/Starlink/status/2133622723331198979",
+      "text": "€119,50 for the Mini X (previously €239). Experience fast, reliable internet on the go.\n\nOffer ends 31 December",
+      "createdAt": "Thu Dec 17 17:57:52 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 16,
+        "reposts": 7,
+        "likes": 191
+      },
+      "score": 27.9
+    },
+    {
+      "id": "2138095297259614552",
+      "url": "https://x.com/chiefofautism/status/2138095297259614552",
+      "text": "RT @CryptoCyberia: &gt;96gb VRAM\n&gt;768-bit wide memory bus\n&gt;$2000\n\nI personally welcome our Chinese overlords. https://t.co/xQPaS2Kw1l",
+      "createdAt": "Wed Dec 30 02:10:17 +0000 2026",
+      "author": "chiefofautism",
+      "handle": "chiefofautism",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 80,
+        "likes": 0
+      },
+      "score": 27.8
+    },
+    {
+      "id": "2117823680935850040",
+      "url": "https://x.com/Starlink/status/2117823680935850040",
+      "text": "Get reliable, high-speed internet for your home and office. Stream, study, or work with Starlink, even in rural and remote areas.\n\nOrder online in minutes.",
+      "createdAt": "Wed Nov 04 03:38:07 +0000 2026",
+      "author": "Starlink",
+      "handle": "Starlink",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 2,
+        "reposts": 17,
+        "likes": 30
+      },
+      "score": 27.3
+    },
+    {
+      "id": "2126089137199718440",
+      "url": "https://x.com/omnara/status/2126089137199718440",
+      "text": "Using Claude Managed Agents? Meet Omnara, the open-source alternative. Choose your models, tools and machines. Use Omnara Cloud or self-host the platform. Start building.",
+      "createdAt": "Thu Nov 26 23:02:05 +0000 2026",
+      "author": "Omnara",
+      "handle": "omnara",
+      "feed": "following",
+      "metrics": {
+        "replies": 1,
+        "reposts": 3,
+        "likes": 73
+      },
+      "score": 27.3
+    },
+    {
+      "id": "2138092715606745304",
+      "url": "https://x.com/tivollem/status/2138092715606745304",
+      "text": "59.2 million views in 5 days and nobody in this cartoon says a WORD\n\nyou've heard cats screaming at night your whole life, this account just made up the family drama behind it\n\nso pick a sound everyone who uses your product would recognize, imagine the secret mess behind it, and you're 5 minutes and a little AI away from your own episode https://t.co/7iWD2D0bux",
+      "createdAt": "Wed Dec 30 02:00:01 +0000 2026",
+      "author": "Tiv",
+      "handle": "tivollem",
+      "feed": "following",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 2
+      },
+      "score": 27
+    },
+    {
+      "id": "2137979967757812216",
+      "url": "https://x.com/Harpyeagle0/status/2137979967757812216",
+      "text": "No one likes a low energy, docile man. After a point, not even your parents. You should have air of spontaneity around you.",
+      "createdAt": "Tue Dec 29 18:32:00 +0000 2026",
+      "author": "Musashi",
+      "handle": "Harpyeagle0",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 2,
+        "reposts": 7,
+        "likes": 161
+      },
+      "score": 26.7
+    },
+    {
+      "id": "2138094737122906382",
+      "url": "https://x.com/dirtcheapbanks/status/2138094737122906382",
+      "text": "There is a town of 494 people in South Dakota with $1.08 billion in the bank.\n\nOne branch. That works out to about $2.2 million for every man, woman and child.\n\nOn paper, everyone in Dupree is a multimillionaire.\n\nIn real life, about a third of the families in that county live below the poverty line.\n\nAlmost none of the money is theirs. A national credit card bank with its main office on the other side of the state keeps nearly all of its deposits on the books at that one little branch.",
+      "createdAt": "Wed Dec 30 02:08:03 +0000 2026",
+      "author": "Dirt Cheap Banks",
+      "handle": "dirtcheapbanks",
+      "feed": "following",
+      "metrics": {
+        "replies": 3,
+        "reposts": 3,
+        "likes": 55
+      },
+      "score": 26.5
+    },
+    {
+      "id": "2138106744610206078",
+      "url": "https://x.com/Rusty_Swarf/status/2138106744610206078",
+      "text": "When you come up against advertising you’re dealing with a process that is very stupid in a particular Mammon flavored way. https://t.co/nXoEV8kSM1",
+      "createdAt": "Wed Dec 30 02:55:46 +0000 2026",
+      "author": "Rusty",
+      "handle": "Rusty_Swarf",
+      "feed": "following",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1
+      },
+      "score": 26
+    },
+    {
+      "id": "2137910449475604912",
+      "url": "https://x.com/Fradexai/status/2137910449475604912",
+      "text": "You wouldn’t believe what I just found out!!!🤯\n\n📌The secret to making viral YouTube & Instagram videos that keep users locked until the end is a compelling script. Below is how to do this:\n\nA huge thank you to everyone who has helped. To date this has already achieved over 12k+ stars on GitHub and further styles are coming soon.\n\nInstall it here: https://t.co/L5os1Hl1Bn…\n\nConvert a basic text prompt into an engaging script and then produce a fully completed animated video – all within Stickman Video Director.\n\nAnd best of all – it’s free and open source.",
+      "createdAt": "Tue Dec 29 13:55:46 +0000 2026",
+      "author": "Fradex",
+      "handle": "Fradexai",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 4,
+        "reposts": 8,
+        "likes": 28
+      },
+      "score": 25.9
+    },
+    {
+      "id": "2137885473141866742",
+      "url": "https://x.com/_yapper_girl_/status/2137885473141866742",
+      "text": "Hot take but EBITDA is just girl math, but for finance guys.\nLike ya, before loan, taxes and Sephora I'm also a very profitable company.",
+      "createdAt": "Tue Dec 29 12:16:31 +0000 2026",
+      "author": "pri🍷",
+      "handle": "_yapper_girl_",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 74,
+        "reposts": 834,
+        "likes": 12836
+      },
+      "score": 25.9
+    },
+    {
+      "id": "2137927723246883097",
+      "url": "https://x.com/0xhzsa/status/2137927723246883097",
+      "text": "wanna even make it x1000 better? copy tumblr &amp; watpadd stories",
+      "createdAt": "Tue Dec 29 15:04:24 +0000 2026",
+      "author": "sahz",
+      "handle": "0xhzsa",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 2,
+        "reposts": 7,
+        "likes": 107
+      },
+      "score": 25.2
+    },
+    {
+      "id": "2138035786792738848",
+      "url": "https://x.com/justalexoki/status/2138035786792738848",
+      "text": "this just keeps getting better https://t.co/VeAm0ehiCr",
+      "createdAt": "Tue Dec 29 22:13:49 +0000 2026",
+      "author": "taoki",
+      "handle": "justalexoki",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 24,
+        "reposts": 82,
+        "likes": 1730
+      },
+      "score": 25.1
+    },
+    {
+      "id": "2138051402794770927",
+      "url": "https://x.com/amirmxt/status/2138051402794770927",
+      "text": "sucks that ai isn't really good at generating middle eastern faces/beards https://t.co/dsFPp9aMYc",
+      "createdAt": "Tue Dec 29 23:15:52 +0000 2026",
+      "author": "amirmxt",
+      "handle": "amirmxt",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 14,
+        "reposts": 0,
+        "likes": 97
+      },
+      "score": 25
+    },
+    {
+      "id": "2138081010818711659",
+      "url": "https://x.com/benhylak/status/2138081010818711659",
+      "text": "i think by the end of year, AI-writing will be widely accepted. \n\npeople will stop caring about pangram scores.",
+      "createdAt": "Wed Dec 30 01:13:31 +0000 2026",
+      "author": "ben hylak",
+      "handle": "benhylak",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 28,
+        "reposts": 1,
+        "likes": 62
+      },
+      "score": 24.9
+    },
+    {
+      "id": "2138112878007754794",
+      "url": "https://x.com/saintniko/status/2138112878007754794",
+      "text": "last year, i predicted crypto marketing would change dramatically \n\n“interning” from brand accounts would mostly die, and that we would see a shift back to substance-driven comms (esp as key onchain narratives became more competitive) \n\ndid some research with @bot, and this ended up being correct",
+      "createdAt": "Wed Dec 30 03:20:08 +0000 2026",
+      "author": "niko",
+      "handle": "saintniko",
+      "feed": "following",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2
+      },
+      "score": 24.8
+    },
+    {
+      "id": "2138095095182422105",
+      "url": "https://x.com/melissa/status/2138095095182422105",
+      "text": "this is the future of school if the labs stop nerfing. obviously a riff on @anabology's @claudia_popstar. which i think is one of the more important creative things this year https://t.co/5LvYXvZaTl",
+      "createdAt": "Wed Dec 30 02:09:29 +0000 2026",
+      "author": "@melissa",
+      "handle": "melissa",
+      "feed": "following",
+      "metrics": {
+        "replies": 1,
+        "reposts": 6,
+        "likes": 23
+      },
+      "score": 24.4
+    },
+    {
+      "id": "2138062201445323067",
+      "url": "https://x.com/lulumeservey/status/2138062201445323067",
+      "text": "Sometimes a hit piece is the best thing that can happen to you if you play it right\n\nhttps://t.co/fvbh2ixFQR https://t.co/oBFiSbJWiz",
+      "createdAt": "Tue Dec 29 23:58:46 +0000 2026",
+      "author": "Lulu Cheng Meservey",
+      "handle": "lulumeservey",
+      "feed": "for_you",
+      "metrics": {
+        "replies": 4,
+        "reposts": 3,
+        "likes": 86
+      },
+      "score": 24.2
+    }
+  ]
+}

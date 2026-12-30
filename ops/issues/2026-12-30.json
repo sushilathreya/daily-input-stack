@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-30",
+  "displayDate": "Wednesday, 30 December 2026",
+  "issueNumber": 150,
+  "title": "Make the question earn the answer.",
+  "eyebrow": "The Apprentice's Desk",
+  "dek": "In Chapter 14 of <em>How Brands Grow</em>, Byron Sharp uses frequently asked questions to clarify what actually drives brand growth: broad mental and physical availability, not imagined loyalty shortcuts.",
+  "meta": {
+    "canon": "Byron Sharp, <em>How Brands Grow</em>",
+    "study": "30-40 min",
+    "practice": "one growth-assumption audit"
+  },
+  "marginNote": {
+    "label": "Apprenticeship Note",
+    "body": "A useful answer begins by replacing the question that feels obvious with the question the evidence can actually settle."
+  },
+  "canon": {
+    "author": "Byron Sharp",
+    "work": "How Brands Grow",
+    "chapter": "Frequently Asked Questions",
+    "chapterLabel": "Chapter 14, \"Frequently Asked Questions\" (bounded opening section)",
+    "heading": "Make the question earn the answer.",
+    "field": "brand growth / evidence / availability / marketing strategy",
+    "pageRange": "PDF pages 297-316 in the local edition; begin at Chapter 14, \"Frequently Asked Questions,\" on PDF page 297 and stop at the end of PDF page 316.",
+    "pageCount": 20,
+    "stopPoint": "Stop at the end of PDF page 316. Do not continue beyond this bounded opening section of Chapter 14.",
+    "allowRepeat": false,
+    "source": {
+      "kind": "local_pdf",
+      "localPath": "/Users/sushil/Documents/Operation Alpine Thunder/Books/How Brands Grow - Byron Sharp.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1v-1gh4_y8s4yauwnVTEpphSBhpEBbBJE/view?usp=drivesdk",
+      "booksFolderUrl": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "parserPreflight": {
+        "status": "manual_verified",
+        "classification": "native_text_pdf_with_page_stream_and_outline_boundary_verification",
+        "tool": "local How Brands Grow PDF outline, page-tree, page-stream decompression, and text inspection",
+        "nativeTextPages": "The VPS PDF has no Chapter 13 in this edition: Chapter 12 opens on PDF page 244 and the source jumps to Chapter 14, Frequently Asked Questions, on PDF page 297. The assigned opening is bounded to PDF pages 297-316.",
+        "tableOfContentsVerified": true,
+        "notes": "The local VPS source was checked directly. The weekly program's Chapter 13 assignment is unavailable in this edition, so the next distinct source-available chapter was selected. Canon history contains no Byron Sharp Chapter 14, and the 20-page opening remains under 60 pages with an explicit stop point."
+      }
+    },
+    "sourceLinks": {
+      "readOnPhone": "https://drive.google.com/file/d/1v-1gh4_y8s4yauwnVTEpphSBhpEBbBJE/view?usp=drivesdk",
+      "booksFolder": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "copyOpenCommand": "open \"/Users/sushil/Documents/Operation Alpine Thunder/Books/How Brands Grow - Byron Sharp.pdf\""
+    },
+    "standfirst": "Read the bounded opening of Chapter 14, \"Frequently Asked Questions,\" from Byron Sharp's <em>How Brands Grow</em> on PDF pages 297-316. Use the questions to test familiar growth assumptions against the book's evidence, then stop at PDF page 316.",
+    "readerIntro": "Read this as a stress test for the questions marketers ask when a brand is not growing. Mark where Sharp redirects a loyalty, targeting, differentiation, or advertising question toward penetration, availability, reach, or buying behaviour. Then audit one current growth belief: write the question, the assumption inside it, and the observable evidence that could support or falsify it. Stop at PDF page 316.",
+    "blocks": [
+      {
+        "label": "01 / Find the hidden assumption",
+        "paragraphs": [
+          "Mark each question that smuggles in a theory of how brands grow before the evidence is considered.",
+          "Name the assumption beneath it: loyalty, differentiation, targeting, advertising, or another familiar explanation."
+        ]
+      },
+      {
+        "label": "02 / Follow the evidence",
+        "paragraphs": [
+          "Notice which answers return to penetration, mental availability, physical availability, reach, and buying behaviour.",
+          "Separate a compelling marketing story from a pattern that can actually be observed across brands and categories."
+        ]
+      },
+      {
+        "label": "03 / Reframe the growth problem",
+        "paragraphs": [
+          "Choose one question about a brand that is not growing and rewrite it so the answer could be tested with behavioural or market evidence.",
+          "Ask what would change if the brand needed to become easier to buy for more people in more situations."
+        ]
+      },
+      {
+        "label": "04 / Audit one live belief",
+        "paragraphs": [
+          "Write one current growth belief, the question it answers, and the observable evidence that would support or falsify it.",
+          "Replace the belief with one practical action that increases availability or improves the quality of the evidence."
+        ]
+      }
+    ],
+    "passageAnchors": [
+      "Frequently Asked Questions",
+      "loyalty",
+      "penetration",
+      "mental availability",
+      "physical availability",
+      "growth"
+    ],
+    "closeReading": [
+      "Which familiar growth question does Sharp reframe, and what assumption was hidden inside it?",
+      "Where does the answer return to penetration, mental availability, or physical availability?",
+      "How does Sharp distinguish a plausible marketing explanation from an observable pattern?",
+      "Which question about a current brand should be rewritten so its answer can be tested?",
+      "What evidence would support or falsify the growth belief you currently hold?"
+    ]
+  },
+  "principle": {
+    "heading": "Test the growth story against buying behaviour.",
+    "body": "A useful marketing question points toward evidence about how many people buy, how often they buy, and how easy the brand is to notice and purchase—not merely toward a satisfying story about loyalty or differentiation.",
+    "exampleLabel": "One example",
+    "example": "Instead of asking why a brand's fans are not loyal enough, ask whether the brand is easy to notice and buy across the category's real buying situations, then inspect penetration, reach, and access.",
+    "practiceLabel": "Deliberate practice - 15 minutes",
+    "practice": "Choose one growth claim in a current plan. Write the question it answers, the assumption beneath it, one observable metric that could test it, and one availability action that would follow if the claim is false."
+  },
+  "output": {
+    "heading": "Ask the question the market can answer.",
+    "body": "Good strategy improves when a persuasive explanation gives way to a testable question about real buying behaviour and the availability of the brand."
+  },
+  "signals": {
+    "status": "morning_signals_added",
+    "fieldNotesHeading": "Signals to carry into the work",
+    "fieldNotes": [
+      {
+        "title": "Sweetgreen turns customization into a shareable product behavior",
+        "source": "Marketing Dive",
+        "url": "https://www.marketingdive.com/news/sweetgreen-steps-up-customization-with-celeb-backed-marketing/886291/",
+        "sourceDate": "2026-12-29",
+        "collectedAt": "2026-12-30",
+        "whatHappened": "Sweetgreen launched a Create Your Own feature that lets customers name, save and share custom orders in its website and app, while promoting the feature with celebrity-created orders and a multichannel campaign.",
+        "whyItMatters": "The growth question is not only whether customization sounds attractive; it is whether the product makes a repeatable behavior easier and gives customers a reason to bring the brand into more occasions and conversations.",
+        "watch": "Watch whether named, saved and shared orders increase repeat visits, discovery and order frequency, rather than only generating a short burst of campaign attention."
+      },
+      {
+        "title": "Holiday shoppers are spending, but choosing selectively",
+        "source": "Retail Dive",
+        "url": "https://www.retaildive.com/news/retail-holiday-shoppers-christmas-outsized-role-spending/886413/",
+        "sourceDate": "2026-12-23",
+        "collectedAt": "2026-12-30",
+        "whatHappened": "Circana data showed holiday retail dollars up 1.7% year over year in the four peak weeks ending Nov. 28 while units fell 0.8%; 56% of shoppers said they would not finish holiday shopping until December, and e-commerce represented 54% of Cyber Monday spend.",
+        "whyItMatters": "A resilient market does not mean an easy market. When dollars rise while units fall, brands need to be easy to notice and buy while making a specific value case strong enough to win a selective basket.",
+        "watch": "Watch which brands convert late-season intent through clearer value, availability and access, and which confuse nominal dollar growth with evidence that more people are choosing them."
+      },
+      {
+        "title": "AI startups are being tested on product value beyond the model",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "sourceDate": "2026-12-28",
+        "collectedAt": "2026-12-30",
+        "whatHappened": "A TechCrunch discussion with Webflow, Airbyte and Radical Ventures argued that AI startups need defensibility in domain expertise, complex workflows, governance, permissions, switching costs and execution as model labs move up the stack.",
+        "whyItMatters": "The evidence question is whether a company creates a durable customer outcome or only wraps a capability that a model provider can absorb. Product value shows up in workflow adoption, trust and customer dependence, not in the feature story alone.",
+        "watch": "Watch whether AI products become more valuable as underlying models improve, and whether customer relationships produce better context and outcomes faster than a general-purpose platform can copy them."
+      },
+      {
+        "title": "OpenAI reports more agent use but uneven task performance",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+        "sourceDate": "2026-12-23",
+        "collectedAt": "2026-12-30",
+        "whatHappened": "OpenAI's December update reported that logged experiments per active researcher averaged 2.83 times the 2025 baseline and that median blended token usage rose 3% while median daily usage valued at list prices fell 44%; it also found success varied materially by task, with monitoring runs outperforming building evaluation environments.",
+        "whyItMatters": "More usage is not the same as broad capability. The useful growth question is which tasks can be made reliable enough to change a workflow, rather than treating aggregate adoption or cost movement as proof of product-market fit.",
+        "watch": "Watch task-level outcomes, human intervention, cycle time and quality. Expansion should follow the workflows where the evidence is strongest, not the headline metric that is easiest to report."
+      }
+    ],
+    "tweets": [
+      {
+        "collectedAt": "2026-12-30",
+        "sourceDate": "2026-12-30",
+        "feed": "for_you",
+        "author": "Alex Becker 🍊🏆🥇",
+        "handle": "ZssBecker",
+        "title": "A product fragment on turning capability into behavior",
+        "summary": "This fragment is useful because it names the behavioral question behind a new capability. The important test is not whether the feature is impressive, but whether it changes a repeated workflow enough for the user to adopt it.",
+        "text": "As you see all this mind-blowing AI animation everywhere, I want to remind you where the REAL opportunity is.\n\nLook at two of the most popular anime of all time... Attack on Titan and Death Note.\n\nDeath Note has next to no fights. AoT is 98% dialogue/ drama.\n\nThe point: 99% of people using AI are just going to have Claude make up fights and copy tropes/what they've seen 1,000x. They will make nothing.\n\nThe people who WILL BANK are the people who understand why L and Light were so interesting.\n\nThe people who will PRINT are the people who understand why Eren's journey from a young, altruistic boy soldier to a numb, genocidal monster tugged at you in all the right places.\n\nStory. Character. These are two things AI will never do well.\n\nMORE so the animators who understand what made brought these characters to life was not their pens, but the subtle camera angles, expressions and pacing of the moments.\n\nAnimators are as important as ever. IF they transfer that experience into AI they can work 1000x faster.\n\nMost AI, despite the amazing animation, will suck because the intricacy of communicating emotion and a character is just fancy line work. It deeply understand how to communicate with the viewer.\n\nNone of that is stored in data. Anywhere. It's all in the head of the creator. As indescribable as the reason why you get willies when a pretty girl looks at you and bites her lip.\n\nA small team of guys and gals in a garage who understand this can create the next billion-dollar IP on a minimum-wage budget.\n\nAI has armed the rebels. But few will be able to use it. Those who can will unlock the entire fecking universe.",
+        "url": "https://x.com/ZssBecker/status/2138000223259779373"
+      }
+    ],
+    "tweetHeading": "One fragment from the timeline worth carrying into the work."
+  }
+}
