@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-30",
+  "status": "published_and_emailed",
+  "delivery_status": "on_time",
+  "target_inbox_time_ist": "2026-12-30 10:00:00 IST",
+  "local_verified": true,
+  "git_commit": "9785038619a52b309f3a3a8594dc9c9714f86f1a",
+  "github_pages_run_id": "",
+  "live_verified": true,
+  "live_url": "https://sushilathreya.github.io/daily-input-stack/",
+  "live_checks": [
+    "Wednesday, 30 December 2026",
+    "Issue 150",
+    "Make the question earn the answer."
+  ],
+  "email_recipient": "stickmansubscriptions@gmail.com",
+  "email_sent": true,
+  "email_subject": "Studying the Masters - 30 December 2026",
+  "gmail_message_id": "01a2c531-ca2b-7c15-bede-460b38c58461",
+  "completed_at_ist": "2026-12-30 09:55:04 IST"
+}
