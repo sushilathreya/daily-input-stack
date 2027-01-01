@@ -1,0 +1,167 @@
+{
+  "date": "2027-01-01",
+  "displayDate": "Friday, 1 January 2027",
+  "issueNumber": 152,
+  "title": "Make the scene carry the change.",
+  "eyebrow": "STUDY THE MASTERS / ROBERT MCKEE",
+  "dek": "In Chapter 2 of <em>Story</em>, Robert McKee shows how a story's meaning becomes visible through the design of scenes and the changes they create.",
+  "meta": {
+    "canon": "Robert McKee · Story",
+    "study": "Chapter 2, opening section",
+    "practice": "Trace one scene's value change"
+  },
+  "marginNote": {
+    "label": "Today's question",
+    "body": "What changes in the scene, and how does the audience know?"
+  },
+  "canon": {
+    "author": "Robert McKee",
+    "work": "Story: Substance, Structure, Style, and the Principles of Screenwriting",
+    "chapter": "The Structure of Story",
+    "chapterLabel": "Chapter 2, \"The Structure of Story\" (bounded opening section)",
+    "heading": "Make the scene carry the change.",
+    "field": "storytelling / structure / narrative design",
+    "pageRange": "PDF pages 30-49 in the local scanned edition; begin at Chapter 2, \"The Structure of Story,\" on PDF page 30 and stop at the end of PDF page 49.",
+    "pageCount": 20,
+    "stopPoint": "Stop at the end of PDF page 49. Do not continue beyond this bounded opening section of Chapter 2.",
+    "allowRepeat": false,
+    "source": {
+      "kind": "local_scanned_pdf",
+      "localPath": "/Users/sushil/Documents/Operation Alpine Thunder/Books/Robert McKee - Story .pdf",
+      "driveUrl": "https://drive.google.com/file/d/1B1FBVTR0Z2YvQYJ7zoEOgmEI-q8GHetu/view?usp=drivesdk",
+      "booksFolderUrl": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "parserPreflight": {
+        "status": "manual_verified",
+        "classification": "image_only_scanned_pdf_with_rendered_contents_boundary_verification",
+        "tool": "local rendered contents and page-boundary inspection",
+        "nativeTextPages": "The local McKee PDF is image-only. The established rendered contents mapping places Chapter 1, The Story Problem, at book page 3 and Chapter 2, The Structure of Story, at book page 31; with the source's one-page cover offset, Chapter 2 begins on PDF page 30. This assignment is bounded to PDF pages 30-49.",
+        "tableOfContentsVerified": true,
+        "notes": "The VPS copy at /home/sushil/studying-the-masters/Books/Robert McKee - Story .pdf was checked directly. Canon history records Chapter 1 but not Chapter 2; the assigned opening is a distinct source-available reading under 60 pages."
+      }
+    },
+    "sourceLinks": {
+      "readOnPhone": "https://drive.google.com/file/d/1B1FBVTR0Z2YvQYJ7zoEOgmEI-q8GHetu/view?usp=drivesdk",
+      "booksFolder": "https://drive.google.com/drive/folders/1wNzkrAnamBB-7iBDg2DfzRnnIRHVkhqU",
+      "copyOpenCommand": "open \"/Users/sushil/Documents/Operation Alpine Thunder/Books/Robert McKee - Story .pdf\""
+    },
+    "standfirst": "Read the bounded opening of Chapter 2, \"The Structure of Story,\" from Robert McKee's <em>Story</em> on PDF pages 30-49. Study how structure gives change a visible shape, then stop at PDF page 49.",
+    "readerIntro": "Read this as a lesson in making change legible. Mark the moments where a scene moves from one value state to another, what causes the turn, and how the design makes that turn matter. Then map one scene from your own work. Stop at PDF page 49.",
+    "blocks": [
+      {
+        "label": "01 / Find the value at stake",
+        "paragraphs": [
+          "Name the central value or condition the scene places under pressure.",
+          "Notice what the audience understands before the scene begins and what becomes newly uncertain."
+        ]
+      },
+      {
+        "label": "02 / Track the turn",
+        "paragraphs": [
+          "Mark the action, choice, discovery, or reversal that changes the scene's direction.",
+          "Separate a change in information from a change in lived circumstances or value."
+        ]
+      },
+      {
+        "label": "03 / Test the design",
+        "paragraphs": [
+          "Ask whether each beat builds pressure toward the turn or merely fills time.",
+          "Identify the smallest structural adjustment that would make the change more consequential."
+        ]
+      },
+      {
+        "label": "04 / Map one live scene",
+        "paragraphs": [
+          "Write the opening value, the pressure applied, the turning action, and the closing value.",
+          "Cut or combine any beat that does not help the audience feel the movement between those states."
+        ]
+      }
+    ],
+    "passageAnchors": [
+      "The Structure of Story",
+      "scene",
+      "value",
+      "change",
+      "turn",
+      "structure"
+    ],
+    "closeReading": [
+      "What does McKee mean by structure, and how does it differ from a sequence of events?",
+      "Which value changes in the examples, and what action makes the change visible?",
+      "Where does the opening distinguish meaningful movement from information that merely accumulates?",
+      "What pressure or choice gives the scene its turn?",
+      "Which scene in your work needs a clearer opening value, turning action, or closing value?"
+    ]
+  },
+  "principle": {
+    "heading": "Structure is change made legible.",
+    "body": "A scene earns attention when its actions pressure a meaningful value and produce a change the audience can feel. Structure is the designed path that makes that movement consequential.",
+    "exampleLabel": "One example",
+    "example": "A product story can begin with confidence, introduce a failed attempt, force a choice, and end with a credible new capability. The sequence matters because the value changes through action.",
+    "practiceLabel": "Deliberate practice - 15 minutes",
+    "practice": "Choose one scene, email, or case study. Write its opening value, pressure, turning action, and closing value. Rewrite one beat so the change is caused rather than merely announced."
+  },
+  "output": {
+    "heading": "Give the change a shape the reader can feel.",
+    "body": "Before adding another event or explanation, ask what value is moving and what designed turn makes that movement matter."
+  },
+  "signals": {
+    "status": "morning_signals_added",
+    "fieldNotesHeading": "Signals to carry into the work",
+    "fieldNotes": [
+      {
+        "title": "Amazon Ads is turning shopper questions into campaign inputs",
+        "source": "Amazon Ads",
+        "url": "https://advertising.amazon.com/en-gb/library/expert-advice/2027-advertising-trends",
+        "sourceDate": "2026-12-28",
+        "collectedAt": "2027-01-01",
+        "whatHappened": "Amazon Ads' 2027 trends report says Alexa for Shopping interactions grew more than sixfold year on year and argues that the situations shoppers describe reveal why they buy, not just what product they name.",
+        "whyItMatters": "The signal is a move from product attributes to lived context. A stronger brief can start with the situation that creates the need, then let the product become the response to that pressure.",
+        "watch": "Watch whether conversational shopping produces creative grounded in real use cases, or merely repackages product catalogs in a chat interface."
+      },
+      {
+        "title": "Agentic commerce makes product information part of the storefront",
+        "source": "McKinsey",
+        "url": "https://www.mckinsey.com/cn/our-insights/our-insights/five-ecommerce-trends-in-2027-how-agentic-ai-will-reshape-the-way-we-shop",
+        "sourceDate": "2026-12-28",
+        "collectedAt": "2027-01-01",
+        "whatHappened": "McKinsey's 2027 ecommerce outlook says AI agents are increasingly searching, comparing, and eventually buying on a shopper's behalf; it argues that structured product data and machine-readable reviews will matter as much as a beautiful storefront.",
+        "whyItMatters": "When the first reader of a product story is software, clarity becomes operational. The page has to make its value, evidence, and constraints legible before a human ever sees the shortlist.",
+        "watch": "Watch which brands redesign product information for agent comprehension without flattening the human reasons a customer would care."
+      },
+      {
+        "title": "Google is making Search a bridge from intention to action",
+        "source": "Google",
+        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+        "sourceDate": "2026-12-28",
+        "collectedAt": "2027-01-01",
+        "whatHappened": "Google's year-end Search post says searches for 'on a budget' and 'how to be on your phone less' reached all-time highs in 2026, then presents AI Mode, Canvas, Personal Intelligence, and booking tools as ways to turn resolutions into plans and actions.",
+        "whyItMatters": "The product story is stronger when it names the transition it is trying to cause: from a vague intention, through a plan, toward a next action. That chain makes the promise inspectable.",
+        "watch": "Watch whether AI search closes the gap between planning and follow-through with visible next steps, or remains a compelling planning surface that users do not act on."
+      },
+      {
+        "title": "Brands are giving the offline impulse a visible ritual",
+        "source": "Marketing Brew",
+        "url": "https://www.marketingbrew.com/issues/endless-scroll",
+        "sourceDate": "2026-12-29",
+        "collectedAt": "2027-01-01",
+        "whatHappened": "Marketing Brew's review of 2026 social trends points to brands encouraging less phone time through analog cameras, in-person events, and community-focused experiences, alongside the rise of AI-generated content.",
+        "whyItMatters": "The counter-position is more persuasive when it supplies a replacement behavior. 'Spend less time online' becomes a usable brand idea only when the audience can see what to do instead.",
+        "watch": "Watch whether offline campaigns create repeatable social rituals or only borrow the language of disconnection as a seasonal aesthetic."
+      }
+    ],
+    "tweets": [
+      {
+        "collectedAt": "2027-01-01",
+        "sourceDate": "2026-12-31",
+        "feed": "for_you",
+        "author": "Shivani",
+        "handle": "_Shivkivani",
+        "title": "A useful fragment from the timeline",
+        "summary": "This fragment cleared the daily filter because it offers a portable distinction rather than a throwaway reaction.",
+        "text": "Genuinely confused about this airport rule.\n\nAt check in, your bag is 15.4 kg and they act like the plane will crash because of those extra 400 grams. Pay ₹2,500 (example) or remove clothes in front of everyone.\n\nThen 10 minutes later in Duty Free, you can buy 3 kg of chocolate, perfume and alcohol and carry it inside the same plane for free.\n\nSo weight is dangerous only when it's your clothes, not when it's their shopping?\n\nIs this about flight safety, or just the smartest business model ever invented?",
+        "url": "https://x.com/_Shivkivani/status/2138524554225983856"
+      }
+    ],
+    "tweetHeading": "One fragment from the timeline worth carrying into the work."
+  }
+}
