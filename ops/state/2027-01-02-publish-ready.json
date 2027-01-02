@@ -1,0 +1,13 @@
+{
+  "date": "2027-01-02",
+  "status": "live_verified_email_pending",
+  "git_commit": "7fcf0ee6cec4c311f7eb85d9be3900225a2e8b09",
+  "github_pages_run_id": "",
+  "live_url": "https://sushilathreya.github.io/daily-input-stack/",
+  "email_recipient": "stickmansubscriptions@gmail.com",
+  "email_subject": "Studying the Masters - 2 January 2027",
+  "email_body": "Today's Studying the Masters issue is live:\n\nhttps://sushilathreya.github.io/daily-input-stack/",
+  "email_lock": "ops/state/2027-01-02-email.lock",
+  "next_step": "node ops/scripts/begin-email-send.mjs 2027-01-02",
+  "created_at_ist": "2027-01-02 09:02:34"
+}

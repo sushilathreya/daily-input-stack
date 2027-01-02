@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-02",
+  "status": "published_and_emailed",
+  "delivery_status": "on_time",
+  "target_inbox_time_ist": "2027-01-02 10:00:00 IST",
+  "local_verified": true,
+  "git_commit": "7fcf0ee6cec4c311f7eb85d9be3900225a2e8b09",
+  "github_pages_run_id": "",
+  "live_verified": true,
+  "live_url": "https://sushilathreya.github.io/daily-input-stack/",
+  "live_checks": [
+    "Saturday, 2 January 2027",
+    "Issue 153",
+    "Make the ordinary product carry a dramatic reason to care."
+  ],
+  "email_recipient": "stickmansubscriptions@gmail.com",
+  "email_sent": true,
+  "email_subject": "Studying the Masters - 2 January 2027",
+  "gmail_message_id": "01a2d4a4-dc77-718d-853a-1b9d35dd04a7",
+  "completed_at_ist": "2027-01-02 09:55:03 IST"
+}
